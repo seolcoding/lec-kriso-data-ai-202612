@@ -1,0 +1,32 @@
+[project]
+name = "kriso-data-ai-202612"
+version = "0.1.0"
+description = "선박해양플랜트연구소 공정·안전 데이터 분석과 AI 활용 실습 환경 (교안/1~6교시)"
+requires-python = "==3.12.*"
+dependencies = [
+    # 2~6교시 데이터 처리와 모델 학습
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "scikit-learn==1.9.1",
+    "optuna==5.1.0",
+    "openpyxl==3.1.5",
+
+    # 그림과 노트북 안의 Plotly 출력
+    "matplotlib==3.11.2",
+    "seaborn==0.13.2",
+    "plotly==7.2.0",
+    "ipython==9.19.1",
+    "nbformat==5.11.1",
+
+    # VS Code와 Jupyter 커널, Optuna의 진행 표시
+    "ipykernel==7.4.0",
+    "ipywidgets==8.1.8",
+    "jupyterlab==4.6.7",
+
+    # 노트북 순차 실행과 강의 화면 점검
+    "nbclient==0.11.0",
+    "nbconvert==7.17.2",
+]
+
+[tool.uv]
+package = false
