@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>서포트 벡터 머신 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>서포트 벡터 머신</span></div>
+<h1 class="title">두 종류의 과일 사이에 어느 선을 그을까요?</h1><p class="msg" id="def">서포트 벡터 머신은 두 집단을 가르는 경계와 <mark class="hl">가장 가까운 점의 거리</mark>를 키웁니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">과일 무게(g) · 귤 세 개와 오렌지 세 개</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="270" y="54" width="120" height="123" fill="#e6f1fb" rx="0" stroke="none"/><line x1="60" y1="190" x2="660" y2="190" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="60" y1="190" x2="60" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="60" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">30</text><line x1="180" y1="190" x2="180" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="180" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">70</text><line x1="300" y1="190" x2="300" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="300" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">110</text><line x1="420" y1="190" x2="420" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="420" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">150</text><line x1="540" y1="190" x2="540" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="540" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">190</text><line x1="660" y1="190" x2="660" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="660" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">230</text><circle cx="150" cy="127" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="150" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">60</text><circle cx="210" cy="127" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="210" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">80</text><circle cx="270" cy="127" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="270" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">100</text><circle cx="450" cy="127" r="10" fill="#a54922" stroke="white" stroke-width="2"/><text x="450" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">160</text><circle cx="510" cy="127" r="10" fill="#a54922" stroke="white" stroke-width="2"/><text x="510" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">180</text><circle cx="570" cy="127" r="10" fill="#a54922" stroke="white" stroke-width="2"/><text x="570" y="161" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">200</text><text x="210" y="80" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">귤</text><text x="510" y="80" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">오렌지</text><line x1="330" y1="52" x2="330" y2="190" stroke="#131b24" stroke-width="2" stroke-dasharray=""/><rect x="271" y="10" width="118" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="330" y="35" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">경계 120g</text></svg></div>
+<div id="stats"><div><small>가까운 쪽까지</small><strong>20g</strong></div><div><small>귤까지</small><strong>20g</strong></div><div><small>오렌지까지</small><strong>40g</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>귤과 오렌지 양쪽에서 더 가까운 점까지의 거리가 가장 큰 위치를 찾아보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">경계에서 가장 가까운 귤까지의 여유는 20g입니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">101 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c101" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-14-K-최근접-이웃.html" aria-label="이전 개념" title="이전 · K-최근접 이웃">←</a><output id="pos">101 / 148</output><a class="arrow" id="next" href="05-16-의사결정나무.html" aria-label="다음 개념" title="다음 · 의사결정나무">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">서포트 벡터 머신</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>서포트 벡터 머신(SVM)은 두 집단을 나누는 경계와 가까운 기록 사이에 여유를 두도록 학습합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/서포트_벡터_머신" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('서포트 벡터 머신','두 종류의 과일 사이에 어느 선을 그을까요?',
+'서포트 벡터 머신은 두 집단을 가르는 경계와 <mark class="hl">가장 가까운 점의 거리</mark>를 키웁니다.',
+'과일 무게(g) · 귤 세 개와 오렌지 세 개','',[R('가정한 경계',110,150,120,5,'g')],
+'귤과 오렌지 양쪽에서 더 가까운 점까지의 거리가 가장 큰 위치를 찾아보세요.',n=>{
+ const X=v=>60+3*(v-30),m=Math.min(n-100,160-n)
+ return [box(X(n-m),54,m*6,123,mint,0)+axis([30,70,110,150,190,230],X,190)+
+ each([60,80,100,160,180,200],v=>circle(X(v),127,10,v<=100?sea:orange)+text(X(v),161,v,ink,600))+
+ text(X(80),80,'귤',sea,700)+text(X(180),80,'오렌지',orange,700)+line(X(n),52,X(n),190,ink,2)+pill(X(n),29,'경계 '+n+'g'),
+ [['가까운 쪽까지',m+'g'],['귤까지',n-100+'g'],['오렌지까지',160-n+'g']],
+ n===130?'100g과 160g의 중간인 130g에서 양쪽 모두 30g의 여유를 확보합니다.':`경계에서 가장 가까운 ${n<130?'귤':'오렌지'}까지의 여유는 ${m}g입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

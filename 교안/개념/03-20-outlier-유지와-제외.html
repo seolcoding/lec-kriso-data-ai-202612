@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>outlier 유지와 제외 · 3교시 · 5단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 5단계</span><span>outlier 유지와 제외</span></div>
+<h1 class="title">대기 시간이 긴 기록을 빼면 무엇을 잃을까요?</h1><p class="msg" id="def">경계 밖에도 실제 관측값이 있습니다. 제외하기 전에 <mark class="hl">어떤 기록이 사라지는지</mark> 확인합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 대기 시간 · 상한 20분을 넘은 기록은 한 건입니다.</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="8" y="6" width="704" height="36.666666666666664" fill="#f3f7fb" rx="7" stroke="none"/><text x="125.33333333333333" y="30.833333333333332" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">주문</text><text x="360" y="30.833333333333332" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">대기 시간</text><text x="594.6666666666666" y="30.833333333333332" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">불만 접수</text><line x1="8" y1="84.33333333333333" x2="712" y2="84.33333333333333" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="70.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">1</text><text x="360" y="70.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">7분</text><text x="594.6666666666666" y="70.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">없음</text><line x1="8" y1="124" x2="712" y2="124" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="110.16666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">2</text><text x="360" y="110.16666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">10분</text><text x="594.6666666666666" y="110.16666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">없음</text><line x1="8" y1="163.66666666666666" x2="712" y2="163.66666666666666" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="149.83333333333334" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">3</text><text x="360" y="149.83333333333334" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">12분</text><text x="594.6666666666666" y="149.83333333333334" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">없음</text><line x1="8" y1="203.33333333333331" x2="712" y2="203.33333333333331" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="189.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">4</text><text x="360" y="189.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">14분</text><text x="594.6666666666666" y="189.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">없음</text><line x1="8" y1="242.99999999999997" x2="712" y2="242.99999999999997" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="11" y="207.33333333333331" width="228.66666666666666" height="31.666666666666664" fill="#fff0e7" rx="5" stroke="none"/><text x="125.33333333333333" y="229.16666666666666" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">5</text><rect x="245.66666666666669" y="207.33333333333331" width="228.66666666666666" height="31.666666666666664" fill="#fff0e7" rx="5" stroke="none"/><text x="360" y="229.16666666666666" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">23분</text><rect x="480.3333333333333" y="207.33333333333331" width="228.66666666666666" height="31.666666666666664" fill="#fff0e7" rx="5" stroke="none"/><text x="594.6666666666666" y="229.16666666666666" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">있음</text></svg></div>
+<div id="stats"><div><small>남은 주문</small><strong>5건</strong></div><div><small>남은 불만 접수</small><strong>1건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>상한을 넘은 기록을 제외하고 불만 접수 건수가 어떻게 달라지는지 확인해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">상한을 넘은 23분은 실제로 불만이 접수된 주문의 대기 시간입니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　5단계 값의 타당성 판단</span><em id="page">46 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c46" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-19-Z-점수.html" aria-label="이전 개념" title="이전 · Z 점수">←</a><output id="pos">46 / 148</output><a class="arrow" id="next" href="03-21-outlier-대체.html" aria-label="다음 개념" title="다음 · outlier 대체">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">outlier 유지와 제외</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　5단계 값의 타당성 판단</p>
+<div class="excerpt"><p>경계 밖에 있어도 실제로 관측된 값일 수 있습니다.</p>
+<p>빼기 전에는 어떤 기록을 잃는지 사본에서 확인합니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Outlier" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('outlier 유지와 제외','대기 시간이 긴 기록을 빼면 무엇을 잃을까요?',
+ '경계 밖에도 실제 관측값이 있습니다. 제외하기 전에 <mark class="hl">어떤 기록이 사라지는지</mark> 확인합니다.',
+ '카페 대기 시간 · 상한 20분을 넘은 기록은 한 건입니다.','',[P('사본에서 경계 밖 기록','유지|제외')],
+ '상한을 넘은 기록을 제외하고 불만 접수 건수가 어떻게 달라지는지 확인해 보세요.',n=>{
+ const a=[7,10,12,14,23].slice(0,5-n),complaints=a.filter(v=>v===23).length
+ return [c3table(['주문','대기 시간','불만 접수'],a.map((v,i)=>[i+1,v+'분',v===23?'있음':'없음']),(i,j)=>i===4?orange:ink),
+ [['남은 주문',a.length+'건'],['남은 불만 접수',complaints+'건']],n?'23분을 기다린 주문을 빼자 유일한 불만 접수 기록도 사라졌습니다.':'상한을 넘은 23분은 실제로 불만이 접수된 주문의 대기 시간입니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>CSV 저장과 다시 읽기 · 3교시 · 6단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 6단계</span><span>CSV 저장과 다시 읽기</span></div>
+<h1 class="title">인덱스를 빼고 저장해도 다시 읽으면 번호가 보일까요?</h1><p class="msg" id="def">CSV를 <mark class="hl">다시 읽어</mark> 실제로 저장된 열과 새로 붙은 인덱스를 구분합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">메모리에서 CSV 저장과 다시 읽기 · 원래 인덱스는 7과 8</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="123" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">저장한 CSV</text><rect x="6" y="60" width="234" height="158" fill="#f3f7fb" rx="7" stroke="none"/><text x="21" y="95" fill="#131b24" text-anchor="start" font-size="17" font-weight="550">품목,수량</text><text x="21" y="140" fill="#131b24" text-anchor="start" font-size="17" font-weight="550">연필,2</text><text x="21" y="185" fill="#131b24" text-anchor="start" font-size="17" font-weight="550">노트,1</text><line x1="254" y1="138" x2="287" y2="138" stroke="#58697a" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#58697a" stroke-width="2" transform="translate(287 138) rotate(0)"/><rect x="302" y="41" width="414" height="53" fill="#f3f7fb" rx="7" stroke="none"/><text x="371" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">인덱스</text><text x="509" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">품목</text><text x="647" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">수량</text><line x1="302" y1="152" x2="716" y2="152" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="305" y="100" width="132" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="371" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">0</text><text x="509" y="130" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">연필</text><text x="647" y="130" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">2</text><line x1="302" y1="208" x2="716" y2="208" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="305" y="156" width="132" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="371" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">1</text><text x="509" y="186" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">노트</text><text x="647" y="186" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">1</text></svg></div>
+<div id="stats"><div><small>저장한 열</small><strong>2개</strong></div><div><small>새 인덱스</small><strong>0, 1</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>원래 인덱스를 저장할 때와 제외할 때 새 인덱스가 어떻게 보이는지 비교하세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">품목과 수량만 저장해도 다시 읽으면 인덱스 0과 1이 생깁니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</span><em id="page">55 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c55" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-28-데이터-누설과-열-제외.html" aria-label="이전 개념" title="이전 · 데이터 누설과 열 제외">←</a><output id="pos">55 / 148</output><a class="arrow" id="next" href="03-30-정제-결과-검증.html" aria-label="다음 개념" title="다음 · 정제 결과 검증">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">CSV 저장과 다시 읽기</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</p>
+<div class="excerpt"><p>파일에 저장한 뒤 다시 읽어야 실제로 무엇이 남았는지 알 수 있습니다.</p>
+<p>여기서는 파일을 만들지 않고 메모리에서 같은 과정을 연습합니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/CSV_(파일_형식)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('CSV 저장과 다시 읽기','인덱스를 빼고 저장해도 다시 읽으면 번호가 보일까요?',
+ 'CSV를 <mark class="hl">다시 읽어</mark> 실제로 저장된 열과 새로 붙은 인덱스를 구분합니다.',
+ '메모리에서 CSV 저장과 다시 읽기 · 원래 인덱스는 7과 8','',[P('원래 인덱스 저장','제외|포함')],
+ '원래 인덱스를 저장할 때와 제외할 때 새 인덱스가 어떻게 보이는지 비교하세요.',n=>{
+ const h=['품목','수량'],a=[['연필',2],['노트',1]]
+ if(n){h.unshift('기존 번호');a.forEach((r,i)=>r.unshift(i+7))}
+ const csv=[h,...a].map(r=>r.join(',')).join('\n'),[cols,...rows]=csv.split('\n').map(s=>s.split(','))
+ return [text(123,41,'저장한 CSV',muted,600)+box(6,60,234,158,fog)+each(csv.split('\n'),(s,i)=>text(21,95+45*i,s,ink,550,17,'start'))+arrow(254,138,287,138)+c3table(['인덱스',...cols],rows.map((r,i)=>[i,...r]),(i,j)=>!j?sea:n&&j===1?orange:ink,302,414),
+ [['저장한 열',cols.length+'개'],['새 인덱스','0, 1']],n?'7과 8은 기존 번호 열에 저장되고 0과 1은 다시 읽을 때 생겼습니다.':'품목과 수량만 저장해도 다시 읽으면 인덱스 0과 1이 생깁니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

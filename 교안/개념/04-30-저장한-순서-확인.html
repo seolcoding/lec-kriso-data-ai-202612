@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>저장한 순서 확인 · 4교시 · 9단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 9단계</span><span>저장한 순서 확인</span></div>
+<h1 class="title">표의 크기만 같으면 같은 주문끼리 비교할 수 있을까요?</h1><p class="msg" id="def">저장 전과 다시 읽은 뒤에 <mark class="hl">각 행의 값과 순서</mark>가 같은지 확인합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 거리를 저장하기 전과 다시 읽은 뒤 비교</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="10" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="126.66666666666667" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">위치</text><text x="360" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">저장 전</text><text x="593.3333333333334" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">다시 읽은 뒤</text><line x1="10" y1="116" x2="710" y2="116" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1번째</text><text x="360" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">가 · 2km</text><rect x="481.6666666666667" y="58" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="91" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">가 · 2km</text><line x1="10" y1="178" x2="710" y2="178" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">2번째</text><text x="360" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">나 · 4km</text><rect x="481.6666666666667" y="120" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="153" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">나 · 4km</text><line x1="10" y1="240" x2="710" y2="240" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3번째</text><text x="360" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">다 · 1km</text><rect x="481.6666666666667" y="182" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="215" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">다 · 1km</text></svg></div>
+<div id="stats"><div><small>비교 결과</small><strong>일치</strong></div><div><small>전체 행</small><strong>3개</strong></div><div><small>다른 행</small><strong>0개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>다시 읽은 표의 순서나 값을 바꿔 보세요. 몇 번째 행에서 차이가 보이나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">세 행 모두 같은 위치에 같은 주문과 배달 거리가 있습니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">86 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c86" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-29-인덱스로-target-연결.html" aria-label="이전 개념" title="이전 · 인덱스로 target 연결">←</a><output id="pos">86 / 148</output><a class="arrow" id="next" href="05-01-머신러닝.html" aria-label="다음 개념" title="다음 · 머신러닝">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">저장한 순서 확인</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</p>
+<div class="excerpt"><p>행 수와 열 수가 같아도 기록 순서가 바뀌면 다른 기록의 예측을 볼 수 있습니다.</p>
+<p>연습용 표를 파일 대신 메모리에 저장하고 다시 읽어 순서를 확인합니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Data_validation" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('저장한 순서 확인','표의 크기만 같으면 같은 주문끼리 비교할 수 있을까요?',
+'저장 전과 다시 읽은 뒤에 <mark class="hl">각 행의 값과 순서</mark>가 같은지 확인합니다.',
+'배달 거리를 저장하기 전과 다시 읽은 뒤 비교','',[P('다시 읽은 표','원래 순서|순서 변경|값 변경')],
+'다시 읽은 표의 순서나 값을 바꿔 보세요. 몇 번째 행에서 차이가 보이나요?',i=>{
+ const a=['가 · 2km','나 · 4km','다 · 1km'],b=[a,[a[1],a[0],a[2]],[a[0],a[1],'다 · 3km']][i],n=a.filter((s,j)=>s!==b[j]).length
+ return [c4Table(['위치','저장 전','다시 읽은 뒤'],a.map((s,j)=>[j+1+'번째',s,b[j]]),(r,j)=>j===2?(a[r]===b[r]?1:2):0),
+ [['비교 결과',n?'불일치':'일치'],['전체 행','3개'],['다른 행',n+'개']],
+ ['세 행 모두 같은 위치에 같은 주문과 배달 거리가 있습니다.','첫째 행과 둘째 행의 순서가 바뀌어 서로 다른 주문끼리 비교하게 됩니다.','순서는 그대로지만 셋째 행의 배달 거리가 1km에서 3km로 달라졌습니다.'][i]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

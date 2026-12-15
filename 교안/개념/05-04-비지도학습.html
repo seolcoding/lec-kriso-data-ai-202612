@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>비지도학습 · 5교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 실습 준비</span><span>비지도학습</span></div>
+<h1 class="title">방문 횟수만 보고도 고객을 묶을 수 있을까요?</h1><p class="msg" id="def">비지도학습은 <mark class="hl">target 없이</mark> 비슷한 기록의 모임이나 드문 패턴을 찾습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">고객 6명의 한 달 방문 횟수 · 한 점이 한 명</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="40" y1="193" x2="676" y2="193" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="40" y1="193" x2="40" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="40" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="146" y1="193" x2="146" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="146" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="252" y1="193" x2="252" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="252" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">8</text><line x1="358" y1="193" x2="358" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="358" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">12</text><line x1="464" y1="193" x2="464" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="464" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">16</text><line x1="570" y1="193" x2="570" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="570" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">20</text><line x1="676" y1="193" x2="676" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="676" y="218" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">24</text><circle cx="93" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="93" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">2</text><circle cx="119.5" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="119.5" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">3</text><circle cx="172.5" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="172.5" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">5</text><circle cx="437.5" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="437.5" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">15</text><circle cx="517" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="517" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">18</text><circle cx="596.5" cy="136" r="10" fill="#58697a" stroke="white" stroke-width="2"/><text x="596.5" y="114" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">21</text></svg></div>
+<div id="stats"><div><small>입력한 열</small><strong>방문 횟수</strong></div><div><small>target</small><strong>없음</strong></div><div><small>표시한 그룹</small><strong>구분 전</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>두 그룹을 표시해 보세요. 방문 횟수 외에 고객 등급을 미리 입력했나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">고객마다 방문 횟수 한 개만 있고 미리 정해 둔 고객 등급은 없습니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</span><em id="page">90 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c90" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-03-지도학습.html" aria-label="이전 개념" title="이전 · 지도학습">←</a><output id="pos">90 / 148</output><a class="arrow" id="next" href="05-05-분류와-회귀.html" aria-label="다음 개념" title="다음 · 분류와 회귀">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">비지도학습</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</p>
+<div class="excerpt"><p>비지도학습(Unsupervised Learning)은 target을 주지 않고 데이터에서 비슷한 기록으로 구성된 군집이나 드문 패턴을 찾습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/비지도_학습" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('비지도학습','방문 횟수만 보고도 고객을 묶을 수 있을까요?',
+'비지도학습은 <mark class="hl">target 없이</mark> 비슷한 기록의 모임이나 드문 패턴을 찾습니다.',
+'고객 6명의 한 달 방문 횟수 · 한 점이 한 명','',[P('표시 방법','원래 기록|두 그룹',0)],
+'두 그룹을 표시해 보세요. 방문 횟수 외에 고객 등급을 미리 입력했나요?',on=>[
+ groups5(visit5,[0,0,0,1,1,1].map(i=>on?i:-1)),
+ [['입력한 열','방문 횟수'],['target','없음'],['표시한 그룹',on?'2개':'구분 전']],
+ on?'방문 횟수가 2~5회인 고객과 15~21회인 고객이 각각 한 그룹으로 묶였습니다.':'고객마다 방문 횟수 한 개만 있고 미리 정해 둔 고객 등급은 없습니다.'
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

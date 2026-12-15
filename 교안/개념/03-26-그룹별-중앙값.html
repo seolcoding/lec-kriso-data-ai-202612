@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>그룹별 중앙값 · 3교시 · 6단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 6단계</span><span>그룹별 중앙값</span></div>
+<h1 class="title">포장 주문과 배달 주문의 소요 시간을 함께 비교해도 될까요?</h1><p class="msg" id="def">그룹에 따라 값의 중심이 다르면 <mark class="hl">같은 그룹 안에서 중앙값</mark>을 구합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 주문 · 포장 3건, 배달 3건의 소요 시간</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="8" y="41" width="704" height="53" fill="#f3f7fb" rx="7" stroke="none"/><text x="96" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">주문 방식</text><text x="272" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">첫 주문</text><text x="448" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">둘째 주문</text><text x="624" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">셋째 주문</text><line x1="8" y1="152" x2="712" y2="152" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="11" y="100" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="96" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">포장</text><rect x="187" y="100" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="272" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">3분</text><rect x="363" y="100" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="448" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">5분</text><rect x="539" y="100" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="624" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">7분</text><line x1="8" y1="208" x2="712" y2="208" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="11" y="156" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="96" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">배달</text><rect x="187" y="156" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="272" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">15분</text><rect x="363" y="156" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="448" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">20분</text><rect x="539" y="156" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="624" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">28분</text></svg></div>
+<div id="stats"><div><small>선택한 범위</small><strong>전체</strong></div><div><small>주문 수</small><strong>6건</strong></div><div><small>중앙값</small><strong>11분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>전체 주문의 중앙값과 주문 방식별 중앙값을 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">전체 여섯 건의 가운데 두 값은 7분과 15분이어서 중앙값은 11분입니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</span><em id="page">52 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c52" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-25-최빈값과-지정값으로-채우기.html" aria-label="이전 개념" title="이전 · 최빈값과 지정값으로 채우기">←</a><output id="pos">52 / 148</output><a class="arrow" id="next" href="03-27-피벗-테이블.html" aria-label="다음 개념" title="다음 · 피벗 테이블">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">그룹별 중앙값</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</p>
+<div class="excerpt"><p>운전상태에 따라 측정값의 중심이 다르다면 같은 상태의 기록끼리 비교할 수 있습니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/중앙값" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('그룹별 중앙값','포장 주문과 배달 주문의 소요 시간을 함께 비교해도 될까요?',
+ '그룹에 따라 값의 중심이 다르면 <mark class="hl">같은 그룹 안에서 중앙값</mark>을 구합니다.',
+ '카페 주문 · 포장 3건, 배달 3건의 소요 시간','',[P('중앙값을 구할 범위','전체|포장|배달')],
+ '전체 주문의 중앙값과 주문 방식별 중앙값을 비교해 보세요.',n=>{
+ const r=c3orders.filter((v,i)=>!n||i===n-1),a=r.flatMap(v=>v.slice(1))
+ return [c3table(['주문 방식','첫 주문','둘째 주문','셋째 주문'],c3orders.map(([g,...v])=>[g,...v.map(t=>t+'분')]),(i,j,v)=>!n||i===n-1?n&&j===2?orange:sea:muted),
+ [['선택한 범위',n?r[0][0]:'전체'],['주문 수',a.length+'건'],['중앙값',c3mid(a)+'분']],n?`${r[0][0]} 주문 세 건만 보면 가운데 값은 ${c3mid(a)}분입니다.`:'전체 여섯 건의 가운데 두 값은 7분과 15분이어서 중앙값은 11분입니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

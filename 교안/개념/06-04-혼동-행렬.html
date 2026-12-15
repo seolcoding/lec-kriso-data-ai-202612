@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>혼동 행렬 · 6교시 · 13단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 13단계</span><span>혼동 행렬</span></div>
+<h1 class="title">메일 10통 중 어떤 메일을 잘못 분류했을까요?</h1><p class="msg" id="def">혼동 행렬은 <mark class="hl">행에 실제 값, 열에 예측값</mark>을 놓고 각 조합의 건수를 셉니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">스팸 확률이 임계값 이상이면 스팸(1)으로 분류</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="324" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">일반 예측 (0)</text><text x="551" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">스팸 예측 (1)</text><text x="121" y="96" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 일반 (0)</text><text x="121" y="193" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 스팸 (1)</text><rect x="215" y="47" width="218" height="87" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><text x="324" y="92" fill="#0a57a4" text-anchor="middle" font-size="28" font-weight="700">5통</text><text x="324" y="118" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">TN</text><rect x="442" y="47" width="218" height="87" fill="#fff0e7" rx="7" stroke="#a54922"/><text x="551" y="92" fill="#a54922" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="118" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">FP</text><rect x="215" y="145" width="218" height="87" fill="#fff0e7" rx="7" stroke="#a54922"/><text x="324" y="190" fill="#a54922" text-anchor="middle" font-size="28" font-weight="700">1통</text><text x="324" y="216" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">FN</text><rect x="442" y="145" width="218" height="87" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><text x="551" y="190" fill="#0a57a4" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="216" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">TP</text></svg></div>
+<div id="stats"><div><small>맞게 분류</small><strong>7통</strong></div><div><small>잘못 분류</small><strong>3통</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>임계값을 바꾸면서 두 행의 합과 두 열의 합 중 무엇이 그대로인지 살펴보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">스팸으로 예측한 메일은 4통이고, 실제 스팸은 임계값과 관계없이 3통입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</span><em id="page">123 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c123" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-03-점검-비용.html" aria-label="이전 개념" title="이전 · 점검 비용">←</a><output id="pos">123 / 148</output><a class="arrow" id="next" href="06-05-실제-이상인-경우-TP와-FN.html" aria-label="다음 개념" title="다음 · 실제 이상인 경우 · TP와 FN">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">혼동 행렬</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</p>
+<div class="excerpt"><p>혼동 행렬(Confusion Matrix)은 실제 값과 예측값의 조합별로 건수를 집계한 표입니다.</p>
+<p>행은 실제, 열은 예측이고 정상 0, 이상 1 순으로 놓습니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('혼동 행렬','메일 10통 중 어떤 메일을 잘못 분류했을까요?',
+'혼동 행렬은 <mark class="hl">행에 실제 값, 열에 예측값</mark>을 놓고 각 조합의 건수를 셉니다.',mailCaption6,'',[threshold6()],
+'임계값을 바꾸면서 두 행의 합과 두 열의 합 중 무엇이 그대로인지 살펴보세요.',t=>{
+ const a=score6(t)
+ return [mat6(a),[['맞게 분류',a.tp+a.tn+'통'],['잘못 분류',a.fp+a.fn+'통']],`스팸으로 예측한 메일은 ${a.tp+a.fp}통이고, 실제 스팸은 임계값과 관계없이 3통입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

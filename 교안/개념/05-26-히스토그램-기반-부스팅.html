@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>히스토그램 기반 부스팅 · 5교시 · 11단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 11단계</span><span>히스토그램 기반 부스팅</span></div>
+<h1 class="title">비슷한 거리들을 묶으면 어떤 경계를 살펴볼까요?</h1><p class="msg" id="def">거리처럼 연속적인 값을 <mark class="hl">구간으로 묶어</mark> 트리의 분할 경계를 찾습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 거리(km) · 구간의 왼쪽 값은 포함하고 오른쪽 값은 제외</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="47" y="35" width="150" height="145" fill="#e6f1fb" rx="7" stroke="none"/><text x="122" y="79" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">3건</text><circle cx="82.5" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="122" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="161.5" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><rect x="205" y="35" width="150" height="145" fill="#f3f7fb" rx="7" stroke="none"/><text x="280" y="79" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">1건</text><circle cx="280" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><rect x="363" y="35" width="150" height="145" fill="#e6f1fb" rx="7" stroke="none"/><text x="438" y="79" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">2건</text><circle cx="398.5" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="438" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><rect x="521" y="35" width="150" height="145" fill="#f3f7fb" rx="7" stroke="none"/><text x="596" y="79" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">1건</text><circle cx="596" cy="137" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><line x1="43" y1="190" x2="675" y2="190" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="43" y1="190" x2="43" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="43" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="201" y1="190" x2="201" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="201" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">2</text><line x1="359" y1="190" x2="359" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="359" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="517" y1="190" x2="517" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="517" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">6</text><line x1="675" y1="190" x2="675" y2="195" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="675" y="215" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">8</text></svg></div>
+<div id="stats"><div><small>구간 수</small><strong>4개</strong></div><div><small>구간 사이 경계</small><strong>3개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>구간 폭을 넓혀 보세요. 1km와 3km가 같은 구간에 들어가나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">폭이 2km일 때 1km와 3km는 서로 다른 구간에 들어갑니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</span><em id="page">112 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c112" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-25-학습률과-트리-수.html" aria-label="이전 개념" title="이전 · 학습률과 트리 수">←</a><output id="pos">112 / 148</output><a class="arrow" id="next" href="05-27-군집과-K-평균.html" aria-label="다음 개념" title="다음 · 군집과 K-평균">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">히스토그램 기반 부스팅</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</p>
+<div class="excerpt"><p>히스토그램 기반 부스팅은 연속적인 값을 구간으로 묶어 나눌 경계를 찾습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Gradient_boosting" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('히스토그램 기반 부스팅','비슷한 거리들을 묶으면 어떤 경계를 살펴볼까요?',
+'거리처럼 연속적인 값을 <mark class="hl">구간으로 묶어</mark> 트리의 분할 경계를 찾습니다.',
+'배달 거리(km) · 구간의 왼쪽 값은 포함하고 오른쪽 값은 제외','',[P('구간 폭','2km|4km')],
+'구간 폭을 넓혀 보세요. 1km와 3km가 같은 구간에 들어가나요?',j=>{
+ const w=j?4:2,k=8/w,a=[.5,1,1.5,3,4.5,5,7]
+ return [each(seq(k),i=>{
+ const l=i*w,x=43+79*l,values=a.filter(v=>v>=l&&v<l+w)
+ return box(x+4,35,w*79-8,145,i%2?fog:mint)+text(x+39.5*w,79,values.length+'건',sea,700,20)+each(values,v=>circle(43+v*79,137,10))
+ })+axis(seq(k+1).map(i=>i*w),v=>43+v*79,190),
+ [['구간 수',k+'개'],['구간 사이 경계',k-1+'개']],
+ `폭이 ${w}km일 때 1km와 3km는 ${j?'같은 구간에 들어갑니다':'서로 다른 구간에 들어갑니다'}.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

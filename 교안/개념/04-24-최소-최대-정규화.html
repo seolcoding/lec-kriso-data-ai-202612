@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>최소·최대 정규화 · 4교시 · 9단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 9단계</span><span>최소·최대 정규화</span></div>
+<h1 class="title">10분과 30분 사이의 20분은 어떤 값으로 바뀔까요?</h1><p class="msg" id="def">학습용 <mark class="hl">최솟값을 0, 최댓값을 1</mark>로 바꾸고 그 사이의 위치를 구합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">학습용 주문의 예상 시간 · 최솟값 10분, 최댓값 30분</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="69" y="105" width="582" height="48" fill="#e6f1fb" rx="6" stroke="none"/><line x1="69" y1="153" x2="651" y2="153" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="69" y1="153" x2="69" y2="158" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="69" y="178" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="214.5" y1="153" x2="214.5" y2="158" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="214.5" y="178" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0.25</text><line x1="360" y1="153" x2="360" y2="158" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="360" y="178" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0.5</text><line x1="505.5" y1="153" x2="505.5" y2="158" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="505.5" y="178" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0.75</text><line x1="651" y1="153" x2="651" y2="158" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="651" y="178" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">1</text><text x="360" y="48" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">20분</text><line x1="360" y1="62" x2="360" y2="102" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(360 102) rotate(90)"/><circle cx="360" cy="129" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="360" cy="129" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="360" y="221" fill="#58697a" text-anchor="middle" font-size="17" font-weight="500">학습용 최솟값 0에서 최댓값 1까지</text></svg></div>
+<div id="stats"><div><small>정규화한 값</small><strong>0.5</strong></div><div><small>원래 시간</small><strong>20분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>10분, 20분, 30분을 차례대로 선택해 보세요. 변환된 값의 간격도 같을까요?</p></div>
+</div>
+<div class="call" id="readout" role="status">학습용 최솟값을 빼고 범위의 폭으로 나누면 (20 − 10) ÷ 20 = 0.5입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">80 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c80" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-23-스케일링.html" aria-label="이전 개념" title="이전 · 스케일링">←</a><output id="pos">80 / 148</output><a class="arrow" id="next" href="04-25-표준화.html" aria-label="다음 개념" title="다음 · 표준화">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">최소·최대 정규화</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</p>
+<div class="excerpt"><p>최소·최대 정규화(Min-Max Scaling)는 학습용 최솟값을 0, 최댓값을 1로 바꿉니다.</p>
+<p>그 사이는 원래 값의 상대적인 위치에 따라 정합니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Feature_scaling" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('최소·최대 정규화','10분과 30분 사이의 20분은 어떤 값으로 바뀔까요?',
+'학습용 <mark class="hl">최솟값을 0, 최댓값을 1</mark>로 바꾸고 그 사이의 위치를 구합니다.',
+'학습용 주문의 예상 시간 · 최솟값 10분, 최댓값 30분','',[R('예상 시간',10,30,20,1,'분')],
+'10분, 20분, 30분을 차례대로 선택해 보세요. 변환된 값의 간격도 같을까요?',n=>{
+ const v=(n-10)/20
+ return [c4Scale(v,0,1,n+'분',[0,0.25,0.5,0.75,1]),[['정규화한 값',v],['원래 시간',n+'분']],
+ `학습용 최솟값을 빼고 범위의 폭으로 나누면 (${n} − 10) ÷ 20 = ${v}입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

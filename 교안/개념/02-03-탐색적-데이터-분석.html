@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>탐색적 데이터 분석 · 2교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 실습 준비</span><span>탐색적 데이터 분석</span></div>
+<h1 class="title">배달 기록에서 어떤 차이를 살펴볼까요?</h1><p class="msg" id="def">탐색적 데이터 분석(EDA)은 표와 그림으로 <mark class="hl">분포와 열 사이의 관계</mark>를 살펴봅니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 4건 · 날씨에 따른 배달 시간</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="68" y1="191" x2="668" y2="191" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="68" y1="191" x2="68" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="68" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="188" y1="191" x2="188" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="188" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">10</text><line x1="308" y1="191" x2="308" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="308" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">20</text><line x1="428" y1="191" x2="428" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="428" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">30</text><line x1="548" y1="191" x2="548" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="548" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">40</text><line x1="668" y1="191" x2="668" y2="196" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="668" y="216" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">50</text><text x="687" y="240" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">시간(분)</text><text x="38" y="111" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">전체</text><line x1="68" y1="105" x2="668" y2="105" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><circle cx="248" cy="105" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="248" cy="105" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="248" y="84" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">15분</text><circle cx="476" cy="105" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="476" cy="105" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="476" y="84" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">34분</text><circle cx="332" cy="105" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="332" cy="105" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="332" y="84" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">22분</text><circle cx="548" cy="105" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="548" cy="105" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="548" y="84" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">40분</text></svg></div>
+<div id="stats"><div><small>가장 짧은 시간</small><strong>15분</strong></div><div><small>가장 긴 시간</small><strong>40분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달 시간을 날씨별로 나누어 보세요. 어느 날씨에 배달이 더 오래 걸렸나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">배달 시간은 15분에서 40분 사이에 퍼져 있습니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　실습 준비</span><em id="page">3 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c3" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-02-feature.html" aria-label="이전 개념" title="이전 · feature">←</a><output id="pos">3 / 148</output><a class="arrow" id="next" href="02-04-데이터프레임과-표의-크기.html" aria-label="다음 개념" title="다음 · 데이터프레임과 표의 크기">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">탐색적 데이터 분석</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　실습 준비</p>
+<div class="excerpt"><p>데이터의 분포와 열 간의 관계를 표와 그래프로 살펴보는 과정을 탐색적 데이터 분석(EDA)이라고 합니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Exploratory_data_analysis" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('탐색적 데이터 분석','배달 기록에서 어떤 차이를 살펴볼까요?',
+'탐색적 데이터 분석(EDA)은 표와 그림으로 <mark class="hl">분포와 열 사이의 관계</mark>를 살펴봅니다.',
+'배달 4건 · 날씨에 따른 배달 시간','',[P('살펴볼 내용','전체 분포|날씨별 차이')],
+'배달 시간을 날씨별로 나누어 보세요. 어느 날씨에 배달이 더 오래 걸렸나요?',n=>{
+ const X=t=>68+t*12,Y=i=>n?(i%2?147:61):105
+ return [axis([0,10,20,30,40,50],X,191)+text(687,240,'시간(분)',muted,550,16)+
+ each(n?['맑음','비']:['전체'],(s,i)=>text(38,Y(i)+6,s,muted,600)+line(68,Y(i),668,Y(i)))+
+ each(delivery2,([d,w,t],i)=>dot(X(parseInt(t)),Y(i),n&&i%2?orange:sea)+text(X(parseInt(t)),Y(i)-21,t,ink,600)),
+ n?[['맑은 날','15~22분'],['비 오는 날','34~40분']]:[['가장 짧은 시간','15분'],['가장 긴 시간','40분']],
+ n?'네 건 중 비 오는 날의 배달 시간이 더 길지만, 날씨가 원인이라고 단정할 수 없습니다.':'배달 시간은 15분에서 40분 사이에 퍼져 있습니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

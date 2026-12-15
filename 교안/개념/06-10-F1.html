@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>F1 · 6교시 · 13단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 13단계</span><span>F1</span></div>
+<h1 class="title">정밀도와 재현율을 한 점수로 비교할 수 있을까요?</h1><p class="msg" id="def">F1은 <mark class="hl">정밀도와 재현율의 조화평균</mark>입니다. 둘 중 하나가 낮으면 F1도 낮아집니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">스팸 확률이 임계값 이상이면 스팸(1)으로 분류</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="155" y="53.666666666666664" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">정밀도</text><rect x="175" y="32.666666666666664" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="32.666666666666664" width="192.5" height="30" fill="#386693" rx="7" stroke="none"/><text x="580" y="53.666666666666664" fill="#386693" text-anchor="start" font-size="20" font-weight="700">0.500</text><text x="155" y="129" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">재현율</text><rect x="175" y="108" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="108" width="256.66666666666663" height="30" fill="#a54922" rx="7" stroke="none"/><text x="580" y="129" fill="#a54922" text-anchor="start" font-size="20" font-weight="700">0.667</text><text x="155" y="204.33333333333334" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">F1</text><rect x="175" y="183.33333333333334" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="183.33333333333334" width="220" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="204.33333333333334" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0.571</text></svg></div>
+<div id="stats"><div><small>F1</small><strong>0.571</strong></div><div><small>TP</small><strong>2통</strong></div><div><small>FP / FN</small><strong>2통 / 1통</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>임계값을 50%에서 90%로 높여 보세요. 정밀도가 1이면 F1도 1일까요?</p></div>
+</div>
+<div class="call" id="readout" role="status">정밀도가 0.500이고 재현율이 0.667일 때 F1은 약 0.571입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</span><em id="page">129 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c129" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-09-재현율.html" aria-label="이전 개념" title="이전 · 재현율">←</a><output id="pos">129 / 148</output><a class="arrow" id="next" href="06-11-임계값과-판정.html" aria-label="다음 개념" title="다음 · 임계값과 판정">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">F1</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</p>
+<div class="excerpt"><p>F1 점수(F1 Score)는 정밀도와 재현율의 조화평균입니다.</p>
+<p>두 지표를 함께 고려할 때 씁니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/F1_score" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('F1','정밀도와 재현율을 한 점수로 비교할 수 있을까요?',
+'F1은 <mark class="hl">정밀도와 재현율의 조화평균</mark>입니다. 둘 중 하나가 낮으면 F1도 낮아집니다.',mailCaption6,'',[threshold6()],
+'임계값을 50%에서 90%로 높여 보세요. 정밀도가 1이면 F1도 1일까요?',t=>{
+ const a=score6(t)
+ return [bars6([['정밀도',a.pr,round(a.pr,3),blue],['재현율',a.rc,round(a.rc,3),orange],['F1',a.f1,round(a.f1,3)]]),[['F1',round(a.f1,3)],['TP',a.tp+'통'],['FP / FN',a.fp+'통 / '+a.fn+'통']],`정밀도가 ${round(a.pr,3)}이고 재현율이 ${round(a.rc,3)}일 때 F1은 약 ${round(a.f1,3)}입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

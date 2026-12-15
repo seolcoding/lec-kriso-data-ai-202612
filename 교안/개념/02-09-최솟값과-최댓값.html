@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>최솟값과 최댓값 · 2교시 · 1단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 1단계</span><span>최솟값과 최댓값</span></div>
+<h1 class="title">카페 손님들은 몇 분씩 기다렸을까요?</h1><p class="msg" id="def">가장 작은 값과 가장 큰 값을 확인하면 <mark class="hl">기록의 범위</mark>를 알 수 있습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 손님 5명의 대기 시간</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="68" y="31" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">손님 A</text><rect x="123" y="8" width="161" height="32" fill="#a9c3da" rx="4" stroke="none"/><text x="296" y="31" fill="#131b24" text-anchor="start" font-size="17" font-weight="600">7분</text><text x="68" y="80" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">손님 B</text><rect x="123" y="57" width="92" height="32" fill="#0a57a4" rx="4" stroke="none"/><text x="227" y="80" fill="#131b24" text-anchor="start" font-size="17" font-weight="600">4분 · 최소</text><text x="68" y="129" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">손님 C</text><rect x="123" y="106" width="345" height="32" fill="#a54922" rx="4" stroke="none"/><text x="480" y="129" fill="#131b24" text-anchor="start" font-size="17" font-weight="600">15분 · 최대</text><text x="68" y="178" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">손님 D</text><rect x="123" y="155" width="92" height="32" fill="#0a57a4" rx="4" stroke="none"/><text x="227" y="178" fill="#131b24" text-anchor="start" font-size="17" font-weight="600">4분 · 최소</text><text x="68" y="227" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">손님 E</text><rect x="123" y="204" width="230" height="32" fill="#a9c3da" rx="4" stroke="none"/><text x="365" y="227" fill="#131b24" text-anchor="start" font-size="17" font-weight="600">10분</text></svg></div>
+<div id="stats"><div><small>최솟값</small><strong>4분</strong></div><div><small>최댓값</small><strong>15분</strong></div><div><small>두 값의 차이</small><strong>11분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>손님 C의 대기 시간을 15분에서 2분으로 바꾸고, 범위가 어떻게 달라지는지 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">다섯 명의 대기 시간은 4분부터 15분까지이며, 가장 긴 시간과 짧은 시간은 11분 차이입니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　1단계 표 읽기</span><em id="page">9 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c9" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-08-결측치.html" aria-label="이전 개념" title="이전 · 결측치">←</a><output id="pos">9 / 148</output><a class="arrow" id="next" href="02-10-조건에-맞는-행-선택.html" aria-label="다음 개념" title="다음 · 조건에 맞는 행 선택">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">최솟값과 최댓값</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　1단계 표 읽기</p>
+<div class="excerpt"><p>가장 작은 값과 가장 큰 값을 보면 측정값의 범위를 알 수 있습니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Sample_maximum_and_minimum" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('최솟값과 최댓값','카페 손님들은 몇 분씩 기다렸을까요?',
+'가장 작은 값과 가장 큰 값을 확인하면 <mark class="hl">기록의 범위</mark>를 알 수 있습니다.',
+'카페 손님 5명의 대기 시간','',[R('손님 C의 대기 시간',1,20,15,1,'분')],
+'손님 C의 대기 시간을 15분에서 2분으로 바꾸고, 범위가 어떻게 달라지는지 보세요.',v=>{
+ const a=wait2.map(([s,t])=>s==='C'?v:t),lo=Math.min(...a),hi=Math.max(...a)
+ return [each(a,(t,i)=>{const c=t===lo?sea:t===hi?orange:'#a9c3da',y=8+i*49
+ return text(68,y+23,'손님 '+wait2[i][0])+box(123,y,t*23,32,c,4)+text(135+t*23,y+23,t+'분'+(t===lo?' · 최소':t===hi?' · 최대':''),ink,600,17,'start')}),
+ [['최솟값',lo+'분'],['최댓값',hi+'분'],['두 값의 차이',(hi-lo)+'분']],`다섯 명의 대기 시간은 ${lo}분부터 ${hi}분까지이며, 가장 긴 시간과 짧은 시간은 ${hi-lo}분 차이입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

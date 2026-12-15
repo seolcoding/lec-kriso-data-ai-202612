@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>예측과 실제 · 6교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 실습 준비</span><span>예측과 실제</span></div>
+<h1 class="title">스팸으로 분류한 메일은 모두 스팸일까요?</h1><p class="msg" id="def">모델이 판단한 값은 <mark class="hl">예측</mark>이고, 직접 확인한 결과는 실제 값입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">메일 한 통 · 일반 0, 스팸 1</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="21" y="59" width="198" height="130" fill="#f3f7fb" rx="10" stroke="none"/><text x="120" y="106" fill="#58697a" text-anchor="middle" font-size="18" font-weight="650">모델의 예측</text><text x="120" y="153" fill="#131b24" text-anchor="middle" font-size="21" font-weight="700">스팸 (1)</text><line x1="223" y1="124" x2="256" y2="124" stroke="#58697a" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#58697a" stroke-width="2" transform="translate(256 124) rotate(0)"/><rect x="261" y="59" width="198" height="130" fill="#f3f7fb" rx="10" stroke="none"/><text x="360" y="106" fill="#58697a" text-anchor="middle" font-size="18" font-weight="650">직접 확인</text><text x="360" y="153" fill="#131b24" text-anchor="middle" font-size="21" font-weight="700">일반 (0)</text><line x1="463" y1="124" x2="496" y2="124" stroke="#58697a" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#58697a" stroke-width="2" transform="translate(496 124) rotate(0)"/><rect x="501" y="59" width="198" height="130" fill="#e6f1fb" rx="10" stroke="#0a57a4"/><text x="600" y="106" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">비교 결과</text><text x="600" y="153" fill="#0a57a4" text-anchor="middle" font-size="21" font-weight="700">불일치</text></svg></div>
+<div id="stats"><div><small>예측값</small><strong>1</strong></div><div><small>실제 값</small><strong>0</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>모델의 예측을 고정하고 실제 결과를 바꿔 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">모델의 예측은 스팸 (1), 실제 분류는 일반 (0)입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　실습 준비</span><em id="page">120 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c120" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-33-중요도와-원인의-구분.html" aria-label="이전 개념" title="이전 · 중요도와 원인의 구분">←</a><output id="pos">120 / 148</output><a class="arrow" id="next" href="06-02-평가-지표.html" aria-label="다음 개념" title="다음 · 평가 지표">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">예측과 실제</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　실습 준비</p>
+<div class="excerpt"><p>예측과 실제를 구분합니다. 모델이 이상이라고 판단하면 예측은 1이고, 실제 점검에서 이상으로 확인돼야 실제 값이 1입니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('예측과 실제','스팸으로 분류한 메일은 모두 스팸일까요?',
+'모델이 판단한 값은 <mark class="hl">예측</mark>이고, 직접 확인한 결과는 실제 값입니다.','메일 한 통 · 일반 0, 스팸 1','',[P('모델의 예측','일반|스팸',1),P('직접 확인한 결과','일반|스팸')],
+'모델의 예측을 고정하고 실제 결과를 바꿔 보세요.',(p,s)=>{
+ const msg=['일반 (0)','스팸 (1)']
+ return [flow6([['모델의 예측',msg[p]],['직접 확인',msg[s]],['비교 결과',p===s?'일치':'불일치']],2),
+ [['예측값',p],['실제 값',s]],`모델의 예측은 ${msg[p]}, 실제 분류는 ${msg[s]}입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

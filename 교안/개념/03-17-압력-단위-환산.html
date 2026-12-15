@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>압력 단위 환산 · 3교시 · 5단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 5단계</span><span>압력 단위 환산</span></div>
+<h1 class="title">공기압 250과 2.5가 같은 값일 수 있을까요?</h1><p class="msg" id="def">단위를 확인하고 <mark class="hl">kPa로 기록된 값만</mark> 100으로 나누면 bar로 비교할 수 있습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">두 압력계에서 읽은 공기압</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="8" y="41" width="704" height="53" fill="#f3f7fb" rx="7" stroke="none"/><text x="96" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">압력계</text><text x="272" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">원래 기록</text><text x="448" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">적용한 계산</text><text x="624" y="74" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">비교할 값</text><line x1="8" y1="152" x2="712" y2="152" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="96" y="130" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">A</text><text x="272" y="130" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">250 kPa</text><text x="448" y="130" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">÷ 100</text><rect x="539" y="100" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="624" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">2.5 bar</text><line x1="8" y1="208" x2="712" y2="208" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="96" y="186" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">B</text><text x="272" y="186" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">2.5 bar</text><text x="448" y="186" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">없음</text><rect x="539" y="156" width="170" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="624" y="186" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">2.5 bar</text></svg></div>
+<div id="stats"><div><small>압력계 A</small><strong>2.5 bar</strong></div><div><small>압력계 B</small><strong>2.5 bar</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>압력계 A의 값을 바꾸고 두 압력계가 같은 압력을 나타내는 지점을 찾아보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">250kPa는 2.5bar이므로 두 압력의 차이는 0bar입니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　5단계 값의 타당성 판단</span><em id="page">43 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c43" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-16-특정-값만-결측치로-바꾸기.html" aria-label="이전 개념" title="이전 · 특정 값만 결측치로 바꾸기">←</a><output id="pos">43 / 148</output><a class="arrow" id="next" href="03-18-IQR로-경계-정하기.html" aria-label="다음 개념" title="다음 · IQR로 경계 정하기">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">압력 단위 환산</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　5단계 값의 타당성 판단</p>
+<div class="excerpt"><p>같은 압력도 단위에 따라 숫자가 달라집니다.</p>
+<p>기준표에서 kPa로 확인된 값만 100으로 나눕니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Pascal_(unit)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('압력 단위 환산','공기압 250과 2.5가 같은 값일 수 있을까요?',
+ '단위를 확인하고 <mark class="hl">kPa로 기록된 값만</mark> 100으로 나누면 bar로 비교할 수 있습니다.',
+ '두 압력계에서 읽은 공기압','',[R('압력계 A',200,300,250,10,'kPa'),P('단위 통일','그대로|bar로 변환',1)],
+ '압력계 A의 값을 바꾸고 두 압력계가 같은 압력을 나타내는 지점을 찾아보세요.',(n,on)=>{
+ const v=n/100
+ return [c3table(['압력계','원래 기록','적용한 계산','비교할 값'],[['A',n+' kPa',on?'÷ 100':'없음',on?v+' bar':n+' kPa'],['B','2.5 bar','없음','2.5 bar']],(i,j)=>j===3?on?sea:orange:ink),
+ [['압력계 A',on?v+' bar':n+' kPa'],['압력계 B','2.5 bar']],on?`${n}kPa는 ${v}bar이므로 두 압력의 차이는 ${f(dist(v,2.5))}bar입니다.`:'두 압력계가 서로 다른 단위를 쓰므로 숫자만 비교할 수 없습니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

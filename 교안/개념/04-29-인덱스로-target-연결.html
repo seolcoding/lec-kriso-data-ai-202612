@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>인덱스로 target 연결 · 4교시 · 9단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 9단계</span><span>인덱스로 target 연결</span></div>
+<h1 class="title">주문 순서가 바뀌어도 지연 여부를 맞게 붙일 수 있을까요?</h1><p class="msg" id="def">X만 표준화한 뒤 <mark class="hl">원래 인덱스</mark>를 기준으로 같은 주문의 target을 붙입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">원래 지연 여부 · 인덱스 3은 0, 인덱스 8은 1</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="41" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="126.66666666666667" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">인덱스</text><text x="360" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">X · 표준화한 거리</text><text x="593.3333333333334" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">target · 지연 여부</text><line x1="10" y1="147" x2="710" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="15" y="89" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="126.66666666666667" y="122" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">8</text><rect x="248.33333333333331" y="89" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="360" y="122" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1</text><rect x="481.6666666666667" y="89" width="223.33333333333334" height="54" fill="#fff0e7" rx="7" stroke="none"/><text x="593.3333333333334" y="122" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">1</text><line x1="10" y1="209" x2="710" y2="209" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3</text><text x="360" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">-1</text><text x="593.3333333333334" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text></svg></div>
+<div id="stats"><div><small>첫 행의 인덱스</small><strong>8</strong></div><div><small>첫 행의 target</small><strong>1</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>X의 행 순서를 바꿔 보세요. 인덱스 8에 붙는 지연 여부도 바뀌나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">인덱스 8의 주문은 첫째 행에 있으며 지연 여부는 원래 값인 1입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">85 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c85" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-28-표준화-결과-검증.html" aria-label="이전 개념" title="이전 · 표준화 결과 검증">←</a><output id="pos">85 / 148</output><a class="arrow" id="next" href="04-30-저장한-순서-확인.html" aria-label="다음 개념" title="다음 · 저장한 순서 확인">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">인덱스로 target 연결</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</p>
+<div class="excerpt"><p>모델에 넣을 X만 표준화합니다.</p>
+<p>이상여부는 원래 인덱스를 기준으로 같은 기록에 다시 붙입니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Pandas_(software)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('인덱스로 target 연결','주문 순서가 바뀌어도 지연 여부를 맞게 붙일 수 있을까요?',
+'X만 표준화한 뒤 <mark class="hl">원래 인덱스</mark>를 기준으로 같은 주문의 target을 붙입니다.',
+'원래 지연 여부 · 인덱스 3은 0, 인덱스 8은 1','',[P('X의 인덱스 순서','3 → 8|8 → 3',1)],
+'X의 행 순서를 바꿔 보세요. 인덱스 8에 붙는 지연 여부도 바뀌나요?',b=>{
+ const a=b?[8,3]:[3,8]
+ return [c4Table(['인덱스','X · 표준화한 거리','target · 지연 여부'],a.map(i=>[i,i===8?1:-1,+(i===8)]),(i,j)=>a[i]===8?(j===2?2:1):0),
+ [['첫 행의 인덱스',a[0]],['첫 행의 target',b?1:0]],
+ `인덱스 8의 주문은 ${b?'첫':'둘'}째 행에 있으며 지연 여부는 원래 값인 1입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

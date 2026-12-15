@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>산점도 · 2교시 · 3단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 3단계</span><span>산점도</span></div>
+<h1 class="title">공부 시간이 같은 두 학생은 시험 점수도 같을까요?</h1><p class="msg" id="def">산점도의 <mark class="hl">점 하나가 학생 한 명</mark>입니다. 점의 색은 합격 여부를 나타냅니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">학생 10명 · 파란 점은 합격, 주황 점은 불합격</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="78" y1="200" x2="568" y2="200" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="78" y1="200" x2="78" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="78" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="176" y1="200" x2="176" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="176" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">1</text><line x1="274" y1="200" x2="274" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="274" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">2</text><line x1="372" y1="200" x2="372" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="372" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">3</text><line x1="470" y1="200" x2="470" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="470" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="568" y1="200" x2="568" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="568" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">5</text><text x="648" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">공부 시간(h)</text><text x="5" y="15" fill="#58697a" text-anchor="start" font-size="15" font-weight="500">점수(점)</text><line x1="78" y1="200" x2="620" y2="200" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="206" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">50</text><line x1="78" y1="165.7" x2="620" y2="165.7" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="171.7" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">60</text><line x1="78" y1="131.39999999999998" x2="620" y2="131.39999999999998" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="137.39999999999998" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">70</text><line x1="78" y1="97.1" x2="620" y2="97.1" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="103.1" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">80</text><line x1="78" y1="62.79999999999998" x2="620" y2="62.79999999999998" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="68.79999999999998" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">90</text><line x1="78" y1="28.5" x2="620" y2="28.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="63" y="34.5" fill="#58697a" text-anchor="end" font-size="15" font-weight="500">100</text><line x1="78" y1="131.39999999999998" x2="616" y2="131.39999999999998" stroke="#0a57a4" stroke-width="1.5" stroke-dasharray="6 5"/><text x="663" y="136.39999999999998" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="650">합격선</text><line x1="372" y1="200" x2="372" y2="141.69" stroke="#58697a" stroke-width="2" stroke-dasharray="4 4"/><line x1="78" y1="141.69" x2="372" y2="141.69" stroke="#58697a" stroke-width="2" stroke-dasharray="4 4"/><circle cx="176" cy="182.85" r="8" fill="#a54922" stroke="white" stroke-width="2"/><circle cx="225" cy="145.12" r="8" fill="#a54922" stroke="white" stroke-width="2"/><circle cx="274" cy="162.26999999999998" r="8" fill="#a54922" stroke="white" stroke-width="2"/><circle cx="323" cy="124.53999999999999" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="372" cy="141.69" r="11" fill="#a54922" stroke="#131b24" stroke-width="2"/><circle cx="372" cy="83.38" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="421" cy="107.39" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="470" cy="62.79999999999998" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="519" cy="90.24" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="568" cy="42.22" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="390" y="146.69" fill="#131b24" text-anchor="start" font-size="17" font-weight="700">5번</text></svg></div>
+<div id="stats"><div><small>공부 시간</small><strong>3시간</strong></div><div><small>시험 점수</small><strong>67점</strong></div><div><small>결과</small><strong>불합격</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>5번과 6번 학생을 번갈아 선택하세요. 공부 시간이 같아도 점수가 다른지 확인하세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">두 학생 모두 3시간 공부했지만 점수는 67점과 84점으로 17점 차이가 납니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　3단계 관계 보기</span><em id="page">26 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c26" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-25-히트맵.html" aria-label="이전 개념" title="이전 · 히트맵">←</a><output id="pos">26 / 148</output><a class="arrow" id="next" href="03-01-데이터-정제.html" aria-label="다음 개념" title="다음 · 데이터 정제">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">산점도</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　3단계 관계 보기</p>
+<div class="excerpt"><p>산점도(Scatter Plot)는 기록 한 건을 점 하나로 표시해 숫자 하나로 요약할 때 놓치기 쉬운 차이를 보여 줍니다.</p>
+<p>가로축은 부하율, 세로축은 배기온도, 색은 점검 결과입니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/산점도" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('산점도','공부 시간이 같은 두 학생은 시험 점수도 같을까요?',
+'산점도의 <mark class="hl">점 하나가 학생 한 명</mark>입니다. 점의 색은 합격 여부를 나타냅니다.',
+'학생 10명 · 파란 점은 합격, 주황 점은 불합격','',[R('학생 번호',1,10,5),R('합격에 필요한 점수',60,90,70,5,'점')],
+'5번과 6번 학생을 번갈아 선택하세요. 공부 시간이 같아도 점수가 다른지 확인하세요.',(i,k)=>{
+ const [h,s]=students2[i-1],X=v=>78+v*98,Y=v=>200-(v-50)*3.43
+ return [axis(seq(6),X,200)+text(648,226,'공부 시간(h)',muted,500,15)+text(5,15,'점수(점)',muted,500,15,'start')+
+ each([50,60,70,80,90,100],n=>line(78,Y(n),620,Y(n))+text(63,Y(n)+6,n,muted,500,15,'end'))+
+ line(78,Y(k),616,Y(k),sea,1.5,'6 5')+text(663,Y(k)+5,'합격선',sea,650,16)+
+ line(X(h),200,X(h),Y(s),muted,2,'4 4')+line(78,Y(s),X(h),Y(s),muted,2,'4 4')+
+ each(students2,([a,b],j)=>circle(X(a),Y(b),j===i-1?11:8,b>=k?sea:orange,j===i-1?ink:'white'))+text(X(h)+18,Y(s)+5,i+'번',ink,700,17,'start'),
+ [['공부 시간',h+'시간'],['시험 점수',s+'점'],['결과',s>=k?'합격':'불합격']],
+ h===3?'두 학생 모두 3시간 공부했지만 점수는 67점과 84점으로 17점 차이가 납니다.':`${i}번 학생은 ${h}시간 공부하고 ${s}점을 받아 ${k}점 기준으로 ${s>=k?'합격':'불합격'}입니다.`]
+},(x,y)=>{const ds=students2.map(([a,b])=>Math.hypot(x-78-a*98,y-200+(b-50)*3.43));return ds.indexOf(Math.min(...ds))+1})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

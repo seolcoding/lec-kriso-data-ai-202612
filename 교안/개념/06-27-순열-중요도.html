@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>순열 중요도 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>순열 중요도</span></div>
+<h1 class="title">메일의 링크 수만 섞으면 F1은 어떻게 달라질까요?</h1><p class="msg" id="def">순열 중요도는 <mark class="hl">모델을 고정하고 열 하나만 섞었을 때</mark> 점수가 떨어진 정도입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">메일 4통 · 링크가 2개 이상이면 스팸으로 분류하는 모델</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="80" y="27" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">메일</text><text x="220" y="27" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">링크 수</text><text x="360" y="27" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">글자 수</text><text x="500" y="27" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">예측</text><text x="640" y="27" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">실제</text><rect x="11" y="43" width="696" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="80" y="70" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">1</text><text x="220" y="70" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="600">0 → 2</text><text x="360" y="70" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">70</text><text x="500" y="70" fill="#a54922" text-anchor="middle" font-size="18" font-weight="600">스팸</text><text x="640" y="70" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">일반</text><rect x="11" y="90" width="696" height="42" fill="white" rx="7" stroke="none"/><text x="80" y="117" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">2</text><text x="220" y="117" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="600">1 → 1</text><text x="360" y="117" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">80</text><text x="500" y="117" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">일반</text><text x="640" y="117" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">일반</text><rect x="11" y="137" width="696" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="80" y="164" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">3</text><text x="220" y="164" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="600">2 → 0</text><text x="360" y="164" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">50</text><text x="500" y="164" fill="#a54922" text-anchor="middle" font-size="18" font-weight="600">일반</text><text x="640" y="164" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">스팸</text><rect x="11" y="184" width="696" height="42" fill="white" rx="7" stroke="none"/><text x="80" y="211" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">4</text><text x="220" y="211" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="600">3 → 3</text><text x="360" y="211" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">90</text><text x="500" y="211" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">스팸</text><text x="640" y="211" fill="#131b24" text-anchor="middle" font-size="18" font-weight="600">스팸</text></svg></div>
+<div id="stats"><div><small>F1 감소량</small><strong>0.5</strong></div><div><small>원래 F1</small><strong>1</strong></div><div><small>섞은 뒤 F1</small><strong>0.5</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>한 열의 순서만 바꾸고 F1이 얼마나 줄어드는지 비교하세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">링크 수만 섞으면 F1은 0.5이고 이 예시에서 순열 중요도는 0.5입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">146 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c146" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-26-하이퍼-파라미터-선택과-최종-평가.html" aria-label="이전 개념" title="이전 · 하이퍼 파라미터 선택과 최종 평가">←</a><output id="pos">146 / 148</output><a class="arrow" id="next" href="06-28-이상-확률과-점검-순서.html" aria-label="다음 개념" title="다음 · 이상 확률과 점검 순서">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">순열 중요도</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>순열 중요도(Permutation Importance)는 모델을 고정하고 열 하나의 순서만 섞었을 때 점수가 얼마나 떨어지는지 봅니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Permutation_importance" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('순열 중요도','메일의 링크 수만 섞으면 F1은 어떻게 달라질까요?',
+'순열 중요도는 <mark class="hl">모델을 고정하고 열 하나만 섞었을 때</mark> 점수가 떨어진 정도입니다.',
+'메일 4통 · 링크가 2개 이상이면 스팸으로 분류하는 모델','',[P('순서를 바꿀 열','링크 수|글자 수')],
+'한 열의 순서만 바꾸고 F1이 얼마나 줄어드는지 비교하세요.',i=>{
+ const links=[0,1,2,3],size=[70,80,50,90],order=[2,1,0,3],pred=links.map((v,j)=>(i?v:links[order[j]])>=2)
+ const tp=pred.filter((p,j)=>p&&j>=2).length,score=2*tp/(sum(pred)+2)
+ return [each(['메일','링크 수','글자 수','예측','실제'],(s,j)=>text(80+j*140,27,s,muted,600))+each(links,(v,j)=>{const y=66+j*47
+ return box(11,y-23,696,42,j%2?'white':fog)+each([j+1,i?v:v+' → '+links[order[j]],i?size[j]+' → '+size[order[j]]:size[j],pred[j]?'스팸':'일반',j>=2?'스팸':'일반'],(s,k)=>text(80+k*140,y+4,s,k===1+i?sea:k===3&&pred[j]!==Boolean(j>=2)?orange:ink,600,18))}),[['F1 감소량',1-score],['원래 F1',1],['섞은 뒤 F1',score]],`${i?'글자 수':'링크 수'}만 섞으면 F1은 ${score}이고 이 예시에서 순열 중요도는 ${1-score}입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

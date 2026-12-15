@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>지도학습 · 5교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 실습 준비</span><span>지도학습</span></div>
+<h1 class="title">배달 시간을 예측하려면 무엇을 함께 기록해야 할까요?</h1><p class="msg" id="def">지도학습은 <mark class="hl">feature와 target을 함께</mark> 사용해 둘 사이의 관계를 학습합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">지난 배달 기록 · 배달 거리와 실제 소요 시간</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="13" y="4" width="694" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="128.66666666666669" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">배달 번호</text><text x="360" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">거리 (feature)</text><text x="591.3333333333334" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">소요 시간 (target)</text><line x1="13" y1="97" x2="707" y2="97" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">1</text><text x="360" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">1km</text><text x="591.3333333333334" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">12분</text><rect x="13" y="99" width="694" height="45" fill="#e6f1fb" rx="7" stroke="none"/><line x1="13" y1="146" x2="707" y2="146" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="127.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">2</text><text x="360" y="127.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">2km</text><text x="591.3333333333334" y="127.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">15분</text><line x1="13" y1="195" x2="707" y2="195" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">3</text><text x="360" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">3km</text><text x="591.3333333333334" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">23분</text><line x1="13" y1="244" x2="707" y2="244" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="225.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">4</text><text x="360" y="225.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">4km</text><text x="591.3333333333334" y="225.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">26분</text></svg></div>
+<div id="stats"><div><small>feature</small><strong>2km</strong></div><div><small>target</small><strong>15분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달 한 건을 골라 보세요. 어떤 값으로 무엇을 예측하도록 학습하나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">2번 기록에서는 거리 2km와 실제 소요 시간 15분을 한 쌍으로 학습합니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</span><em id="page">89 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c89" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-02-모델.html" aria-label="이전 개념" title="이전 · 모델">←</a><output id="pos">89 / 148</output><a class="arrow" id="next" href="05-04-비지도학습.html" aria-label="다음 개념" title="다음 · 비지도학습">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">지도학습</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</p>
+<div class="excerpt"><p>지도학습(Supervised Learning)은 feature와 target을 함께 씁니다. 이 표에서는 측정값과 이상여부를 연결해 학습합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/지도_학습" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('지도학습','배달 시간을 예측하려면 무엇을 함께 기록해야 할까요?',
+'지도학습은 <mark class="hl">feature와 target을 함께</mark> 사용해 둘 사이의 관계를 학습합니다.',
+'지난 배달 기록 · 배달 거리와 실제 소요 시간','',[R('살펴볼 배달 번호',1,4,2)],
+'배달 한 건을 골라 보세요. 어떤 값으로 무엇을 예측하도록 학습하나요?',i=>{
+ const t=[12,15,23,26]
+ return [table5(['배달 번호','거리 (feature)','소요 시간 (target)'],t.map((v,j)=>[j+1,(j+1)+'km',v+'분']),i-1),
+ [['feature',i+'km'],['target',t[i-1]+'분']],`${i}번 기록에서는 거리 ${i}km와 실제 소요 시간 ${t[i-1]}분을 한 쌍으로 학습합니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

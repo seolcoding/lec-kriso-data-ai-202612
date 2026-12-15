@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>데이터 누설 · 4교시 · 8단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 8단계</span><span>데이터 누설</span></div>
+<h1 class="title">검증용 주문까지 넣어 중앙값을 구해도 될까요?</h1><p class="msg" id="def">검증용 정보가 <mark class="hl">학습 기준을 정하는 데</mark> 쓰이면 데이터 누설입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">주문할 때 앱에 표시된 예상 시간 · 결측치를 채울 중앙값</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="41" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="126.66666666666667" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">구분</text><text x="360" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">예상 시간(분)</text><text x="593.3333333333334" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">계산에 사용</text><line x1="10" y1="147" x2="710" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="122" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">학습용</text><text x="360" y="122" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">10, 20, 30</text><text x="593.3333333333334" y="122" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">포함</text><line x1="10" y1="209" x2="710" y2="209" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">검증용</text><text x="360" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">40</text><rect x="481.6666666666667" y="151" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="184" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">제외</text></svg></div>
+<div id="stats"><div><small>계산한 중앙값</small><strong>20분</strong></div><div><small>사용한 기록</small><strong>3건</strong></div><div><small>데이터 누설</small><strong>없음</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>계산에 쓸 기록을 바꿔 보세요. 검증용 예상 시간이 중앙값에 영향을 주는 때는 언제인가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">검증용 시간이 바뀌어도 학습용에서 구한 중앙값 20분은 그대로입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</span><em id="page">75 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c75" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-18-인덱스와-중복-점검.html" aria-label="이전 개념" title="이전 · 인덱스와 중복 점검">←</a><output id="pos">75 / 148</output><a class="arrow" id="next" href="04-20-학습용-최빈값으로-채우기.html" aria-label="다음 개념" title="다음 · 학습용 최빈값으로 채우기">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">데이터 누설</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</p>
+<div class="excerpt"><p>검증용 정보가 학습 기준을 정하는 데 쓰여도 데이터 누설이 생깁니다.</p>
+<p>연습용 온도에서 검증용 한 건이 중앙값에 미치는 영향을 봅니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Leakage_(machine_learning)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('데이터 누설','검증용 주문까지 넣어 중앙값을 구해도 될까요?',
+'검증용 정보가 <mark class="hl">학습 기준을 정하는 데</mark> 쓰이면 데이터 누설입니다.',
+'주문할 때 앱에 표시된 예상 시간 · 결측치를 채울 중앙값','',[P('계산에 쓸 기록','학습용만|검증용 포함'),R('검증용 예상 시간',5,45,40,5,'분')],
+'계산에 쓸 기록을 바꿔 보세요. 검증용 예상 시간이 중앙값에 영향을 주는 때는 언제인가요?',(b,n)=>{
+ const a=[10,20,30],m=b?[...a,n].sort((x,y)=>x-y):a,v=b?avg(m.slice(1,3)):20
+ return [c4Table(['구분','예상 시간(분)','계산에 사용'],[['학습용','10, 20, 30','포함'],['검증용',n,b?'포함':'제외']],(i,j)=>i===1&&j===2?(b?2:1):0),
+ [['계산한 중앙값',v+'분'],['사용한 기록',m.length+'건'],['데이터 누설',b?'있음':'없음']],
+ b?`검증용까지 포함한 값은 ${v}분입니다. 학습용에서 구한 20분을 사용해야 합니다.`:'검증용 시간이 바뀌어도 학습용에서 구한 중앙값 20분은 그대로입니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

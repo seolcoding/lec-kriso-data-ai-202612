@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>Optuna와 한 번의 시도 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>Optuna와 한 번의 시도</span></div>
+<h1 class="title">Optuna는 한 번의 시도에서 무엇을 평가할까요?</h1><p class="msg" id="def">Optuna는 <mark class="hl">조합 하나를 평가하는 시도(trial)</mark>를 모아 탐색(study)합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">트리 수와 최대 깊이 · 시도별 교차 검증 평균 F1 예시</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="155" y="72.5" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">50개 · 깊이 3</text><rect x="175" y="51.5" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="51.5" width="277.2" height="30" fill="#58697a" rx="7" stroke="none"/><text x="580" y="72.5" fill="#58697a" text-anchor="start" font-size="20" font-weight="700">0.72</text><text x="155" y="185.5" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">100개 · 깊이 4</text><rect x="175" y="164.5" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="164.5" width="304.15000000000003" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="185.5" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0.79</text></svg></div>
+<div id="stats"><div><small>최고 평균 F1</small><strong>0.79</strong></div><div><small>선택한 조합</small><strong>100개 · 깊이 4</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>시도를 한 번씩 추가하면서 지금까지 평균 F1이 가장 높은 조합을 찾아보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">2번째 조합의 F1이 가장 높고, TPE는 초기 탐색 이후 앞선 결과를 참고합니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">144 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c144" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-24-무작위-탐색.html" aria-label="이전 개념" title="이전 · 무작위 탐색">←</a><output id="pos">144 / 148</output><a class="arrow" id="next" href="06-26-하이퍼-파라미터-선택과-최종-평가.html" aria-label="다음 개념" title="다음 · 하이퍼 파라미터 선택과 최종 평가">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">Optuna와 한 번의 시도</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>Optuna는 하이퍼 파라미터 조합 하나를 평가하는 시도(trial)를 모아 탐색(study)을 진행합니다.</p>
+<p>TPE는 처음 몇 번의 탐색 이후 앞선 결과를 참고해 다음 후보를 제안합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Hyperparameter_optimization" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('Optuna와 한 번의 시도','Optuna는 한 번의 시도에서 무엇을 평가할까요?',
+'Optuna는 <mark class="hl">조합 하나를 평가하는 시도(trial)</mark>를 모아 탐색(study)합니다.',
+'트리 수와 최대 깊이 · 시도별 교차 검증 평균 F1 예시','',[R('완료한 시도',1,3,2,1,'회')],
+'시도를 한 번씩 추가하면서 지금까지 평균 F1이 가장 높은 조합을 찾아보세요.',n=>{
+ const rows=[['50개 · 깊이 3',.72],['100개 · 깊이 4',.79],['50개 · 깊이 5',.76]].slice(0,n),best=n===1?0:1
+ return [bars6(rows.map(([s,v],i)=>[s,v,v,i===best?sea:muted])),[['최고 평균 F1',rows[best][1]],['선택한 조합',rows[best][0]]],`${best+1}번째 조합의 F1이 가장 높고, TPE는 초기 탐색 이후 앞선 결과를 참고합니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

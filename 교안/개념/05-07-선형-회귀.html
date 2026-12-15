@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>선형 회귀 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>선형 회귀</span></div>
+<h1 class="title">거리가 1km 늘면 배달 시간은 얼마나 길어질까요?</h1><p class="msg" id="def">선형 회귀는 입력이 하나일 때 <mark class="hl">직선</mark>으로 입력과 예측값의 관계를 나타냅니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">예상 소요 시간(분) = 10 + 4 × 거리(km)</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="72" y1="198" x2="594" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="72" y1="198" x2="72" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="72" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="159" y1="198" x2="159" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="159" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">1</text><line x1="246" y1="198" x2="246" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="246" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">2</text><line x1="333" y1="198" x2="333" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="333" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">3</text><line x1="420" y1="198" x2="420" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="420" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="507" y1="198" x2="507" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="507" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">5</text><line x1="594" y1="198" x2="594" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="594" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">6</text><text x="650" y="222" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">거리(km)</text><text x="4" y="16" fill="#58697a" text-anchor="start" font-size="15" font-weight="550">시간(분)</text><line x1="72" y1="198" x2="594" y2="198" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="57" y="203" fill="#58697a" text-anchor="end" font-size="16" font-weight="550">0</text><line x1="72" y1="116" x2="594" y2="116" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="57" y="121" fill="#58697a" text-anchor="end" font-size="16" font-weight="550">20</text><line x1="72" y1="34" x2="594" y2="34" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="57" y="39" fill="#58697a" text-anchor="end" font-size="16" font-weight="550">40</text><polyline fill="none" stroke="#0a57a4" stroke-width="3.5" points="72,157 76.35,156.18 80.7,155.36 85.05,154.54000000000002 89.4,153.72 93.75,152.9 98.1,152.07999999999998 102.45,151.26 106.80000000000001,150.44 111.15,149.62 115.5,148.8 119.85,147.98000000000002 124.19999999999999,147.16 128.55,146.34 132.9,145.51999999999998 137.25,144.7 141.60000000000002,143.88 145.95,143.06 150.3,142.24 154.64999999999998,141.42 159,140.6 163.35000000000002,139.78 167.7,138.96 172.05,138.14 176.39999999999998,137.32 180.75,136.5 185.10000000000002,135.68 189.45,134.86 193.8,134.04 198.14999999999998,133.22 202.5,132.4 206.85,131.58 211.20000000000002,130.76 215.54999999999998,129.94 219.9,129.12 224.25,128.3 228.6,127.48 232.95000000000002,126.66 237.29999999999998,125.84 241.65,125.02 246,124.2 250.35,123.38000000000001 254.70000000000002,122.56 259.04999999999995,121.74 263.4,120.91999999999999 267.75,120.1 272.1,119.28 276.45000000000005,118.46000000000001 280.79999999999995,117.64 285.15,116.82 289.5,116 293.85,115.18 298.20000000000005,114.36 302.54999999999995,113.53999999999999 306.9,112.72 311.25,111.9 315.6,111.08000000000001 319.95000000000005,110.26 324.29999999999995,109.44 328.65000000000003,108.61999999999999 333,107.8 337.34999999999997,106.98 341.7,106.16 346.05,105.34 350.40000000000003,104.52 354.75,103.7 359.09999999999997,102.88000000000001 363.45,102.06 367.8,101.24 372.15000000000003,100.41999999999999 376.5,99.6 380.84999999999997,98.78 385.2,97.96000000000001 389.55,97.14 393.90000000000003,96.32 398.25,95.5 402.59999999999997,94.67999999999999 406.95,93.86000000000001 411.3,93.03999999999999 415.65000000000003,92.22 420,91.4 424.34999999999997,90.58 428.7,89.76000000000002 433.05,88.93999999999998 437.40000000000003,88.12 441.75,87.3 446.09999999999997,86.47999999999999 450.45,85.66000000000001 454.8,84.83999999999999 459.15000000000003,84.02000000000001 463.5,83.2 467.84999999999997,82.38 472.2,81.56000000000002 476.55,80.73999999999998 480.90000000000003,79.92 485.25,79.1 489.59999999999997,78.28 493.95,77.46000000000001 498.3,76.63999999999999 502.65000000000003,75.82000000000001 507,75 511.34999999999997,74.17999999999999 515.7,73.36000000000001 520.05,72.53999999999999 524.4000000000001,71.72 528.75,70.9 533.0999999999999,70.08 537.45,69.26000000000002 541.8,68.44 546.1500000000001,67.62 550.5,66.80000000000001 554.8499999999999,65.97999999999999 559.2,65.16000000000003 563.55,64.33999999999997 567.9000000000001,63.52000000000001 572.25,62.69999999999999 576.5999999999999,61.879999999999995 580.95,61.06 585.3000000000001,60.23999999999998 589.65,59.420000000000016 594,58.599999999999994"/><line x1="420" y1="198" x2="420" y2="91.4" stroke="#a54922" stroke-width="2" stroke-dasharray="4 4"/><line x1="72" y1="91.4" x2="420" y2="91.4" stroke="#a54922" stroke-width="2" stroke-dasharray="4 4"/><circle cx="420" cy="91.4" r="16" fill="#a5492220" stroke="none" stroke-width="2"/><circle cx="420" cy="91.4" r="8" fill="#a54922" stroke="white" stroke-width="2"/></svg></div>
+<div id="stats"><div><small>배달 거리</small><strong>4km</strong></div><div><small>예상 소요 시간</small><strong>26분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>거리 2km와 3km에서 직선 위의 점을 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">이 직선에서 4km의 예상 소요 시간은 10 + 4 × 4 = 26분입니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">93 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c93" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-06-이진-분류와-다중-분류.html" aria-label="이전 개념" title="이전 · 이진 분류와 다중 분류">←</a><output id="pos">93 / 148</output><a class="arrow" id="next" href="05-08-baseline.html" aria-label="다음 개념" title="다음 · baseline">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">선형 회귀</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>선형 회귀(Linear Regression)는 입력과 예측값의 관계를 직선으로 나타낼 수 있습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/선형_회귀" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('선형 회귀','거리가 1km 늘면 배달 시간은 얼마나 길어질까요?',
+'선형 회귀는 입력이 하나일 때 <mark class="hl">직선</mark>으로 입력과 예측값의 관계를 나타냅니다.',
+'예상 소요 시간(분) = 10 + 4 × 거리(km)','',[dist5],
+'거리 2km와 3km에서 직선 위의 점을 비교해 보세요.',d=>[
+ graph5(x=>10+4*x,d,40,'시간(분)'),[['배달 거리',d+'km'],['예상 소요 시간',10+4*d+'분']],
+ `이 직선에서 ${d}km의 예상 소요 시간은 10 + 4 × ${d} = ${10+4*d}분입니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

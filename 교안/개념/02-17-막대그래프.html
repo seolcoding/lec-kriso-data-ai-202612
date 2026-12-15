@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>막대그래프 · 2교시 · 2단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 2단계</span><span>막대그래프</span></div>
+<h1 class="title">어느 메뉴를 더 많이 주문했을까요?</h1><p class="msg" id="def">막대그래프는 <mark class="hl">막대의 길이</mark>로 항목별 크기를 비교합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 메뉴별 주문 건수</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="92" y1="206" x2="660" y2="206" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="58" y="211" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">0건</text><line x1="92" y1="121" x2="660" y2="121" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="58" y="126" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">5건</text><line x1="92" y1="36" x2="660" y2="36" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="58" y="41" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">10건</text><rect x="188" y="87" width="103" height="119" fill="#9bbadd" rx="3" stroke="none"/><text x="239" y="77" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">7건</text><text x="239" y="235" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">아메리카노</text><rect x="446" y="104" width="103" height="102" fill="#0a57a4" rx="3" stroke="none"/><text x="497" y="94" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">6건</text><text x="497" y="235" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">라테</text></svg></div>
+<div id="stats"><div><small>라테</small><strong>6건</strong></div><div><small>아메리카노</small><strong>7건</strong></div><div><small>주문 수 차이</small><strong>1건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>라테 주문 수를 바꿔 아메리카노 막대와 길이가 같아지는 지점을 찾으세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">라테 주문이 아메리카노보다 1건 더 적어 막대가 더 짧습니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　2단계 분포 보기</span><em id="page">17 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c17" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-16-요약-통계.html" aria-label="이전 개념" title="이전 · 요약 통계">←</a><output id="pos">17 / 148</output><a class="arrow" id="next" href="02-18-히스토그램.html" aria-label="다음 개념" title="다음 · 히스토그램">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">막대그래프</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　2단계 분포 보기</p>
+<div class="excerpt"><p>막대그래프(Bar Chart)는 항목별 크기를 막대 길이로 비교합니다.</p>
+<p>여기서는 점검 결과별로 기록이 몇 건인지 봅니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/막대그래프" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('막대그래프','어느 메뉴를 더 많이 주문했을까요?',
+'막대그래프는 <mark class="hl">막대의 길이</mark>로 항목별 크기를 비교합니다.',
+'카페 메뉴별 주문 건수','',[R('라테 주문 수',1,10,6,1,'건')],
+'라테 주문 수를 바꿔 아메리카노 막대와 길이가 같아지는 지점을 찾으세요.',v=>[
+ each([0,5,10],n=>line(92,206-n*17,660,206-n*17)+text(58,211-n*17,n+'건',muted,550,16))+
+ each([7,v],(n,i)=>box(188+i*258,206-n*17,103,n*17,i?sea:'#9bbadd',3)+text(239+i*258,196-n*17,n+'건',ink,700)+text(239+i*258,235,i?'라테':'아메리카노')),
+ [['라테',v+'건'],['아메리카노','7건'],['주문 수 차이',dist(v,7)+'건']],
+ v===7?'두 메뉴의 주문 수가 7건으로 같아 막대 길이도 같습니다.':`라테 주문이 아메리카노보다 ${dist(v,7)}건 더 ${v>7?'많아 막대가 더 깁니다.':'적어 막대가 더 짧습니다.'}`])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

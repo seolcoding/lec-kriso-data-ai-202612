@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>피어슨 상관계수 · 2교시 · 3단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 3단계</span><span>피어슨 상관계수</span></div>
+<h1 class="title">공부 시간이 길수록 시험 점수가 높을까요?</h1><p class="msg" id="def">피어슨 상관계수는 <mark class="hl">두 수치의 선형 관계</mark>를 −1에서 1 사이의 값으로 나타냅니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">학생 5명의 공부 시간과 점수 · 가상의 세 반 비교</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="140" y1="200" x2="588" y2="200" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="140" y1="200" x2="140" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="140" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">1</text><line x1="252" y1="200" x2="252" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="252" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">2</text><line x1="364" y1="200" x2="364" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="364" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">3</text><line x1="476" y1="200" x2="476" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="476" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="588" y1="200" x2="588" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="588" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">5</text><text x="663" y="226" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">공부 시간(h)</text><text x="64" y="18" fill="#58697a" text-anchor="middle" font-size="16" font-weight="550">점수(점)</text><line x1="104" y1="200" x2="633" y2="200" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="205" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">50</text><line x1="104" y1="168" x2="633" y2="168" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="173" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">60</text><line x1="104" y1="136" x2="633" y2="136" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="141" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">70</text><line x1="104" y1="104" x2="633" y2="104" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="109" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">80</text><line x1="104" y1="72" x2="633" y2="72" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="77" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">90</text><line x1="104" y1="40" x2="633" y2="40" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="78" y="45" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">100</text><circle cx="140" cy="187.2" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="140" cy="187.2" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="252" cy="142.4" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="252" cy="142.4" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="364" cy="136" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="364" cy="136" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="476" cy="72" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="476" cy="72" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="588" cy="75.19999999999999" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="588" cy="75.19999999999999" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/></svg></div>
+<div id="stats"><div><small>피어슨 상관계수</small><strong>0.95</strong></div><div><small>선형 관계</small><strong>같은 방향</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>반을 바꾸며 점들이 놓인 방향과 상관계수의 부호를 비교하세요. 0에 가까울 때는 어떤가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">공부 시간이 긴 학생의 점수가 높은 경향이 있지만, 원인까지 알 수는 없습니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　3단계 관계 보기</span><em id="page">23 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c23" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-22-행-기준-비율.html" aria-label="이전 개념" title="이전 · 행 기준 비율">←</a><output id="pos">23 / 148</output><a class="arrow" id="next" href="02-24-순위-상관계수.html" aria-label="다음 개념" title="다음 · 순위 상관계수">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">피어슨 상관계수</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　3단계 관계 보기</p>
+<div class="excerpt"><p>피어슨 상관계수(Pearson Correlation)는 두 수치형 열의 선형 관계를 −1에서 1 사이로 나타냅니다.</p>
+<p>1에 가까우면 같은 방향, −1에 가까우면 반대 방향으로 움직이며 0에 가까우면 선형 관계가 약합니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/피어슨_상관_계수" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('피어슨 상관계수','공부 시간이 길수록 시험 점수가 높을까요?',
+'피어슨 상관계수는 <mark class="hl">두 수치의 선형 관계</mark>를 −1에서 1 사이의 값으로 나타냅니다.',
+'학생 5명의 공부 시간과 점수 · 가상의 세 반 비교','',[P('어느 반을 볼까요?','A반|B반|C반')],
+'반을 바꾸며 점들이 놓인 방향과 상관계수의 부호를 비교하세요. 0에 가까울 때는 어떤가요?',n=>{
+ const x=seq(5,1),a=[[54,68,70,90,89],[92,65,54,65,92],[92,90,74,64,51]][n],r=f(pearson2(x,a),2),X=t=>28+t*112,Y=v=>200-(v-50)*3.2
+ return [axis(x,X,200)+text(663,226,'공부 시간(h)',muted,550,16)+text(64,18,'점수(점)',muted,550,16)+
+ each([50,60,70,80,90,100],v=>line(104,Y(v),633,Y(v))+text(78,Y(v)+5,v,muted,550,15))+
+ each(a,(v,i)=>dot(X(i+1),Y(v),sea)),
+ [['피어슨 상관계수',round(r,2)],['선형 관계',['같은 방향','거의 없음','반대 방향'][n]]],
+ ['공부 시간이 긴 학생의 점수가 높은 경향이 있지만, 원인까지 알 수는 없습니다.','상관계수가 0이어도 점들이 U자 모양을 이루므로 곡선 관계가 있을 수 있습니다.','이 반에서는 오래 공부한 학생의 점수가 낮은 편이지만, 그 원인은 알 수 없습니다.'][n]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

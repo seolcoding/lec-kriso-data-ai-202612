@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>평균 절대 오차 · 6교시 · 13단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 13단계</span><span>평균 절대 오차</span></div>
+<h1 class="title">일기 예보의 기온은 평균 몇 도 빗나갔을까요?</h1><p class="msg" id="def">평균 절대 오차(MAE)는 <mark class="hl">실제 값과 예측값 차이의 절댓값</mark>을 평균한 값입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">3일간 낮 최고 기온 · 실제 기온과 예보 비교</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="25" y="15" width="208" height="218" fill="#f3f7fb" rx="7" stroke="none"/><text x="129" y="49" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">월요일</text><text x="129" y="90" fill="#131b24" text-anchor="middle" font-size="20" font-weight="600">실제 15°C</text><text x="129" y="124" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="600">예측 15°C</text><line x1="46" y1="147" x2="212" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129" y="177" fill="#58697a" text-anchor="middle" font-size="16" font-weight="500">오차의 절댓값</text><text x="129" y="213" fill="#a54922" text-anchor="middle" font-size="24" font-weight="700">0°C</text><rect x="256" y="15" width="208" height="218" fill="#f3f7fb" rx="7" stroke="none"/><text x="360" y="49" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">화요일</text><text x="360" y="90" fill="#131b24" text-anchor="middle" font-size="20" font-weight="600">실제 20°C</text><text x="360" y="124" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="600">예측 18°C</text><line x1="277" y1="147" x2="443" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="177" fill="#58697a" text-anchor="middle" font-size="16" font-weight="500">오차의 절댓값</text><text x="360" y="213" fill="#a54922" text-anchor="middle" font-size="24" font-weight="700">2°C</text><rect x="487" y="15" width="208" height="218" fill="#f3f7fb" rx="7" stroke="none"/><text x="591" y="49" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">수요일</text><text x="591" y="90" fill="#131b24" text-anchor="middle" font-size="20" font-weight="600">실제 25°C</text><text x="591" y="124" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="600">예측 29°C</text><line x1="508" y1="147" x2="674" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="591" y="177" fill="#58697a" text-anchor="middle" font-size="16" font-weight="500">오차의 절댓값</text><text x="591" y="213" fill="#a54922" text-anchor="middle" font-size="24" font-weight="700">4°C</text></svg></div>
+<div id="stats"><div><small>MAE</small><strong>2°C</strong></div><div><small>절대 오차의 합</small><strong>6°C</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>수요일 예측을 29°C에서 21°C로 바꾸면 평균 절대 오차가 달라지나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">사흘간의 절대 오차 0°C, 2°C, 4°C를 평균하면 2°C입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</span><em id="page">132 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c132" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-12-ROC-곡선과-AUC.html" aria-label="이전 개념" title="이전 · ROC 곡선과 AUC">←</a><output id="pos">132 / 148</output><a class="arrow" id="next" href="06-14-평균-제곱-오차와-제곱근.html" aria-label="다음 개념" title="다음 · 평균 제곱 오차와 제곱근">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">평균 절대 오차</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</p>
+<div class="excerpt"><p>온도처럼 연속적인 수를 예측한 경우에는 얼마나 빗나갔는지 봅니다.</p>
+<p>평균 절대 오차(MAE)는 오차의 절댓값을 평균합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Mean_absolute_error" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('평균 절대 오차','일기 예보의 기온은 평균 몇 도 빗나갔을까요?',
+'평균 절대 오차(MAE)는 <mark class="hl">실제 값과 예측값 차이의 절댓값</mark>을 평균한 값입니다.',
+'3일간 낮 최고 기온 · 실제 기온과 예보 비교','',[temp6()],
+'수요일 예측을 29°C에서 21°C로 바꾸면 평균 절대 오차가 달라지나요?',n=>{
+ const e=dist(n,25),m=f((e+2)/3,2)
+ return [weather6(n,false),[['MAE',m+'°C'],['절대 오차의 합',e+2+'°C']],`사흘간의 절대 오차 0°C, 2°C, ${e}°C를 평균하면 ${m}°C입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>K-최근접 이웃 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>K-최근접 이웃</span></div>
+<h1 class="title">무게만 보고 귤과 오렌지를 구분할 수 있을까요?</h1><p class="msg" id="def"><mark class="hl">무게가 가장 가까운 과일 K개</mark> 중 더 많은 쪽으로 새 과일을 분류합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">과일 7개의 무게(g) · 원은 귤, 마름모는 오렌지</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="46" y1="200" x2="700.5" y2="200" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="46" y1="200" x2="46" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="46" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">50</text><line x1="139.5" y1="200" x2="139.5" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="139.5" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">75</text><line x1="233" y1="200" x2="233" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="233" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">100</text><line x1="326.5" y1="200" x2="326.5" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="326.5" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">125</text><line x1="420" y1="200" x2="420" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="420" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">150</text><line x1="513.5" y1="200" x2="513.5" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="513.5" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">175</text><line x1="607" y1="200" x2="607" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="607" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">200</text><line x1="700.5" y1="200" x2="700.5" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="700.5" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">225</text><rect x="315.90000000000003" y="6" width="96" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="363.90000000000003" y="31" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">135g</text><line x1="363.90000000000003" y1="52" x2="356.42" y2="125" stroke="#386693" stroke-width="2" stroke-dasharray=""/><line x1="363.90000000000003" y1="52" x2="416.26000000000005" y2="125" stroke="#386693" stroke-width="2" stroke-dasharray=""/><line x1="363.90000000000003" y1="52" x2="277.88" y2="125" stroke="#386693" stroke-width="2" stroke-dasharray=""/><circle cx="102.1" cy="133" r="13" fill="#aebdcc" stroke="white" stroke-width="2"/><text x="102.1" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="500">65</text><circle cx="195.60000000000002" cy="133" r="13" fill="#aebdcc" stroke="white" stroke-width="2"/><text x="195.60000000000002" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="500">90</text><circle cx="277.88" cy="133" r="23" fill="#fff0e7" stroke="none" stroke-width="2"/><path d="M277.88 119 l14 14 -14 14 -14 -14Z" fill="#a54922"/><text x="277.88" y="179" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">112</text><circle cx="356.42" cy="133" r="23" fill="#e6f1fb" stroke="none" stroke-width="2"/><circle cx="356.42" cy="133" r="13" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="356.42" y="179" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">133</text><circle cx="416.26000000000005" cy="133" r="23" fill="#fff0e7" stroke="none" stroke-width="2"/><path d="M416.26000000000005 119 l14 14 -14 14 -14 -14Z" fill="#a54922"/><text x="416.26000000000005" y="179" fill="#131b24" text-anchor="middle" font-size="17" font-weight="700">149</text><path d="M502.28000000000003 119 l14 14 -14 14 -14 -14Z" fill="#aebdcc"/><text x="502.28000000000003" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="500">172</text><path d="M618.22 119 l14 14 -14 14 -14 -14Z" fill="#aebdcc"/><text x="618.22" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="500">203</text><circle cx="363.90000000000003" cy="52" r="6" fill="#131b24" stroke="white" stroke-width="2"/></svg></div>
+<div id="stats"><div><small>예측한 종류</small><strong>오렌지</strong></div><div><small>이웃 중 귤</small><strong>1개</strong></div><div><small>이웃 중 오렌지</small><strong>2개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>135g에서 이웃 수를 1개와 3개로 바꿔 보세요. 예측이 달라지는 이유를 그림에서 찾아보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">이웃 중 오렌지가 2개로 가장 많습니다. 여러 단위를 쓸 때는 스케일링도 중요합니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">100 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c100" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-13-확률과-임계값.html" aria-label="이전 개념" title="이전 · 확률과 임계값">←</a><output id="pos">100 / 148</output><a class="arrow" id="next" href="05-15-서포트-벡터-머신.html" aria-label="다음 개념" title="다음 · 서포트 벡터 머신">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">K-최근접 이웃</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>K-최근접 이웃(K-NN)은 가까운 기록 K건을 보고 분류합니다.</p>
+<p>거리로 비교하므로 feature마다 단위가 다르면 스케일링이 중요합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('K-최근접 이웃','무게만 보고 귤과 오렌지를 구분할 수 있을까요?',
+'<mark class="hl">무게가 가장 가까운 과일 K개</mark> 중 더 많은 쪽으로 새 과일을 분류합니다.',
+'과일 7개의 무게(g) · 원은 귤, 마름모는 오렌지','',[R('새 과일의 무게',75,195,135,5,'g'),P('이웃 수 K','1개|3개|5개',1)],
+'135g에서 이웃 수를 1개와 3개로 바꿔 보세요. 예측이 달라지는 이유를 그림에서 찾아보세요.',(n,j)=>{
+ const fruit=[65,90,112,133,149,172,203],kind=[0,0,1,0,1,1,1],X=v=>46+(v-50)*3.74
+ const ids=seq(7).sort((x,y)=>dist(n,fruit[x])-dist(n,fruit[y])).slice(0,2*j+1),count=sum(ids.map(i=>kind[i])),a=ids.length-count,res=a>count?'귤':'오렌지'
+ return [axis([50,75,100,125,150,175,200,225],X,200)+pill(X(n),25,n+'g',ink,fog,96)+
+ each(ids,i=>line(X(n),52,X(fruit[i]),125,blue,2))+
+ each(fruit,(v,i)=>{let x=X(v),sel=ids.includes(i),c=sel?(kind[i]?orange:sea):'#aebdcc'
+ return (sel?circle(x,133,23,kind[i]?peach:mint,'none'):'')+(kind[i]?`<path d="M${x} 119 l14 14 -14 14 -14 -14Z" fill="${c}"/>`:circle(x,133,13,c))+text(x,179,v,sel?ink:muted,sel?700:500)})+circle(X(n),52,6,ink),
+ [['예측한 종류',res],['이웃 중 귤',a+'개'],['이웃 중 오렌지',count+'개']],
+ `이웃 중 ${res==='귤'?'귤이':'오렌지가'} ${Math.max(a,count)}개로 가장 많습니다. 여러 단위를 쓸 때는 스케일링도 중요합니다.`]
+},x=>50+(x-46)/3.74)
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

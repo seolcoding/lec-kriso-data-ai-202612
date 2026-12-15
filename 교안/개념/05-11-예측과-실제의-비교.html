@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>예측과 실제의 비교 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>예측과 실제의 비교</span></div>
+<h1 class="title">실제 결과는 언제 확인할까요?</h1><p class="msg" id="def"><mark class="hl">predict에는 feature만</mark> 넣고 예측을 마친 뒤 실제와 비교합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">3.5km를 초과하면 지연으로 예측하는 모델</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="21" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="120" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">입력</text><text x="120" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">4km</text><text x="120" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">배달 거리</text><line x1="224" y1="125" x2="256" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(256 125) rotate(0)"/><rect x="261" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="360" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">예측</text><text x="360" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">지연</text><text x="360" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">모델의 판단</text><line x1="464" y1="125" x2="496" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(496 125) rotate(0)"/><rect x="501" y="40" width="198" height="170" fill="#e6f1fb" rx="14" stroke="none"/><text x="600" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">실제</text><text x="600" y="133" fill="#0a57a4" text-anchor="middle" font-size="25" font-weight="700">?</text><text x="600" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">아직 공개 전</text></svg></div>
+<div id="stats"><div><small>예측</small><strong>지연</strong></div><div><small>비교 결과</small><strong>확인 전</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달 거리를 고르고 먼저 예측하세요. 실제 결과를 열어도 예측은 그대로인가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">모델은 거리 4km만 보고 지연으로 예측합니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">97 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c97" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-10-모델-생성과-학습.html" aria-label="이전 개념" title="이전 · 모델 생성과 학습">←</a><output id="pos">97 / 148</output><a class="arrow" id="next" href="05-12-로지스틱-회귀.html" aria-label="다음 개념" title="다음 · 로지스틱 회귀">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">예측과 실제의 비교</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>predict에는 새 기록의 feature만 넣습니다.</p>
+<p>예측을 마친 다음 실제 결과와 비교합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('예측과 실제의 비교','실제 결과는 언제 확인할까요?',
+'<mark class="hl">predict에는 feature만</mark> 넣고 예측을 마친 뒤 실제와 비교합니다.',
+'3.5km를 초과하면 지연으로 예측하는 모델','',[P('배달 거리','2km|4km|6km',1),P('비교 단계','예측하기|실제 확인')],
+'배달 거리를 고르고 먼저 예측하세요. 실제 결과를 열어도 예측은 그대로인가요?',(i,j)=>{
+ const y=+(i===2),p=+(i>0),d=2*i+2
+ return [flow5([['입력',d+'km','배달 거리'],['예측',outcome5(p),'모델의 판단'],['실제',j?outcome5(y):'?',j?'배달 완료':'아직 공개 전']]),
+ [['예측',outcome5(p)],['비교 결과',j?(p===y?'일치':'불일치'):'확인 전']],
+ j?`예측은 ${outcome5(p)}, 실제는 ${outcome5(y)}입니다. 두 결과가 ${p===y?'같습니다':'다릅니다'}.`:`모델은 거리 ${d}km만 보고 ${as5(p)} 예측합니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>리프 노드의 최소 샘플 수 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>리프 노드의 최소 샘플 수</span></div>
+<h1 class="title">한쪽에 과일이 두 개만 남아도 나눌 수 있을까요?</h1><p class="msg" id="def">분할 후 <mark class="hl">양쪽 리프 노드 모두</mark> 최소 샘플 수를 충족해야 합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">무게로 과일 10개를 2개와 8개로 나누는 조건</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="360" y1="55" x2="177" y2="136" stroke="#a54922" stroke-width="3" stroke-dasharray=""/><line x1="360" y1="55" x2="543" y2="136" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><rect x="275" y="29" width="170" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="360" y="54" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">과일 10개</text><rect x="34" y="126" width="286" height="95" fill="#fff0e7" rx="7" stroke="none"/><circle cx="162" cy="158" r="11" fill="#a54922" stroke="white" stroke-width="2"/><circle cx="192" cy="158" r="11" fill="#a54922" stroke="white" stroke-width="2"/><text x="177" y="202" fill="#a54922" text-anchor="middle" font-size="19" font-weight="650">2개 · 미달</text><rect x="400" y="126" width="286" height="95" fill="#e6f1fb" rx="7" stroke="none"/><circle cx="438" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="468" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="498" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="528" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="558" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="588" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="618" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="648" cy="158" r="11" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="543" y="202" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="650">8개 · 충족</text></svg></div>
+<div id="stats"><div><small>분할 가능 여부</small><strong>불가능</strong></div><div><small>작은 쪽 샘플 수</small><strong>2개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>최소 샘플 수를 2개에서 3개로 높이면 어느 쪽이 조건에 맞지 않나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">작은 쪽의 과일 2개가 최소 3개 조건을 충족하지 못해 분할할 수 없습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">137 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c137" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-17-트리-수와-최대-깊이.html" aria-label="이전 개념" title="이전 · 트리 수와 최대 깊이">←</a><output id="pos">137 / 148</output><a class="arrow" id="next" href="06-19-교차-검증.html" aria-label="다음 개념" title="다음 · 교차 검증">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">리프 노드의 최소 샘플 수</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>리프 노드에 남아야 하는 데이터의 최소 개수를 정합니다.</p>
+<p>이 값을 높이면 너무 적은 수의 기록으로 리프 노드가 만들어지는 것을 막을 수 있습니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Decision_tree_learning" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('리프 노드의 최소 샘플 수','한쪽에 과일이 두 개만 남아도 나눌 수 있을까요?',
+'분할 후 <mark class="hl">양쪽 리프 노드 모두</mark> 최소 샘플 수를 충족해야 합니다.',
+'무게로 과일 10개를 2개와 8개로 나누는 조건','',[R('리프 노드의 최소 샘플 수',1,5,3,1,'개')],
+'최소 샘플 수를 2개에서 3개로 높이면 어느 쪽이 조건에 맞지 않나요?',n=>{
+ const ok=n<=2
+ return [line(360,55,177,136,ok?sea:orange,3)+line(360,55,543,136,sea,3)+pill(360,48,'과일 10개',sea,mint,170)+each([2,8],(v,i)=>{
+ const x=177+i*366,c=v>=n?sea:orange
+ return box(x-143,126,286,95,v>=n?mint:peach)+each(seq(v),j=>circle(x+(j-(v-1)/2)*30,158,11,c))+text(x,202,v+'개 · '+(v>=n?'충족':'미달'),c,650,19)}),[['분할 가능 여부',ok?'가능':'불가능'],['작은 쪽 샘플 수','2개']],`작은 쪽의 과일 2개가 최소 ${n}개 조건을 ${ok?'충족해 분할할 수 있습니다':'충족하지 못해 분할할 수 없습니다'}.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

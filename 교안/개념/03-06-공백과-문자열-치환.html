@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>공백과 문자열 치환 · 3교시 · 4단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 4단계</span><span>공백과 문자열 치환</span></div>
+<h1 class="title">같은 쿠폰 코드가 왜 따로 집계될까요?</h1><p class="msg" id="def">코드에 공백을 쓰지 않는다는 규칙이 있으면 <mark class="hl">공백을 제거</mark>해 표기를 맞춥니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">쿠폰 코드 · 가운뎃점(·)은 공백 한 칸입니다.</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="8" y="13" width="704" height="53" fill="#f3f7fb" rx="7" stroke="none"/><text x="184" y="46" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">입력한 코드</text><text x="536" y="46" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">처리 결과</text><line x1="8" y1="124" x2="712" y2="124" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="184" y="102" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">AB12</text><rect x="363" y="72" width="346" height="48" fill="#e6f1fb" rx="5" stroke="none"/><text x="536" y="102" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">AB12</text><line x1="8" y1="180" x2="712" y2="180" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="184" y="158" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">·AB12·</text><rect x="363" y="128" width="346" height="48" fill="#fff0e7" rx="5" stroke="none"/><text x="536" y="158" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">·AB12·</text><line x1="8" y1="236" x2="712" y2="236" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="184" y="214" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">AB·12</text><rect x="363" y="184" width="346" height="48" fill="#fff0e7" rx="5" stroke="none"/><text x="536" y="214" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">AB·12</text></svg></div>
+<div id="stats"><div><small>서로 다른 코드</small><strong>3개</strong></div><div><small>신청 건수</small><strong>3건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>양끝만 제거한 경우와 모든 공백을 제거한 경우를 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">공백의 위치가 달라 세 가지 코드로 집계됩니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　4단계 형식과 중복 정리</span><em id="page">32 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c32" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-05-열-이름-변경.html" aria-label="이전 개념" title="이전 · 열 이름 변경">←</a><output id="pos">32 / 148</output><a class="arrow" id="next" href="03-07-범주-대응표.html" aria-label="다음 개념" title="다음 · 범주 대응표">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">공백과 문자열 치환</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　4단계 형식과 중복 정리</p>
+<div class="excerpt"><p>공백 때문에 같은 이름이 따로 집계될 수 있습니다.</p>
+<p>이름에 공백을 쓰지 않는다는 규칙이 있을 때만 공백을 모두 없앱니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Data_cleansing" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('공백과 문자열 치환','같은 쿠폰 코드가 왜 따로 집계될까요?',
+ '코드에 공백을 쓰지 않는다는 규칙이 있으면 <mark class="hl">공백을 제거</mark>해 표기를 맞춥니다.',
+ '쿠폰 코드 · 가운뎃점(·)은 공백 한 칸입니다.','',[P('공백 처리','유지|양끝 제거|모두 제거')],
+ '양끝만 제거한 경우와 모든 공백을 제거한 경우를 비교해 보세요.',n=>{
+ const a=['AB12',' AB12 ','AB 12'],b=a.map(s=>n===2?s.replaceAll(' ',''):n?s.trim():s),show=s=>s.replaceAll(' ','·'),k=new Set(b).size
+ return [c3table(['입력한 코드','처리 결과'],a.map((s,i)=>[show(s),show(b[i])]),(i,j)=>j?b[i].includes(' ')?orange:sea:ink),
+ [['서로 다른 코드',k+'개'],['신청 건수','3건']],['공백의 위치가 달라 세 가지 코드로 집계됩니다.','가운데 공백이 남아 코드가 두 종류로 집계됩니다.','모든 공백을 없애면 세 건 모두 AB12로 집계됩니다.'][n]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

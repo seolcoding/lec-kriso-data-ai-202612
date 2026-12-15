@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>무작위 탐색 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>무작위 탐색</span></div>
+<h1 class="title">학습 횟수가 제한되면 몇 조합까지 비교할까요?</h1><p class="msg" id="def">무작위 탐색은 후보 중 <mark class="hl">정해진 개수만 무작위로 골라</mark> 비교합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">트리 수와 최대 깊이 · 무작위 추출 예시 두 가지</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="363" y="23" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">최대 깊이</text><text x="212" y="57" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="650">2</text><text x="352" y="57" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="650">3</text><text x="492" y="57" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="650">4</text><text x="632" y="57" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="650">5</text><text x="136" y="100" fill="#58697a" text-anchor="end" font-size="17" font-weight="550">트리 50개</text><rect x="152" y="74" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="212" y="99" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="292" y="74" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="352" y="99" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="432" y="74" width="120" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="492" y="99" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">3번</text><rect x="572" y="74" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="632" y="99" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><text x="136" y="156" fill="#58697a" text-anchor="end" font-size="17" font-weight="550">트리 100개</text><rect x="152" y="130" width="120" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="212" y="155" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">1번</text><rect x="292" y="130" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="352" y="155" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="432" y="130" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="492" y="155" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="572" y="130" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="632" y="155" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><text x="136" y="212" fill="#58697a" text-anchor="end" font-size="17" font-weight="550">트리 150개</text><rect x="152" y="186" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="212" y="211" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="292" y="186" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="352" y="211" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="432" y="186" width="120" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="492" y="211" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">–</text><rect x="572" y="186" width="120" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="632" y="211" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">2번</text></svg></div>
+<div id="stats"><div><small>선택한 조합</small><strong>3가지</strong></div><div><small>전체 조합</small><strong>12가지</strong></div><div><small>조합당 학습</small><strong>5회</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>학습 횟수를 15회로 두고 추출 예시를 바꿔 보세요. 어느 조합을 비교하나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">한 조합을 5회 교차 검증하면 15번의 학습으로 3가지 조합을 비교할 수 있습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">143 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c143" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-23-격자-탐색.html" aria-label="이전 개념" title="이전 · 격자 탐색">←</a><output id="pos">143 / 148</output><a class="arrow" id="next" href="06-25-Optuna와-한-번의-시도.html" aria-label="다음 개념" title="다음 · Optuna와 한 번의 시도">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">무작위 탐색</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>무작위 탐색(Random Search)은 후보 가운데 정해진 개수만 무작위로 골라 비교합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Hyperparameter_optimization" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('무작위 탐색','학습 횟수가 제한되면 몇 조합까지 비교할까요?',
+'무작위 탐색은 후보 중 <mark class="hl">정해진 개수만 무작위로 골라</mark> 비교합니다.',
+'트리 수와 최대 깊이 · 무작위 추출 예시 두 가지','',[R('가능한 학습 횟수',5,60,15,5,'회'),P('추출 예시','가|나')],
+'학습 횟수를 15회로 두고 추출 예시를 바꿔 보세요. 어느 조합을 비교하나요?',(n,i)=>{
+ const ids=(i?[6,7,1,11,2,5,8,3,0,10,4,9]:[4,11,2,10,3,8,1,5,0,6,7,9]).slice(0,n/5)
+ return [search6(3,4,ids),[['선택한 조합',ids.length+'가지'],['전체 조합','12가지'],['조합당 학습','5회']],`한 조합을 5회 교차 검증하면 ${n}번의 학습으로 ${ids.length}가지 조합을 비교할 수 있습니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

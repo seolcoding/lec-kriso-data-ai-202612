@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>두 날짜로 만든 파생 feature · 4교시 · 7단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 7단계</span><span>두 날짜로 만든 파생 feature</span></div>
+<h1 class="title">회원 가입일이 같으면 가입 후 지난 날도 같을까요?</h1><p class="msg" id="def">기존 열에서 새로 계산한 정보를 <mark class="hl">파생 feature</mark>라고 합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">가입일부터 주문일까지 지난 일수</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="44" y="46" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">가입</text><line x1="44" y1="122" x2="674" y2="122" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><line x1="44" y1="122" x2="314" y2="122" stroke="#0a57a4" stroke-width="5" stroke-dasharray=""/><circle cx="44" cy="122" r="10" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="44" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">1일</text><circle cx="89" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="89" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">2일</text><circle cx="134" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="134" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">3일</text><circle cx="179" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="179" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">4일</text><circle cx="224" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="224" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">5일</text><circle cx="269" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="269" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">6일</text><circle cx="314" cy="122" r="10" fill="#a54922" stroke="white" stroke-width="2"/><text x="314" y="155" fill="#a54922" text-anchor="middle" font-size="15" font-weight="550">7일</text><circle cx="359" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="359" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">8일</text><circle cx="404" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="404" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">9일</text><circle cx="449" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="449" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">10일</text><circle cx="494" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="494" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">11일</text><circle cx="539" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="539" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">12일</text><circle cx="584" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="584" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">13일</text><circle cx="629" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="629" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">14일</text><circle cx="674" cy="122" r="5" fill="#58697a" stroke="white" stroke-width="2"/><text x="674" y="155" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">15일</text><line x1="44" y1="59" x2="44" y2="101" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(44 101) rotate(90)"/><rect x="267" y="183" width="94" height="38" fill="#fff0e7" rx="10" stroke="none"/><text x="314" y="208" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">주문일</text></svg></div>
+<div id="stats"><div><small>경과일</small><strong>6일</strong></div><div><small>가입일</small><strong>5월 1일</strong></div><div><small>주문일</small><strong>5월 7일</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>가입한 날에 바로 주문하면 며칠이 지났을까요? 주문일을 1일로 옮겨 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">5월 1일에 가입하고 5월 7일에 주문하면 경과일은 6일입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</span><em id="page">62 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c62" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-05-날짜와-시각-추출.html" aria-label="이전 개념" title="이전 · 날짜와 시각 추출">←</a><output id="pos">62 / 148</output><a class="arrow" id="next" href="04-07-두-수치로-만든-파생-feature.html" aria-label="다음 개념" title="다음 · 두 수치로 만든 파생 feature">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">두 날짜로 만든 파생 feature</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</p>
+<div class="excerpt"><p>기존 열에서 새로 계산한 정보를 파생 feature(Derived Feature)라고 합니다.</p>
+<p>정비한 날부터 측정한 날까지 달력에서 며칠이 지났는지 셉니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Feature_engineering" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('두 날짜로 만든 파생 feature','회원 가입일이 같으면 가입 후 지난 날도 같을까요?',
+'기존 열에서 새로 계산한 정보를 <mark class="hl">파생 feature</mark>라고 합니다.',
+'가입일부터 주문일까지 지난 일수','',[R('5월 주문일',1,15,7,1,'일')],
+'가입한 날에 바로 주문하면 며칠이 지났을까요? 주문일을 1일로 옮겨 보세요.',n=>{
+ const X=v=>44+45*(v-1)
+ return [text(44,46,'가입',sea,700,18)+line(X(1),122,X(15),122,rule,3)+line(X(1),122,X(n),122,sea,5)+
+ each(seq(15,1),d=>circle(X(d),122,[1,n].includes(d)?10:5,d===n?orange:d===1?sea:muted)+text(X(d),155,d+'일',d===n?orange:muted,550,15))+
+ arrow(44,59,44,101,sea)+pill(Math.max(61,X(n)),202,'주문일',orange,peach,94),
+ [['경과일',n-1+'일'],['가입일','5월 1일'],['주문일','5월 '+n+'일']],
+ `5월 1일에 가입하고 5월 ${n}일에 주문하면 경과일은 ${n-1}일입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

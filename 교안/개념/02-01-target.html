@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>target · 2교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 실습 준비</span><span>target</span></div>
+<h1 class="title">배달 주문을 받고 무엇을 예측할까요?</h1><p class="msg" id="def"><mark class="hl">target</mark>은 예측하려는 값이 담긴 열입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 기록 · 30분을 넘으면 지연(1), 그 외는 정상(0)</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="14" y="4" width="692" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="100.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">거리</text><text x="273.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">날씨</text><text x="446.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">배달 시간</text><text x="619.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">지연 여부</text><line x1="14" y1="95.5" x2="187" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1km</text><line x1="187" y1="95.5" x2="360" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">맑음</text><line x1="360" y1="95.5" x2="533" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">15분</text><rect x="534" y="49" width="171" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="533" y1="95.5" x2="706" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="77.75" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">0</text><line x1="14" y1="143" x2="187" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3km</text><line x1="187" y1="143" x2="360" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">비</text><line x1="360" y1="143" x2="533" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">34분</text><rect x="534" y="96.5" width="171" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="533" y1="143" x2="706" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="125.25" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1</text><line x1="14" y1="190.5" x2="187" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">2km</text><line x1="187" y1="190.5" x2="360" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">맑음</text><line x1="360" y1="190.5" x2="533" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">22분</text><rect x="534" y="144" width="171" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="533" y1="190.5" x2="706" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="172.75" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">0</text><line x1="14" y1="238" x2="187" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">4km</text><line x1="187" y1="238" x2="360" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">비</text><line x1="360" y1="238" x2="533" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">40분</text><rect x="534" y="191.5" width="171" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="533" y1="238" x2="706" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="220.25" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1</text></svg></div>
+<div id="stats"><div><small>target</small><strong>지연 여부</strong></div><div><small>두 번째 주문</small><strong>1</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달이 늦을지, 몇 분 걸릴지 선택해 보세요. 어느 열이 강조되나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">두 번째 주문은 30분을 넘겼으므로 지연 여부가 1입니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　실습 준비</span><em id="page">1 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c1" title="목차 (T)">목차</a><i class="hr"></i>
+<button class="arrow" disabled aria-label="이전 개념">←</button><output id="pos">1 / 148</output><a class="arrow" id="next" href="02-02-feature.html" aria-label="다음 개념" title="다음 · feature">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">target</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　실습 준비</p>
+<div class="excerpt"><p>target은 예측할 열입니다. 이상여부에서 0은 정상, 1은 이상입니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Dependent_and_independent_variables" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('target','배달 주문을 받고 무엇을 예측할까요?',
+'<mark class="hl">target</mark>은 예측하려는 값이 담긴 열입니다.',
+'배달 기록 · 30분을 넘으면 지연(1), 그 외는 정상(0)','',[P('예측할 내용','지연 여부|배달 시간')],
+'배달이 늦을지, 몇 분 걸릴지 선택해 보세요. 어느 열이 강조되나요?',n=>{
+ const j=3-n
+ return [grid2(orderCols2,delivery2,(_,k)=>k===j),[['target',orderCols2[j]],['두 번째 주문',delivery2[1][j]]],
+ n?'두 번째 주문의 배달 시간 34분이 예측하려는 값입니다.':'두 번째 주문은 30분을 넘겼으므로 지연 여부가 1입니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

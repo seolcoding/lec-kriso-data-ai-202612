@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>데이터프레임과 표의 크기 · 2교시 · 1단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 1단계</span><span>데이터프레임과 표의 크기</span></div>
+<h1 class="title">표의 크기를 읽을 때 앞 숫자는 무엇일까요?</h1><p class="msg" id="def">pandas에서 <mark class="hl">행과 열로 된 표</mark>를 데이터프레임이라고 합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 기록 · 주문 한 건이 한 행</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="14" y="4" width="692" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="100.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">거리</text><text x="273.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">날씨</text><text x="446.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">배달 시간</text><text x="619.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">지연 여부</text><line x1="14" y1="99" x2="187" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1km</text><line x1="187" y1="99" x2="360" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">맑음</text><line x1="360" y1="99" x2="533" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">15분</text><line x1="533" y1="99" x2="706" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><line x1="14" y1="150" x2="187" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="130.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3km</text><line x1="187" y1="150" x2="360" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="130.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">비</text><line x1="360" y1="150" x2="533" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="130.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">34분</text><line x1="533" y1="150" x2="706" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="130.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1</text><line x1="14" y1="201" x2="187" y2="201" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="181.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">2km</text><line x1="187" y1="201" x2="360" y2="201" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="181.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">맑음</text><line x1="360" y1="201" x2="533" y2="201" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="181.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">22분</text><line x1="533" y1="201" x2="706" y2="201" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="181.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text></svg></div>
+<div id="stats"><div><small>표의 크기</small><strong>(3, 4)</strong></div><div><small>행 수</small><strong>3</strong></div><div><small>열 수</small><strong>4</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>행 수와 열 수를 한 번에 하나씩 바꾸고, 괄호 안에서 바뀌는 숫자를 확인하세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">표의 크기 (3, 4)는 주문 3건에 대해 항목을 4개씩 기록했다는 뜻입니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　1단계 표 읽기</span><em id="page">4 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c4" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-03-탐색적-데이터-분석.html" aria-label="이전 개념" title="이전 · 탐색적 데이터 분석">←</a><output id="pos">4 / 148</output><a class="arrow" id="next" href="02-05-행과-열-선택.html" aria-label="다음 개념" title="다음 · 행과 열 선택">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">데이터프레임과 표의 크기</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　1단계 표 읽기</p>
+<div class="excerpt"><p>pandas에서 행과 열로 된 표를 데이터프레임(DataFrame)이라고 합니다.</p>
+<p>처음 13행만 읽고 표의 크기를 확인합니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Pandas_(software)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('데이터프레임과 표의 크기','표의 크기를 읽을 때 앞 숫자는 무엇일까요?',
+'pandas에서 <mark class="hl">행과 열로 된 표</mark>를 데이터프레임이라고 합니다.',
+'배달 기록 · 주문 한 건이 한 행','',[R('읽어 올 행 수',1,4,3),R('읽어 올 열 수',2,4,4)],
+'행 수와 열 수를 한 번에 하나씩 바꾸고, 괄호 안에서 바뀌는 숫자를 확인하세요.',(r,c)=>[
+ grid2(orderCols2.slice(0,c),delivery2.slice(0,r).map(a=>a.slice(0,c))),
+ [['표의 크기',`(${r}, ${c})`],['행 수',r],['열 수',c]],
+ `표의 크기 (${r}, ${c})는 주문 ${r}건에 대해 항목을 ${c}개씩 기록했다는 뜻입니다.`])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

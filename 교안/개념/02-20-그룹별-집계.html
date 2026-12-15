@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>그룹별 집계 · 2교시 · 3단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 3단계</span><span>그룹별 집계</span></div>
+<h1 class="title">두 지점에서 보통 얼마나 기다릴까요?</h1><p class="msg" id="def">그룹별 집계는 <mark class="hl">같은 값을 가진 행끼리 모아</mark> 그룹별 대푯값이나 건수를 구합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 두 곳의 대기 시간 · 단위 분</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="39" y="78" fill="#131b24" text-anchor="middle" font-size="20" font-weight="700">A점</text><rect x="79" y="52" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="111" y="77" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">2</text><rect x="154" y="52" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="186" y="77" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">4</text><rect x="229" y="52" width="64" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="261" y="77" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">7</text><rect x="304" y="52" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="336" y="77" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">10</text><rect x="379" y="52" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="411" y="77" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">13</text><line x1="458" y1="71" x2="528" y2="71" stroke="#58697a" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#58697a" stroke-width="2" transform="translate(528 71) rotate(0)"/><text x="612" y="44" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">중앙값</text><rect x="547" y="52" width="130" height="38" fill="#fff0e7" rx="10" stroke="none"/><text x="612" y="77" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">7분</text><text x="39" y="189" fill="#131b24" text-anchor="middle" font-size="20" font-weight="700">B점</text><rect x="79" y="163" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="111" y="188" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">5</text><rect x="154" y="163" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="186" y="188" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">7</text><rect x="229" y="163" width="64" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="261" y="188" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">8</text><rect x="304" y="163" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="336" y="188" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">9</text><rect x="379" y="163" width="64" height="38" fill="#f3f7fb" rx="10" stroke="none"/><text x="411" y="188" fill="#58697a" text-anchor="middle" font-size="17" font-weight="700">21</text><line x1="458" y1="182" x2="528" y2="182" stroke="#58697a" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#58697a" stroke-width="2" transform="translate(528 182) rotate(0)"/><text x="612" y="155" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">중앙값</text><rect x="547" y="163" width="130" height="38" fill="#fff0e7" rx="10" stroke="none"/><text x="612" y="188" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">8분</text></svg></div>
+<div id="stats"><div><small>A점 중앙값</small><strong>7분</strong></div><div><small>B점 중앙값</small><strong>8분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>중앙값과 평균을 번갈아 확인하세요. B점의 긴 대기 시간은 어느 쪽에 더 크게 반영되나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">대기 시간을 지점별로 정렬하면 가운데 값은 A점 7분, B점 8분입니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　3단계 관계 보기</span><em id="page">20 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c20" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-19-상자-그림과-outlier.html" aria-label="이전 개념" title="이전 · 상자 그림과 outlier">←</a><output id="pos">20 / 148</output><a class="arrow" id="next" href="02-21-교차표.html" aria-label="다음 개념" title="다음 · 교차표">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">그룹별 집계</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　3단계 관계 보기</p>
+<div class="excerpt"><p>그룹별 집계(Group By)는 같은 값을 가진 행을 모아 집단별 대푯값이나 건수를 구하는 방법입니다.</p>
+<p>앞에서 본 상자 안의 가로선을 숫자로 확인해 봅니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Aggregate_function" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('그룹별 집계','두 지점에서 보통 얼마나 기다릴까요?',
+'그룹별 집계는 <mark class="hl">같은 값을 가진 행끼리 모아</mark> 그룹별 대푯값이나 건수를 구합니다.',
+'카페 두 곳의 대기 시간 · 단위 분','',[P('집계할 항목','중앙값|평균|건수')],
+'중앙값과 평균을 번갈아 확인하세요. B점의 긴 대기 시간은 어느 쪽에 더 크게 반영되나요?',n=>{
+ const fn=a=>[a[2],avg(a),a.length][n],a=[[2,4,7,10,13],[5,7,8,9,21]],k=['중앙값','평균','건수'][n],u=n===2?'건':'분'
+ return [each(a,(r,i)=>{const y=71+i*111
+ return text(39,y+7,i?'B점':'A점',ink,700,20)+each(r,(v,j)=>pill(111+j*75,y,v,n===0&&j!==2?muted:sea,n===0&&j!==2?fog:mint,64))+
+ arrow(458,y,528,y)+text(612,y-27,k,muted,550)+pill(612,y,fn(r)+u,orange,peach,130)}),
+ [['A점 '+k,fn(a[0])+u],['B점 '+k,fn(a[1])+u]],['대기 시간을 지점별로 정렬하면 가운데 값은 A점 7분, B점 8분입니다.','B점의 평균은 21분까지 포함해 계산하므로 중앙값인 8분보다 높은 10분입니다.','지점별로 기록을 모아 세면 A점과 B점이 각각 5건입니다.'][n]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

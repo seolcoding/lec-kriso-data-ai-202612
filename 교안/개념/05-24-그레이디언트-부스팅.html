@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>그레이디언트 부스팅 · 5교시 · 11단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 11단계</span><span>그레이디언트 부스팅</span></div>
+<h1 class="title">이전 모델의 예측을 어떻게 보완할까요?</h1><p class="msg" id="def">앞 모델의 <mark class="hl">오차를 줄이는 방향</mark>으로 다음 모델을 더합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">실제로 40분 걸린 학습용 배달 · 처음 예측은 30분</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="21" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="120" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">첫 예측</text><text x="120" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">30분</text><text x="120" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">실제와 10분 차이</text><line x1="224" y1="125" x2="256" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(256 125) rotate(0)"/><rect x="261" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="360" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">보정</text><text x="360" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">+ 6분</text><text x="360" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">다음 트리의 기여</text><line x1="464" y1="125" x2="496" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(496 125) rotate(0)"/><rect x="501" y="40" width="198" height="170" fill="#e6f1fb" rx="14" stroke="none"/><text x="600" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">새 예측</text><text x="600" y="133" fill="#0a57a4" text-anchor="middle" font-size="25" font-weight="700">36분</text><text x="600" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">실제와 4분 차이</text></svg></div>
+<div id="stats"><div><small>새 예측</small><strong>36분</strong></div><div><small>처음 차이</small><strong>10분</strong></div><div><small>남은 차이</small><strong>4분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>다음 트리가 더하는 시간을 늘리면서 실제 시간과의 차이가 어떻게 달라지는지 살펴보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">첫 예측에 6분을 더하면 36분이 되어 실제 40분과의 차이는 4분입니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</span><em id="page">110 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c110" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-23-랜덤-포레스트.html" aria-label="이전 개념" title="이전 · 랜덤 포레스트">←</a><output id="pos">110 / 148</output><a class="arrow" id="next" href="05-25-학습률과-트리-수.html" aria-label="다음 개념" title="다음 · 학습률과 트리 수">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">그레이디언트 부스팅</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</p>
+<div class="excerpt"><p>그레이디언트 부스팅(Gradient Boosting)은 앞 모델의 오차를 줄이는 방향으로 다음 모델을 추가합니다.</p>
+<p>숫자를 예측하는 간단한 예로 보겠습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Gradient_boosting" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('그레이디언트 부스팅','이전 모델의 예측을 어떻게 보완할까요?',
+'앞 모델의 <mark class="hl">오차를 줄이는 방향</mark>으로 다음 모델을 더합니다.',
+'실제로 40분 걸린 학습용 배달 · 처음 예측은 30분','',[R('다음 트리가 더한 시간',0,10,6,1,'분')],
+'다음 트리가 더하는 시간을 늘리면서 실제 시간과의 차이가 어떻게 달라지는지 살펴보세요.',n=>[
+ flow5([['첫 예측','30분','실제와 10분 차이'],['보정','+ '+n+'분','다음 트리의 기여'],['새 예측',30+n+'분','실제와 '+(10-n)+'분 차이']]),
+ [['새 예측',30+n+'분'],['처음 차이','10분'],['남은 차이',10-n+'분']],
+ `첫 예측에 ${n}분을 더하면 ${30+n}분이 되어 실제 40분과의 차이는 ${10-n}분입니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

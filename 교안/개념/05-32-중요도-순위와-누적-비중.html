@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>중요도 순위와 누적 비중 · 5교시 · 12단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 12단계</span><span>중요도 순위와 누적 비중</span></div>
+<h1 class="title">상위 몇 개 열을 모으면 중요도의 80%가 될까요?</h1><p class="msg" id="def">중요도가 높은 열부터 <mark class="hl">차례로 더한 값</mark>이 누적 비중입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">가상의 랜덤 포레스트 · 배달 지연 예측</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="93" y="36" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">거리</text><rect x="124" y="12" width="440" height="34" fill="#0a57a4" rx="4" stroke="none"/><text x="580" y="36" fill="#0a57a4" text-anchor="start" font-size="18" font-weight="650">40%</text><text x="93" y="83" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">주문량</text><rect x="124" y="59" width="275" height="34" fill="#0a57a4" rx="4" stroke="none"/><text x="415" y="83" fill="#0a57a4" text-anchor="start" font-size="18" font-weight="650">25%</text><text x="93" y="130" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">강수량</text><rect x="124" y="106" width="165" height="34" fill="#cedce8" rx="4" stroke="none"/><text x="305" y="130" fill="#58697a" text-anchor="start" font-size="18" font-weight="650">15%</text><text x="93" y="177" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">주문 시각</text><rect x="124" y="153" width="132" height="34" fill="#cedce8" rx="4" stroke="none"/><text x="272" y="177" fill="#58697a" text-anchor="start" font-size="18" font-weight="650">12%</text><text x="93" y="224" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">요일</text><rect x="124" y="200" width="88" height="34" fill="#cedce8" rx="4" stroke="none"/><text x="228" y="224" fill="#58697a" text-anchor="start" font-size="18" font-weight="650">8%</text></svg></div>
+<div id="stats"><div><small>누적 비중</small><strong>65%</strong></div><div><small>남은 비중</small><strong>35%</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>상위 한 개부터 열을 하나씩 더해 보세요. 처음으로 80%에 도달하는 순위를 찾으세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">상위 2개 열의 비중은 65%입니다. 80%에 도달하려면 열을 더 포함해야 합니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</span><em id="page">118 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c118" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-31-feature-importance.html" aria-label="이전 개념" title="이전 · feature importance">←</a><output id="pos">118 / 148</output><a class="arrow" id="next" href="05-33-중요도와-원인의-구분.html" aria-label="다음 개념" title="다음 · 중요도와 원인의 구분">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">중요도 순위와 누적 비중</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</p>
+<div class="excerpt"><p>중요도가 높은 열 몇 개를 골라 합하면 그 열들의 비중을 알 수 있습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Feature_selection" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('중요도 순위와 누적 비중','상위 몇 개 열을 모으면 중요도의 80%가 될까요?',
+'중요도가 높은 열부터 <mark class="hl">차례로 더한 값</mark>이 누적 비중입니다.',
+'가상의 랜덤 포레스트 · 배달 지연 예측','',[R('상위 열 개수',1,5,2,1,'개')],
+'상위 한 개부터 열을 하나씩 더해 보세요. 처음으로 80%에 도달하는 순위를 찾으세요.',k=>{
+ const a=[40,25,15,12,8],m=sum(a.slice(0,k))
+ return [each(a,(v,i)=>text(93,36+i*47,['거리','주문량','강수량','주문 시각','요일'][i],ink,600,18,'end')+box(124,12+i*47,11*v,34,i<k?sea:rule,4)+text(140+11*v,36+i*47,v+'%',i<k?sea:muted,650,18,'start')),
+ [['누적 비중',m+'%'],['남은 비중',100-m+'%']],
+ `상위 ${k}개 열의 비중은 ${m}%입니다. ${m>=80?'세 번째 열인 강수량까지 합하면 80%입니다.':'80%에 도달하려면 열을 더 포함해야 합니다.'}`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

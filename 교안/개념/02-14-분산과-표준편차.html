@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>분산과 표준편차 · 2교시 · 2단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 2단계</span><span>분산과 표준편차</span></div>
+<h1 class="title">평균이 같아도 점수가 퍼진 정도는 다를까요?</h1><p class="msg" id="def"><mark class="hl">표준편차</mark>는 값이 퍼진 정도를 원래 단위로 나타냅니다. 분산은 표준편차의 제곱입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">두 모둠에서 세 명씩 뽑은 시험 점수 · 표본 표준편차</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="105" y1="201" x2="675" y2="201" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="105" y1="201" x2="105" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="105" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">40</text><line x1="200" y1="201" x2="200" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="200" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">50</text><line x1="295" y1="201" x2="295" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="295" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">60</text><line x1="390" y1="201" x2="390" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="390" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">70</text><line x1="485" y1="201" x2="485" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="485" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">80</text><line x1="580" y1="201" x2="580" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="580" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">90</text><line x1="675" y1="201" x2="675" y2="206" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="675" y="226" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">100</text><text x="390" y="23" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">평균 70점</text><line x1="390" y1="30" x2="390" y2="201" stroke="#58697a" stroke-width="1" stroke-dasharray="4 4"/><text x="45" y="71" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">A모둠</text><line x1="295" y1="65" x2="485" y2="65" stroke="#a54922" stroke-width="3" stroke-dasharray=""/><circle cx="295" cy="65" r="9" fill="#a54922" stroke="white" stroke-width="2"/><text x="295" y="95" fill="#a54922" text-anchor="middle" font-size="17" font-weight="600">60</text><circle cx="390" cy="65" r="9" fill="#a54922" stroke="white" stroke-width="2"/><text x="390" y="95" fill="#a54922" text-anchor="middle" font-size="17" font-weight="600">70</text><circle cx="485" cy="65" r="9" fill="#a54922" stroke="white" stroke-width="2"/><text x="485" y="95" fill="#a54922" text-anchor="middle" font-size="17" font-weight="600">80</text><text x="45" y="156" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">B모둠</text><line x1="200" y1="150" x2="580" y2="150" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><circle cx="200" cy="150" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="200" y="180" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">50</text><circle cx="390" cy="150" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="390" y="180" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">70</text><circle cx="580" cy="150" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="580" y="180" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">90</text></svg></div>
+<div id="stats"><div><small>B모둠 표준편차</small><strong>20점</strong></div><div><small>B모둠 분산</small><strong>400점²</strong></div><div><small>A모둠 표준편차</small><strong>10점</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>B모둠의 평균은 70점으로 유지됩니다. 최고 점수를 올리면 표준편차가 어떻게 변하나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">평균은 두 모둠 모두 70점이고, B모둠의 표준편차는 A모둠보다 큽니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　2단계 분포 보기</span><em id="page">14 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c14" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-13-최빈값.html" aria-label="이전 개념" title="이전 · 최빈값">←</a><output id="pos">14 / 148</output><a class="arrow" id="next" href="02-15-사분위수와-사분위-범위.html" aria-label="다음 개념" title="다음 · 사분위수와 사분위 범위">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">분산과 표준편차</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　2단계 분포 보기</p>
+<div class="excerpt"><p>표준편차(Standard Deviation)는 값들이 평균 주위에 얼마나 퍼져 있는지 원래 단위로 나타냅니다.</p>
+<p>분산(Variance)은 표준편차를 제곱한 값입니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/표준편차" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('분산과 표준편차','평균이 같아도 점수가 퍼진 정도는 다를까요?',
+'<mark class="hl">표준편차</mark>는 값이 퍼진 정도를 원래 단위로 나타냅니다. 분산은 표준편차의 제곱입니다.',
+'두 모둠에서 세 명씩 뽑은 시험 점수 · 표본 표준편차','',[R('B모둠의 최고 점수',75,100,90,5,'점')],
+'B모둠의 평균은 70점으로 유지됩니다. 최고 점수를 올리면 표준편차가 어떻게 변하나요?',v=>{
+ const a=[140-v,70,v],s=sd2(a),X=t=>105+(t-40)*9.5
+ return [axis(seq(7,4).map(k=>10*k),X,201)+text(X(70),23,'평균 70점',muted,600)+line(X(70),30,X(70),201,muted,1,'4 4')+
+ each([[60,70,80],a],(row,i)=>{const c=i?sea:orange,y=65+i*85
+ return text(45,y+6,(i?'B':'A')+'모둠',c,700)+line(X(row[0]),y,X(row[2]),y,c,3)+each(row,k=>circle(X(k),y,9,c)+text(X(k),y+30,k,c,600))}),
+ [['B모둠 표준편차',s+'점'],['B모둠 분산',f(s*s)+'점²'],['A모둠 표준편차','10점']],
+ `평균은 두 모둠 모두 70점이고, B모둠의 표준편차는 A모둠${s===10?'과 같습니다':s>10?'보다 큽니다':'보다 작습니다'}.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

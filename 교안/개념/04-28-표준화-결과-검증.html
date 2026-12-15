@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>표준화 결과 검증 · 4교시 · 9단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 9단계</span><span>표준화 결과 검증</span></div>
+<h1 class="title">검증용도 평균이 0이고 표준편차가 1이어야 할까요?</h1><p class="msg" id="def">값이 서로 다른 <mark class="hl">학습용 열</mark>은 표준화하면 평균 0, 표준편차 1이 됩니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">학습용 평균 70점, 표준편차 10점으로 두 집단 모두 변환</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="41" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="126.66666666666667" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">구분</text><text x="360" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">점수</text><text x="593.3333333333334" y="69" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">표준화한 값</text><line x1="10" y1="147" x2="710" y2="147" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="122" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">학습용</text><text x="360" y="122" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">60</text><rect x="481.6666666666667" y="89" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="122" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">-1</text><line x1="10" y1="209" x2="710" y2="209" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">학습용</text><text x="360" y="184" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">80</text><rect x="481.6666666666667" y="151" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="184" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1</text></svg></div>
+<div id="stats"><div><small>변환 후 평균</small><strong>0</strong></div><div><small>변환 후 표준편차</small><strong>1</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>두 집단의 변환 결과를 비교해 보세요. 검증용에는 어떤 기준을 적용했나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">학습용의 두 값을 표준화한 뒤 평균은 0, 표준편차는 1입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">84 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c84" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-27-검증용의-범위.html" aria-label="이전 개념" title="이전 · 검증용의 범위">←</a><output id="pos">84 / 148</output><a class="arrow" id="next" href="04-29-인덱스로-target-연결.html" aria-label="다음 개념" title="다음 · 인덱스로 target 연결">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">표준화 결과 검증</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</p>
+<div class="excerpt"><p>서로 다른 값이 있는 학습용 열은 표준화하면 평균이 0, 표준편차가 1에 가깝습니다.</p>
+<p>여기서는 평균과의 차이를 제곱한 합을 전체 행 수로 나눠 분산을 구합니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Feature_scaling" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('표준화 결과 검증','검증용도 평균이 0이고 표준편차가 1이어야 할까요?',
+'값이 서로 다른 <mark class="hl">학습용 열</mark>은 표준화하면 평균 0, 표준편차 1이 됩니다.',
+'학습용 평균 70점, 표준편차 10점으로 두 집단 모두 변환','',[P('확인할 집단','학습용|검증용')],
+'두 집단의 변환 결과를 비교해 보세요. 검증용에는 어떤 기준을 적용했나요?',b=>{
+ const a=b?[75,85]:[60,80],z=a.map(v=>(v-70)/10),m=avg(z),sd=Math.sqrt(avg(z.map(v=>(v-m)**2)))
+ return [c4Table(['구분','점수','표준화한 값'],a.map((v,i)=>[b?'검증용':'학습용',v,z[i]]),(r,j)=>j===2?(b?2:1):0),
+ [['변환 후 평균',m],['변환 후 표준편차',sd]],
+ b?'검증용은 평균과 표준편차가 달라도 학습용과 같은 기준으로 바꿨는지 확인합니다.':'학습용의 두 값을 표준화한 뒤 평균은 0, 표준편차는 1입니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

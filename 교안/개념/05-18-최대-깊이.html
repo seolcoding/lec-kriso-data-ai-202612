@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>최대 깊이 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>최대 깊이</span></div>
+<h1 class="title">한 경로에서 질문을 몇 번까지 할 수 있을까요?</h1><p class="msg" id="def">최대 깊이는 루트에서 리프까지 <mark class="hl">분할할 수 있는 횟수</mark>를 제한합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">모든 가지가 같은 깊이까지 나뉜 예</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="59" y="30" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">깊이 0</text><line x1="410" y1="24" x2="265" y2="91" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><line x1="410" y1="24" x2="555" y2="91" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><circle cx="410" cy="24" r="15" fill="#58697a" stroke="white" stroke-width="2"/><text x="59" y="97" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">깊이 1</text><line x1="265" y1="91" x2="192.5" y2="158" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><line x1="265" y1="91" x2="337.5" y2="158" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><circle cx="265" cy="91" r="15" fill="#58697a" stroke="white" stroke-width="2"/><line x1="555" y1="91" x2="482.5" y2="158" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><line x1="555" y1="91" x2="627.5" y2="158" stroke="#cedce8" stroke-width="3" stroke-dasharray=""/><circle cx="555" cy="91" r="15" fill="#58697a" stroke="white" stroke-width="2"/><text x="59" y="164" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">깊이 2</text><circle cx="192.5" cy="158" r="15" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="337.5" cy="158" r="15" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="482.5" cy="158" r="15" fill="#0a57a4" stroke="white" stroke-width="2"/><circle cx="627.5" cy="158" r="15" fill="#0a57a4" stroke="white" stroke-width="2"/></svg></div>
+<div id="stats"><div><small>한 경로의 질문 수</small><strong>2개</strong></div><div><small>리프 노드</small><strong>4개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>깊이를 한 단계씩 늘려 보세요. 이 그림의 마지막 줄에서 리프 노드를 세어 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">이 예는 깊이 2까지 모든 가지를 나눠 리프가 4개이고, 더 일찍 멈추면 개수가 줄어듭니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">104 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c104" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-17-루트-노드와-리프-노드.html" aria-label="이전 개념" title="이전 · 루트 노드와 리프 노드">←</a><output id="pos">104 / 148</output><a class="arrow" id="next" href="05-19-과소적합과-과적합.html" aria-label="다음 개념" title="다음 · 과소적합과 과적합">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">최대 깊이</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>최대 깊이는 루트 노드에서 리프 노드까지 데이터를 몇 번 나눌 수 있는지 제한합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Decision_tree_learning" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('최대 깊이','한 경로에서 질문을 몇 번까지 할 수 있을까요?',
+'최대 깊이는 루트에서 리프까지 <mark class="hl">분할할 수 있는 횟수</mark>를 제한합니다.',
+'모든 가지가 같은 깊이까지 나뉜 예','',[R('최대 깊이',1,3,2)],
+'깊이를 한 단계씩 늘려 보세요. 이 그림의 마지막 줄에서 리프 노드를 세어 보세요.',n=>{
+ const x=(d,i)=>120+(i+.5)*580/(2**d)
+ return [each(seq(n+1),(d)=>{
+  const y=24+d*67
+  return text(59,y+6,'깊이 '+d,muted,600)+each(seq(2**d),i=>(d<n?each([2*i,2*i+1],j=>line(x(d,i),y,x(d+1,j),y+67,rule,3)):'')+circle(x(d,i),y,15,d===n?sea:muted))
+ }),
+ [['한 경로의 질문 수',n+'개'],['리프 노드',2**n+'개']],
+ `이 예는 깊이 ${n}까지 모든 가지를 나눠 리프가 ${2**n}개이고, 더 일찍 멈추면 개수가 줄어듭니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

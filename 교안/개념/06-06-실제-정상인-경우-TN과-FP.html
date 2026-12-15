@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>실제 정상인 경우 · TN과 FP · 6교시 · 13단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 13단계</span><span>실제 정상인 경우 · TN과 FP</span></div>
+<h1 class="title">일반 메일 중 몇 통이 스팸함에 들어갈까요?</h1><p class="msg" id="def">실제 일반 메일(0)을 <mark class="hl">일반으로 예측하면 TN</mark>, 스팸으로 예측하면 FP입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">스팸 확률이 임계값 이상이면 스팸(1)으로 분류</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="324" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">일반 예측 (0)</text><text x="551" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">스팸 예측 (1)</text><text x="121" y="96" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 일반 (0)</text><text x="121" y="193" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 스팸 (1)</text><rect x="215" y="47" width="218" height="87" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><text x="324" y="92" fill="#0a57a4" text-anchor="middle" font-size="28" font-weight="700">5통</text><text x="324" y="118" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">TN</text><rect x="442" y="47" width="218" height="87" fill="#fff0e7" rx="7" stroke="#a54922"/><text x="551" y="92" fill="#a54922" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="118" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">FP</text><rect x="215" y="145" width="218" height="87" fill="#f3f7fb" rx="7" stroke="none"/><text x="324" y="190" fill="#58697a" text-anchor="middle" font-size="28" font-weight="700">1통</text><text x="324" y="216" fill="#58697a" text-anchor="middle" font-size="16" font-weight="600">FN</text><rect x="442" y="145" width="218" height="87" fill="#f3f7fb" rx="7" stroke="none"/><text x="551" y="190" fill="#58697a" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="216" fill="#58697a" text-anchor="middle" font-size="16" font-weight="600">TP</text></svg></div>
+<div id="stats"><div><small>TN</small><strong>5통</strong></div><div><small>FP</small><strong>2통</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>임계값을 50%에서 70%로 높이면 위쪽 행의 FP는 어떻게 달라질까요?</p></div>
+</div>
+<div class="call" id="readout" role="status">실제 일반 메일 7통 중 5통은 일반으로, 2통은 스팸으로 분류했습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</span><em id="page">125 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c125" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-05-실제-이상인-경우-TP와-FN.html" aria-label="이전 개념" title="이전 · 실제 이상인 경우 · TP와 FN">←</a><output id="pos">125 / 148</output><a class="arrow" id="next" href="06-07-정확도와-불균형.html" aria-label="다음 개념" title="다음 · 정확도와 불균형">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">실제 정상인 경우 · TN과 FP</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</p>
+<div class="excerpt"><p>TN(True Negative)은 실제 정상을 정상으로 예측한 경우입니다.</p>
+<p>FP(False Positive)는 실제 정상을 이상으로 잘못 예측한 경우입니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('실제 정상인 경우 · TN과 FP','일반 메일 중 몇 통이 스팸함에 들어갈까요?',
+'실제 일반 메일(0)을 <mark class="hl">일반으로 예측하면 TN</mark>, 스팸으로 예측하면 FP입니다.',mailCaption6,'',[threshold6()],
+'임계값을 50%에서 70%로 높이면 위쪽 행의 FP는 어떻게 달라질까요?',t=>{
+ const a=score6(t)
+ return [mat6(a,[0,1]),[['TN',a.tn+'통'],['FP',a.fp+'통']],`실제 일반 메일 7통 중 ${a.tn}통은 일반으로, ${a.fp}통은 스팸으로 분류했습니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

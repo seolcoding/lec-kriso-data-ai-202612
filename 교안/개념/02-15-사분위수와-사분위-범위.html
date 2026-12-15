@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>사분위수와 사분위 범위 · 2교시 · 2단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 2단계</span><span>사분위수와 사분위 범위</span></div>
+<h1 class="title">가운데 절반의 점수는 어디에 모여 있을까요?</h1><p class="msg" id="def"><mark class="hl">사분위 범위(IQR)</mark>는 제3사분위수(75%)에서 제1사분위수(25%)를 뺀 값입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">오름차순으로 정렬한 점수 5개 · 50% 지점이 중앙값</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="45" y1="198" x2="675" y2="198" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="45" y1="198" x2="45" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="45" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">40</text><line x1="150" y1="198" x2="150" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="150" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">50</text><line x1="255" y1="198" x2="255" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="255" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">60</text><line x1="360" y1="198" x2="360" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="360" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">70</text><line x1="465" y1="198" x2="465" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="465" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">80</text><line x1="570" y1="198" x2="570" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="570" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">90</text><line x1="675" y1="198" x2="675" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="675" y="223" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">100</text><rect x="202.5" y="91" width="367.5" height="96" fill="#e6f1fb" rx="3" stroke="none"/><line x1="202.5" y1="44" x2="570" y2="44" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="202.5" y1="36" x2="202.5" y2="55" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><line x1="570" y1="36" x2="570" y2="55" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><text x="386.25" y="29" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">IQR 35점</text><circle cx="45" cy="145" r="9" fill="#58697a" stroke="white" stroke-width="2"/><text x="45" y="126" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">40점</text><circle cx="202.5" cy="145" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="202.5" y="126" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">55점</text><text x="202.5" y="81" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">25%</text><circle cx="360" cy="145" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="360" y="126" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">70점</text><text x="360" y="81" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">50%</text><circle cx="570" cy="145" r="9" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="570" y="126" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">90점</text><text x="570" y="81" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">75%</text><circle cx="675" cy="145" r="9" fill="#58697a" stroke="white" stroke-width="2"/><text x="675" y="126" fill="#131b24" text-anchor="middle" font-size="17" font-weight="600">100점</text></svg></div>
+<div id="stats"><div><small>사분위 범위</small><strong>35점</strong></div><div><small>제1사분위수</small><strong>55점</strong></div><div><small>제3사분위수</small><strong>90점</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>네 번째 점수가 커질 때 중앙값과 사분위 범위 중 어느 쪽이 달라지나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">중앙값은 70점이고 가운데 절반의 폭은 90 − 55 = 35점입니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　2단계 분포 보기</span><em id="page">15 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c15" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-14-분산과-표준편차.html" aria-label="이전 개념" title="이전 · 분산과 표준편차">←</a><output id="pos">15 / 148</output><a class="arrow" id="next" href="02-16-요약-통계.html" aria-label="다음 개념" title="다음 · 요약 통계">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">사분위수와 사분위 범위</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　2단계 분포 보기</p>
+<div class="excerpt"><p>사분위수(Quartile)는 데이터를 오름차순으로 정렬했을 때 25%, 50%, 75% 지점에 해당하는 값입니다.</p>
+<p>사분위 범위(IQR)는 제3사분위수(75%)에서 제1사분위수(25%)를 뺀 값입니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Interquartile_range" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('사분위수와 사분위 범위','가운데 절반의 점수는 어디에 모여 있을까요?',
+'<mark class="hl">사분위 범위(IQR)</mark>는 제3사분위수(75%)에서 제1사분위수(25%)를 뺀 값입니다.',
+'오름차순으로 정렬한 점수 5개 · 50% 지점이 중앙값','',[R('네 번째 점수',80,95,90,5,'점')],
+'네 번째 점수가 커질 때 중앙값과 사분위 범위 중 어느 쪽이 달라지나요?',v=>{
+ const X=n=>45+(n-40)*10.5
+ return [axis([40,50,60,70,80,90,100],X,198)+box(X(55),91,X(v)-X(55),96,mint,3)+line(X(55),44,X(v),44,sea,2)+
+ each([55,v],n=>line(X(n),36,X(n),55,sea,3))+text((X(v)+X(55))/2,29,'IQR '+(v-55)+'점',sea,700,20)+
+ each([40,55,70,v,100],(n,i)=>circle(X(n),145,9,i>0&&i<4?sea:muted)+text(X(n),126,n+'점',ink,600)+
+ (i>0&&i<4?text(X(n),81,i*25+'%',sea,700):'')),
+ [['사분위 범위',v-55+'점'],['제1사분위수','55점'],['제3사분위수',v+'점']],
+ `중앙값은 70점이고 가운데 절반의 폭은 ${v} − 55 = ${v-55}점입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

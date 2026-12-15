@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>개념 실험실 | 데이터 분석과 머신러닝</title>
+<style>
+
+html,body{height:auto;overflow:visible;background:white;letter-spacing:-.015em}
+.shell{max-width:1340px;padding:0 clamp(22px,5.5vw,78px) 44px;margin:auto}
+.topbar,.intro,.book header,.end,.field{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.topbar{padding:30px 0;color:var(--accent);font-size:17px;font-weight:650}
+.topbar span{padding-left:15px;margin-left:14px;border-left:1px solid var(--line);color:var(--muted)}
+.brand{background:var(--brand) right center/contain no-repeat;width:174px;height:27px}
+.intro{padding:23px 0 41px;border-bottom:2px solid var(--ink)}
+h1{font-size:48px;letter-spacing:-.038em;line-height:1.3;color:var(--ink)}
+.intro p{margin-top:13px;font-size:21px;line-height:1.45;font-weight:500}
+.search{width:36%;min-width:320px;padding-top:10px}
+.field{gap:12px;padding:12px 15px;color:var(--accent);border:1px solid #adc3d8;border-radius:9px;background:#fff}
+.field:focus-within{outline:2px solid var(--accent)}
+.field input{font-size:19px;color:var(--ink);min-width:0;flex:1;border:none;background:none;outline:0;line-height:1.35;appearance:none}
+.field input::-webkit-search-cancel-button{display:none}
+.field input::placeholder{color:var(--muted)}
+#clear{line-height:1;font-size:24px}
+.samples{margin:13px 0 0 3px;display:flex;flex-wrap:wrap;gap:9px 15px;font-size:15px;color:var(--muted)}
+.samples button{font-weight:600;color:var(--accent)}
+a{text-decoration:none}
+.samples button:hover,.end a:hover{text-decoration:underline}
+.guide{display:grid;grid-template-columns:clamp(234px,23vw,292px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start;padding-top:34px}
+nav{position:sticky;top:27px}
+nav a{padding:16px 14px;display:flex;gap:12px;align-items:baseline;line-height:1.42;font-size:17px;border-radius:8px;color:var(--body)}
+nav span{font-size:15px;font-weight:600;color:var(--muted);flex-shrink:0}
+nav strong{font-weight:600}
+nav small{margin-left:auto;color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+nav a:hover,nav a[aria-current=true]{color:var(--accent);background:var(--surface)}
+nav a[aria-current=true] span,nav a[aria-current=true] small{color:var(--accent)}
+nav #all{padding-block:15px;font-size:19px;margin-bottom:6px}
+.note{border-top:1px solid var(--line);margin-top:20px;padding:24px 12px;color:var(--muted);line-height:1.55;font-size:16px}
+.note b{color:var(--accent);font-weight:650}.note p{margin-top:6px}
+.book{scroll-margin-top:27px;margin-bottom:68px}
+.book header{justify-content:flex-start;gap:14px;margin:6px 0 24px}
+.book header>span{font-size:20px;color:var(--accent);font-weight:700;flex-shrink:0}
+h2{font-size:29px;line-height:1.3;letter-spacing:-.03em;color:var(--ink)}
+.book header small{font-size:16px;font-weight:550;color:var(--muted);margin-left:auto;flex-shrink:0}
+.group{margin-bottom:27px}
+h3{font-size:18px;color:var(--ink);padding:13px 17px;background:var(--surface);font-weight:650;line-height:1.4;border-top:2px solid #b6cbe0}
+h3 span{margin-right:12px;color:var(--accent)}
+.topic{display:grid;grid-template-columns:28px minmax(155px,32%) 1fr 22px;gap:14px;align-items:center;padding:16px 15px;color:var(--ink);border-bottom:1px solid var(--line);line-height:1.42;scroll-margin-block:25vh}
+.topic span{font-size:15px;font-weight:550;font-variant-numeric:tabular-nums;color:#6a7e90}
+.topic b{font-size:18px;font-weight:650}
+.topic em{font-size:17px;font-style:normal;color:#455467}
+.topic i{font-size:19px;font-style:normal;color:var(--accent);text-align:right}
+.topic:hover,.topic:focus-visible,.topic:target{color:var(--accent);background:#f4f9ff}
+.topic:target{box-shadow:inset 3px 0 var(--accent)}
+#summary{font-weight:600;font-size:20px;line-height:1.6;color:var(--accent);margin-bottom:24px}
+.end{border-top:1px solid var(--line);padding-top:18px;font-size:15px;color:var(--muted)}
+@media(max-width:960px){
+.intro{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 0 26px}.search{width:100%;min-width:0}
+.guide{grid-template-columns:1fr;gap:20px;padding-top:21px}
+nav{position:static;display:flex;flex-wrap:wrap;gap:4px}
+nav a,nav #all{padding:10px 12px;margin:0;font-size:16px;gap:7px}.note,nav strong:not(#all strong),nav small{display:none}
+.topbar{font-size:15px}.brand{width:134px}
+h1{font-size:39px}.intro p{font-size:19px}
+}
+@media(max-width:630px){
+.shell{padding-inline:18px}.topbar{padding:20px 0}.brand{width:110px}.topbar span{display:none}
+h1{font-size:35px}h2{font-size:22px}.intro p{font-size:17px;margin-top:9px}.samples{gap:10px;font-size:14px}
+.book header{gap:10px;margin-bottom:16px}.book header>span,h3{font-size:16px}.book header small{font-size:14px}
+.guide{gap:14px;padding-top:10px}nav{justify-content:space-between;gap:0}
+nav a,nav #all{padding:10px 5px;font-size:14px}nav span{font-size:14px}
+.topic{grid-template-columns:22px 1fr 20px;gap:5px 10px;padding:15px 6px}
+.topic b{font-size:17px}.topic em{grid-column:2;font-size:15px}.topic i{grid-column:3;grid-row:1 / span 2}
+h3{padding-inline:13px}.book{margin-bottom:45px}
+}
+
+
+</style></head>
+<body>
+<div class="shell">
+<header class="topbar"><div>데이터 분석과 머신러닝 <span>2–6교시</span></div><div class="brand" role="img" aria-label="선박해양플랜트연구소"></div></header>
+<main>
+<div class="intro">
+<div><h1>개념 <mark class="hl">실험실</mark></h1>
+<p>예제의 값을 직접 바꾸며 그림과 결과를 비교해 보세요.</p></div>
+<div class="search">
+<div class="field">
+<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" fill="none" stroke-width="2"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M16 16l5 5"/></svg>
+<input id="query" type="search" aria-label="개념 검색" placeholder="개념 검색" autocomplete="off" spellcheck="false"><button id="clear" aria-label="검색 지우기" hidden>×</button>
+</div>
+<div class="samples">바로 찾기 <button>평균</button><button>데이터 누설</button><button>혼동 행렬</button></div>
+</div></div>
+<div class="guide">
+<nav aria-label="교시별 목차">
+<a id="all" href="#top"><strong>전체 개념</strong><small>148</small></a>
+<a href="#book2"><span>2교시</span><strong>탐색적 데이터 분석</strong><small>26</small></a>
+<a href="#book3"><span>3교시</span><strong>데이터 정제</strong><small>30</small></a>
+<a href="#book4"><span>4교시</span><strong>데이터셋 준비</strong><small>30</small></a>
+<a href="#book5"><span>5교시</span><strong>모델 선택과 이상 징후 탐지</strong><small>33</small></a>
+<a href="#book6"><span>6교시</span><strong>평가와 점검 우선순위</strong><small>29</small></a>
+<div class="note"><b>노트북과 함께 보기</b><p>각 화면 아래의 ‘노트북 맥락’을 누르면 해당 단계의 원문을 볼 수 있습니다.</p></div>
+</nav>
+<div id="results">
+<div id="summary" role="status" aria-live="polite" hidden></div>
+<section id="book2" class="book">
+<header><span>2교시</span><h2>탐색적 데이터 분석</h2><small>26개</small></header>
+<section class="group"><h3>실습 준비</h3>
+<a id="c1" class="topic" data-words=" target은 예측하려는 값이 담긴 열입니다. 배달 기록 · 30분을 넘으면 지연(1), 그 외는 정상(0)" href="02-01-target.html"><span>01</span><b>target</b><em>배달 주문을 받고 무엇을 예측할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c2" class="topic" data-words=" feature는 예측에 사용하는 입력 정보입니다. 배달 기록 · 주문할 때 아는 정보로 지연 여부 예측하기" href="02-02-feature.html"><span>02</span><b>feature</b><em>배달이 늦을지 예측할 때 어떤 정보를 쓸까요?</em><i aria-hidden="true">→</i></a>
+<a id="c3" class="topic" data-words="EDA 탐색적 데이터 분석(EDA)은 표와 그림으로 분포와 열 사이의 관계를 살펴봅니다. 배달 4건 · 날씨에 따른 배달 시간" href="02-03-탐색적-데이터-분석.html"><span>03</span><b>탐색적 데이터 분석</b><em>배달 기록에서 어떤 차이를 살펴볼까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>1단계</span> 표 읽기</h3>
+<a id="c4" class="topic" data-words="DataFrame pandas에서 행과 열로 된 표를 데이터프레임이라고 합니다. 배달 기록 · 주문 한 건이 한 행" href="02-04-데이터프레임과-표의-크기.html"><span>04</span><b>데이터프레임과 표의 크기</b><em>표의 크기를 읽을 때 앞 숫자는 무엇일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c5" class="topic" data-words=" 한 주문의 기록을 찾으려면 주문이 있는 행과 필요한 열이 만나는 곳을 봅니다. 배달 기록 · 주문 번호와 선택한 항목 대조하기" href="02-05-행과-열-선택.html"><span>05</span><b>행과 열 선택</b><em>세 번째 주문의 배달 시간은 얼마일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c6" class="topic" data-words="Data Type 자료형은 값이 숫자나 문자열 등 어떤 형식으로 저장됐는지 나타냅니다. 과일 가게의 가격표 · 1kg 기준" href="02-06-자료형.html"><span>06</span><b>자료형</b><em>가격이 숫자로 보이면 바로 계산할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c7" class="topic" data-words="Category Frequency 메뉴처럼 구분하는 값이 범주이고, 각 값이 나온 횟수가 빈도입니다. 카페 주문 6건 · □ 기호는 공백 표시" href="02-07-범주와-빈도.html"><span>07</span><b>범주와 빈도</b><em>같은 메뉴가 왜 따로 집계될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c8" class="topic" data-words="Missing Value 기록에 값이 비어 있으면 결측치입니다. 0은 값이 기록된 경우입니다. 나흘간의 강수량 · 단위 mm" href="02-08-결측치.html"><span>08</span><b>결측치</b><em>강수량 0과 기록이 없는 날은 어떻게 다를까요?</em><i aria-hidden="true">→</i></a>
+<a id="c9" class="topic" data-words=" 가장 작은 값과 가장 큰 값을 확인하면 기록의 범위를 알 수 있습니다. 카페 손님 5명의 대기 시간" href="02-09-최솟값과-최댓값.html"><span>09</span><b>최솟값과 최댓값</b><em>카페 손님들은 몇 분씩 기다렸을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c10" class="topic" data-words=" 조건을 만족하는 모든 행을 골라 해당 기록을 확인합니다. 카페 손님 5명의 대기 시간" href="02-10-조건에-맞는-행-선택.html"><span>10</span><b>조건에 맞는 행 선택</b><em>카페에서 가장 짧게 기다린 손님은 누구일까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>2단계</span> 분포 보기</h3>
+<a id="c11" class="topic" data-words="Mean 다섯 명의 점수를 모두 더하고 학생 수로 나눈 값이 평균입니다. 다섯 학생의 시험 점수" href="02-11-평균.html"><span>11</span><b>평균</b><em>한 명의 점수가 바뀌면 평균은 얼마나 달라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c12" class="topic" data-words="Median 점수를 순서대로 놓고 가운데 값을 찾습니다. 짝수 명이면 가운데 두 값의 평균입니다. 다섯 학생의 점수와 전학생의 점수" href="02-12-중앙값.html"><span>12</span><b>중앙값</b><em>학생이 한 명 늘면 어느 점수가 가운데에 올까요?</em><i aria-hidden="true">→</i></a>
+<a id="c13" class="topic" data-words="Mode 가장 자주 나온 값이 최빈값입니다. 가장 높은 빈도가 같으면 모두 최빈값입니다. 시험 점수별 학생 수 · 원 하나가 학생 한 명" href="02-13-최빈값.html"><span>13</span><b>최빈값</b><em>가장 자주 나온 점수가 두 개일 수도 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c14" class="topic" data-words="Standard Deviation Variance 표준편차는 값이 퍼진 정도를 원래 단위로 나타냅니다. 분산은 표준편차의 제곱입니다. 두 모둠에서 세 명씩 뽑은 시험 점수 · 표본 표준편차" href="02-14-분산과-표준편차.html"><span>14</span><b>분산과 표준편차</b><em>평균이 같아도 점수가 퍼진 정도는 다를까요?</em><i aria-hidden="true">→</i></a>
+<a id="c15" class="topic" data-words="Quartile IQR 사분위 범위(IQR)는 제3사분위수(75%)에서 제1사분위수(25%)를 뺀 값입니다. 오름차순으로 정렬한 점수 5개 · 50% 지점이 중앙값" href="02-15-사분위수와-사분위-범위.html"><span>15</span><b>사분위수와 사분위 범위</b><em>가운데 절반의 점수는 어디에 모여 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c16" class="topic" data-words="Descriptive Statistics 요약 통계는 값의 개수와 중심, 퍼짐을 보여 줍니다. 개수를 셀 때 결측치는 제외합니다. 학생 5명의 점수 · 60점, 70점, 80점, 90점과 마지막 기록" href="02-16-요약-통계.html"><span>16</span><b>요약 통계</b><em>결측치가 있으면 몇 명의 점수를 요약할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c17" class="topic" data-words="Bar Chart 막대그래프는 막대의 길이로 항목별 크기를 비교합니다. 카페 메뉴별 주문 건수" href="02-17-막대그래프.html"><span>17</span><b>막대그래프</b><em>어느 메뉴를 더 많이 주문했을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c18" class="topic" data-words="Histogram 히스토그램은 숫자를 구간으로 나눈 뒤 구간마다 몇 건이 있는지 보여 줍니다. 손님 15명의 대기 시간 · 각 구간은 왼쪽 끝만 포함" href="02-18-히스토그램.html"><span>18</span><b>히스토그램</b><em>손님이 가장 많이 모인 대기 시간 구간은 어디일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c19" class="topic" data-words="Box Plot 상자는 가운데 절반, 안쪽 선은 중앙값입니다. 수염 밖의 점은 outlier입니다. 카페 두 곳의 대기 시간 · 지점마다 손님 5명" href="02-19-상자-그림과-outlier.html"><span>19</span><b>상자 그림과 outlier</b><em>다른 손님보다 오래 기다린 기록은 어디에 보일까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>3단계</span> 관계 보기</h3>
+<a id="c20" class="topic" data-words="Group By 그룹별 집계는 같은 값을 가진 행끼리 모아 그룹별 대푯값이나 건수를 구합니다. 카페 두 곳의 대기 시간 · 단위 분" href="02-20-그룹별-집계.html"><span>20</span><b>그룹별 집계</b><em>두 지점에서 보통 얼마나 기다릴까요?</em><i aria-hidden="true">→</i></a>
+<a id="c21" class="topic" data-words="Contingency Table 교차표는 두 조건을 함께 만족하는 건수를 행과 열이 만나는 자리에 표시합니다. 배달 15건 · 날씨와 지연 여부" href="02-21-교차표.html"><span>21</span><b>교차표</b><em>비 오는 날에 지연된 배달은 몇 건일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c22" class="topic" data-words=" 교차표에서 각 건수를 그 행의 합계로 나누면 집단 안에서 차지하는 비율이 됩니다. 배달 15건 · 맑은 날 6건, 비 오는 날 9건" href="02-22-행-기준-비율.html"><span>22</span><b>행 기준 비율</b><em>두 날씨의 지연 비율을 어떻게 비교할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c23" class="topic" data-words="Pearson Correlation 피어슨 상관계수는 두 수치의 선형 관계를 −1에서 1 사이의 값으로 나타냅니다. 학생 5명의 공부 시간과 점수 · 가상의 세 반 비교" href="02-23-피어슨-상관계수.html"><span>23</span><b>피어슨 상관계수</b><em>공부 시간이 길수록 시험 점수가 높을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c24" class="topic" data-words="Spearman Kendall 스피어만은 두 순위를 비교하고, 켄달은 두 명씩 짝지어 순서가 같은지 봅니다. 참가자 네 명을 평가한 두 심사위원의 순위" href="02-24-순위-상관계수.html"><span>24</span><b>순위 상관계수</b><em>두 심사위원의 순위는 얼마나 비슷할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c25" class="topic" data-words="Heatmap 히트맵은 표의 값을 색으로 나타냅니다. 서로 다른 두 과목은 대각선 밖에서 찾습니다. 학생 5명의 과목별 피어슨 상관계수 · 클수록 진한 파랑" href="02-25-히트맵.html"><span>25</span><b>히트맵</b><em>어떤 두 과목의 상관계수가 가장 높을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c26" class="topic" data-words="Scatter Plot 산점도의 점 하나가 학생 한 명입니다. 점의 색은 합격 여부를 나타냅니다. 학생 10명 · 파란 점은 합격, 주황 점은 불합격" href="02-26-산점도.html"><span>26</span><b>산점도</b><em>공부 시간이 같은 두 학생은 시험 점수도 같을까요?</em><i aria-hidden="true">→</i></a></section></section>
+<section id="book3" class="book">
+<header><span>3교시</span><h2>데이터 정제</h2><small>30개</small></header>
+<section class="group"><h3>실습 준비</h3>
+<a id="c27" class="topic" data-words="Data Cleaning 데이터 정제는 오류와 중복을 확인하고 정해진 기준에 따라 고치는 과정입니다. 신청 번호는 한 번만 남기고, 학년은 숫자로 기록합니다." href="03-01-데이터-정제.html"><span>01</span><b>데이터 정제</b><em>신청 명단에서 무엇을 고쳐야 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c28" class="topic" data-words=" 처음 받은 표는 원본으로 보존하고, 복사한 표인 사본에서 값을 고칩니다. 상품 가격표 · 수첩 가격을 3,000원으로 수정하기" href="03-02-원본과-사본.html"><span>02</span><b>원본과 사본</b><em>처음 받은 자료를 그대로 보관하려면 어디를 고칠까요?</em><i aria-hidden="true">→</i></a>
+<a id="c29" class="topic" data-words=" 작업 전후의 수정한 값과 삭제한 행을 따로 세면 무엇이 바뀌었는지 알 수 있습니다. 행사 명단 · 반 이름 통일과 중복 신청 제거" href="03-03-정제-전후-비교.html"><span>03</span><b>정제 전후 비교</b><em>값 한 개를 고쳤는데 행도 줄었을까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>4단계</span> 형식과 중복 정리</h3>
+<a id="c30" class="topic" data-words="Index 인덱스는 표에서 행을 찾는 표시이고, 기록번호는 기록에 붙인 번호입니다. 도서 대출 기록 · 인덱스는 0부터 시작합니다." href="03-04-인덱스와-기록번호.html"><span>04</span><b>인덱스와 기록번호</b><em>표에서 0과 B17은 각각 무엇을 가리킬까요?</em><i aria-hidden="true">→</i></a>
+<a id="c31" class="topic" data-words=" 열 이름에 단위를 표시해도 열 안의 값은 그대로입니다. 택배 무게 · 처음부터 g 단위로 측정한 값" href="03-05-열-이름-변경.html"><span>05</span><b>열 이름 변경</b><em>무게 열에 단위를 적으면 숫자도 바뀔까요?</em><i aria-hidden="true">→</i></a>
+<a id="c32" class="topic" data-words=" 코드에 공백을 쓰지 않는다는 규칙이 있으면 공백을 제거해 표기를 맞춥니다. 쿠폰 코드 · 가운뎃점(·)은 공백 한 칸입니다." href="03-06-공백과-문자열-치환.html"><span>06</span><b>공백과 문자열 치환</b><em>같은 쿠폰 코드가 왜 따로 집계될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c33" class="topic" data-words=" 범주 대응표에는 기존 표기와 통일할 표기를 한 쌍으로 적습니다. 카페 주문 방식 · 배달과 배송, 포장과 테이크아웃은 같은 뜻" href="03-07-범주-대응표.html"><span>07</span><b>범주 대응표</b><em>배달과 배송을 같은 주문 방식으로 세려면 어떻게 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c34" class="topic" data-words=" 문자열에서 숫자와 단위를 분리한 뒤 kg으로 적힌 수에 1,000을 곱해 g으로 맞춥니다. 제빵 재료의 무게 비교" href="03-08-단위-환산과-숫자-변환.html"><span>08</span><b>단위 환산과 숫자 변환</b><em>0.25kg과 250g은 같은 무게일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c35" class="topic" data-words=" 날짜는 일과 월을 적은 순서를 확인한 뒤 같은 형식으로 바꿉니다. 예약 내역 · 점으로 구분한 날짜는 일·월·연 순서입니다." href="03-09-날짜-형식-통일.html"><span>09</span><b>날짜 형식 통일</b><em>03.04.2025는 3월일까요, 4월일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c36" class="topic" data-words=" 두 날짜의 앞뒤 순서를 비교하면 한 열만 보고 알기 어려운 오류를 찾을 수 있습니다. 도서 대출 · 빌린 날에 바로 반납해도 됩니다." href="03-10-날짜-순서-검사.html"><span>10</span><b>날짜 순서 검사</b><em>빌린 날보다 반납일이 빠른 기록이 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c37" class="topic" data-words="Sort 정렬로 행의 위치를 바꾸고 인덱스를 다시 붙여도 기록번호는 유지됩니다. 택배 도착 시각 · 송장 번호는 고유한 기록번호입니다." href="03-11-정렬과-인덱스-재설정.html"><span>11</span><b>정렬과 인덱스 재설정</b><em>도착 시각순으로 정렬하면 어떤 번호가 바뀔까요?</em><i aria-hidden="true">→</i></a>
+<a id="c38" class="topic" data-words=" 모든 열이 같으면 완전 중복입니다. 일부 열만 비교할 때는 기준 열을 정합니다. 주문 목록 · 같은 주문 번호로 수량 변경 가능" href="03-12-완전-중복과-기준-열.html"><span>12</span><b>완전 중복과 기준 열</b><em>수량이 달라도 같은 주문으로 볼 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c39" class="topic" data-words=" 중복을 제거하려면 어느 행을 남길지 먼저 정해야 합니다. 주문 번호가 같은 행 중 한 행만 남기기" href="03-13-중복-제거.html"><span>13</span><b>중복 제거</b><em>주문이 두 번 기록되면 어느 수량을 남길까요?</em><i aria-hidden="true">→</i></a>
+<a id="c40" class="topic" data-words=" 같은 뜻의 메모를 한 범주로 묶어 실제 처리 결과와 비교합니다. 배송 상담 · 늦음, 지연, 지체는 같은 뜻으로 처리합니다." href="03-14-메모-분류와-대조.html"><span>14</span><b>메모 분류와 대조</b><em>표현이 다른 배송 메모를 어떻게 비교할까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>5단계</span> 값의 타당성 판단</h3>
+<a id="c41" class="topic" data-words=" 기록 기준표에서 허용 범위와 측정 실패 표시를 따로 확인합니다. 가상 습도계 · 허용 범위 0~100%, 측정 실패 표시 999" href="03-15-허용-범위와-센서-표시.html"><span>15</span><b>허용 범위와 센서 표시</b><em>습도계에 999가 표시되면 어떻게 읽을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c42" class="topic" data-words=" 측정 실패 표시가 있는 해당 칸만 결측치로 바꾸면 다른 값은 남습니다. 강우량 기록 · 측정 실패는 −1, 비가 오지 않으면 0mm" href="03-16-특정-값만-결측치로-바꾸기.html"><span>16</span><b>특정 값만 결측치로 바꾸기</b><em>비가 오지 않은 날과 측정하지 못한 날은 어떻게 구분할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c43" class="topic" data-words=" 단위를 확인하고 kPa로 기록된 값만 100으로 나누면 bar로 비교할 수 있습니다. 두 압력계에서 읽은 공기압" href="03-17-압력-단위-환산.html"><span>17</span><b>압력 단위 환산</b><em>공기압 250과 2.5가 같은 값일 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c44" class="topic" data-words="IQR 제1사분위수에서 IQR의 1.5배를 빼고 제3사분위수에 더해 하한과 상한을 정합니다. 손님 5명의 대기 시간 · 제1사분위수 10분, 제3사분위수 14분" href="03-18-IQR로-경계-정하기.html"><span>18</span><b>IQR로 경계 정하기</b><em>카페 대기 시간이 몇 분이면 경계를 벗어날까요?</em><i aria-hidden="true">→</i></a>
+<a id="c45" class="topic" data-words="Z-score Z 점수는 평균에서 표준편차 몇 배만큼 위나 아래에 있는지 나타냅니다. 시험 점수 · 전체 평균 70점, 표준편차 10점" href="03-19-Z-점수.html"><span>19</span><b>Z 점수</b><em>평균보다 낮은 시험 점수는 Z 점수가 어떻게 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c46" class="topic" data-words=" 경계 밖에도 실제 관측값이 있습니다. 제외하기 전에 어떤 기록이 사라지는지 확인합니다. 카페 대기 시간 · 상한 20분을 넘은 기록은 한 건입니다." href="03-20-outlier-유지와-제외.html"><span>20</span><b>outlier 유지와 제외</b><em>대기 시간이 긴 기록을 빼면 무엇을 잃을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c47" class="topic" data-words=" 오류가 확인된 값은 다른 값으로 대체할 수 있습니다. 사본에서만 결과를 비교합니다. 카페 대기 시간 · 입력 오류로 확인된 230분을 중앙값으로 대체" href="03-21-outlier-대체.html"><span>21</span><b>outlier 대체</b><em>가장 큰 값을 중앙값으로 바꾸면 무엇이 달라질까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>6단계</span> 결측치 처리와 정제 결과 검증</h3>
+<a id="c48" class="topic" data-words=" 한 행에 여러 값이 없을 수 있어 결측치의 개수와 해당 행 수를 구분해 셉니다. 설문 응답 · 문항별 응답 비교" href="03-22-결측치-수와-결측치가-있는-행-수.html"><span>22</span><b>결측치 수와 결측치가 있는 행 수</b><em>결측치가 두 개라면 두 행이 영향을 받을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c49" class="topic" data-words=" 결측치가 있는 행을 제외하면 그 행에 기록된 다른 값도 사라집니다. 설문 응답 · B는 거주지를 쓰지 않았습니다." href="03-23-결측치가-있는-행-제외.html"><span>23</span><b>결측치가 있는 행 제외</b><em>거주지가 없는 행을 빼면 어떤 정보가 함께 사라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c50" class="topic" data-words=" 수치형 결측치는 관측한 값의 평균이나 중앙값으로 채울 수 있습니다. 카페 대기 시간 · 4번 주문의 대기 시간은 모릅니다." href="03-24-평균과-중앙값으로-채우기.html"><span>24</span><b>평균과 중앙값으로 채우기</b><em>긴 대기 시간 한 건이 결측치를 채울 값에 영향을 줄까요?</em><i aria-hidden="true">→</i></a>
+<a id="c51" class="topic" data-words=" 범주형 결측치는 가장 자주 나온 값이나 따로 지정한 이름으로 채울 수 있습니다. 통학 설문 · 한 명이 교통수단을 쓰지 않았습니다." href="03-25-최빈값과-지정값으로-채우기.html"><span>25</span><b>최빈값과 지정값으로 채우기</b><em>교통수단을 적지 않은 사람도 버스를 탔다고 할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c52" class="topic" data-words=" 그룹에 따라 값의 중심이 다르면 같은 그룹 안에서 중앙값을 구합니다. 카페 주문 · 포장 3건, 배달 3건의 소요 시간" href="03-26-그룹별-중앙값.html"><span>26</span><b>그룹별 중앙값</b><em>포장 주문과 배달 주문의 소요 시간을 함께 비교해도 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c53" class="topic" data-words="Pivot Table 피벗 테이블은 그룹별로 요약한 값을 행과 열에 배치해 보여 줍니다. 카페 주문 · 주문 방식별 소요 시간의 중앙값" href="03-27-피벗-테이블.html"><span>27</span><b>피벗 테이블</b><em>포장과 배달을 열에 놓으면 중앙값이 달라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c54" class="topic" data-words="Data Leakage 예측 시점에 알 수 없는 정보를 예측에 쓰면 데이터 누설이 발생합니다. 주문 시점에 배송 지연 여부를 예측하는 경우" href="03-28-데이터-누설과-열-제외.html"><span>28</span><b>데이터 누설과 열 제외</b><em>배송 지연을 예측할 때 도착 후 메모를 써도 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c55" class="topic" data-words=" CSV를 다시 읽어 실제로 저장된 열과 새로 붙은 인덱스를 구분합니다. 메모리에서 CSV 저장과 다시 읽기 · 원래 인덱스는 7과 8" href="03-29-CSV-저장과-다시-읽기.html"><span>29</span><b>CSV 저장과 다시 읽기</b><em>인덱스를 빼고 저장해도 다시 읽으면 번호가 보일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c56" class="topic" data-words=" 저장한 표를 다시 읽고 크기뿐 아니라 값과 순서까지 비교합니다. 주문 기록 · 저장 직전과 다시 읽은 표 비교" href="03-30-정제-결과-검증.html"><span>30</span><b>정제 결과 검증</b><em>행과 열의 수가 같으면 두 표는 같을까요?</em><i aria-hidden="true">→</i></a></section></section>
+<section id="book4" class="book">
+<header><span>4교시</span><h2>데이터셋 준비</h2><small>30개</small></header>
+<section class="group"><h3>실습 준비</h3>
+<a id="c57" class="topic" data-words="Dataset 데이터셋은 한 가지 목적에 맞게 모은 데이터입니다. 카페 배달 기록 · 한 행은 주문 한 건" href="04-01-데이터셋.html"><span>01</span><b>데이터셋</b><em>배달 지연을 예측하려면 어떤 기록을 모을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c58" class="topic" data-words=" 예측에 쓸 정보를 고르거나 새로 만들고 표현을 바꾸는 일입니다. 주문 시각으로 점심시간 여부 만들기" href="04-02-feature-engineering.html"><span>02</span><b>feature engineering</b><em>주문 시각에서 점심시간 주문을 구별할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c59" class="topic" data-words=" 예측에 쓸 정보는 feature, 예측하려는 값은 target입니다. 배달 지연 여부 예측 · 주문할 때 아는 정보는 무엇일까요?" href="04-03-feature와-target.html"><span>03</span><b>feature와 target</b><em>예측에 쓸 정보와 예측할 결과는 어느 열일까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>7단계</span> 파생 feature 생성과 범주형 데이터 인코딩</h3>
+<a id="c60" class="topic" data-words=" 예측할 때 이미 알 수 있는 정보에서 feature를 고릅니다. 주문 접수 시점에 배달 지연 여부 예측하기" href="04-04-예측-시점과-열-선택.html"><span>04</span><b>예측 시점과 열 선택</b><em>주문을 받는 순간 어떤 정보를 쓸 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c61" class="topic" data-words=" 날짜와 시각을 나누면 같은 날의 주문도 시간대별로 비교할 수 있습니다. 카페 주문 시각에서 날짜와 시간 추출하기" href="04-05-날짜와-시각-추출.html"><span>05</span><b>날짜와 시각 추출</b><em>같은 날 주문을 시간대별로 어떻게 나눌까요?</em><i aria-hidden="true">→</i></a>
+<a id="c62" class="topic" data-words="Derived Feature 기존 열에서 새로 계산한 정보를 파생 feature라고 합니다. 가입일부터 주문일까지 지난 일수" href="04-06-두-날짜로-만든-파생-feature.html"><span>06</span><b>두 날짜로 만든 파생 feature</b><em>회원 가입일이 같으면 가입 후 지난 날도 같을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c63" class="topic" data-words=" 두 수치를 조합해 새로운 정보를 만들 수 있습니다. 자전거 주행 거리와 시간으로 평균 속도 구하기" href="04-07-두-수치로-만든-파생-feature.html"><span>07</span><b>두 수치로 만든 파생 feature</b><em>같은 거리를 달리면 평균 속도도 같을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c64" class="topic" data-words="Binning 숫자를 일정한 범위로 묶는 일을 구간화라고 합니다. 가입 후 경과일 · 30일과 60일을 경계로 구분" href="04-08-구간화.html"><span>08</span><b>구간화</b><em>가입 후 30일과 31일은 같은 구간에 속할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c65" class="topic" data-words=" 범주에 순서가 있으면 순서형, 순서가 없으면 명목형입니다. 카페 주문서에 적힌 두 종류의 범주" href="04-09-순서형-데이터와-명목형-데이터.html"><span>09</span><b>순서형 데이터와 명목형 데이터</b><em>컵 크기와 음료 이름에 순서가 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c66" class="topic" data-words="Encoding Label Encoding 레이블 인코딩은 범주마다 서로 다른 정수를 붙입니다. 음료 이름을 번호로 바꾸기" href="04-10-레이블-인코딩.html"><span>10</span><b>레이블 인코딩</b><em>음료에 붙인 번호가 크면 가격도 높을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c67" class="topic" data-words="Ordinal Encoding 순서형 인코딩은 범주의 순서에 맞춰 숫자를 정합니다. 컵 크기 · 소, 중, 대를 작은 순서대로 표현하기" href="04-11-순서형-인코딩.html"><span>11</span><b>순서형 인코딩</b><em>컵 크기의 순서를 숫자로 어떻게 나타낼까요?</em><i aria-hidden="true">→</i></a>
+<a id="c68" class="topic" data-words="One-Hot Encoding 범주마다 열을 만들고 해당하는 열만 1, 나머지는 0으로 표시합니다. 주문 한 건마다 음료 한 종류 선택하기" href="04-12-원-핫-인코딩.html"><span>12</span><b>원-핫 인코딩</b><em>음료 이름을 순서 없이 숫자로 표현하려면 어떻게 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c69" class="topic" data-words=" 결측치에 별도 열을 만들지 않으면 모든 음료 열이 0이 될 수 있습니다. 원-핫 인코딩 · 라테와 홍차 두 열만 사용" href="04-13-범주에-결측치가-있을-때.html"><span>13</span><b>범주에 결측치가 있을 때</b><em>음료를 기록하지 않은 주문은 어떻게 표시될까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>8단계</span> 학습용·검증용 데이터 분할</h3>
+<a id="c70" class="topic" data-words=" feature를 X, target을 y로 나누고 같은 행의 인덱스를 유지합니다. 배달 지연 예측 · 정시 0, 지연 1" href="04-14-X와-y-분리.html"><span>14</span><b>X와 y 분리</b><em>입력과 예측할 값을 나눈 뒤 같은 주문을 어떻게 찾을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c71" class="topic" data-words=" 학습용에서 규칙을 찾고 따로 둔 검증용으로 예측 성능을 평가합니다. 주문 10건을 두 집단으로 나누기" href="04-15-학습용과-검증용.html"><span>15</span><b>학습용과 검증용</b><em>모델이 보지 못한 주문은 어디에 남겨 둘까요?</em><i aria-hidden="true">→</i></a>
+<a id="c72" class="topic" data-words="Random Split seed 같은 환경에서 난수 시드를 고정하면 무작위 분할을 재현할 수 있습니다. 주문 번호 1~10을 섞은 뒤 마지막 두 건을 검증용으로 선택" href="04-16-무작위-분할과-난수-시드.html"><span>16</span><b>무작위 분할과 난수 시드</b><em>무작위로 섞은 주문을 같은 순서로 다시 나눌 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c73" class="topic" data-words="Stratified Split 층화 분할은 각 범주의 비율을 원래 데이터와 비슷하게 유지합니다. 주문 10건 중 2건 지연 · 학습용과 검증용을 5건씩 분할" href="04-17-층화-분할.html"><span>17</span><b>층화 분할</b><em>지연된 주문이 검증용에 한 건도 없다면 어떨까요?</em><i aria-hidden="true">→</i></a>
+<a id="c74" class="topic" data-words=" 분할 전 인덱스로 두 집단 사이의 중복과 각 집단의 X, y 순서를 확인합니다. 주문 6건의 원래 인덱스 비교" href="04-18-인덱스와-중복-점검.html"><span>18</span><b>인덱스와 중복 점검</b><em>같은 주문이 학습용과 검증용에 모두 들어갔을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c75" class="topic" data-words=" 검증용 정보가 학습 기준을 정하는 데 쓰이면 데이터 누설입니다. 주문할 때 앱에 표시된 예상 시간 · 결측치를 채울 중앙값" href="04-19-데이터-누설.html"><span>19</span><b>데이터 누설</b><em>검증용 주문까지 넣어 중앙값을 구해도 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c76" class="topic" data-words=" 학습용에서 가장 자주 나온 값으로 검증용의 결측치도 채웁니다. 학습용 주문 5건 · 라테와 홍차만 판매" href="04-20-학습용-최빈값으로-채우기.html"><span>20</span><b>학습용 최빈값으로 채우기</b><em>음료 기록이 없을 때 어떤 이름으로 채울까요?</em><i aria-hidden="true">→</i></a>
+<a id="c77" class="topic" data-words=" 결측치가 있는 기록과 같은 그룹의 학습용 중앙값을 사용합니다. 주문 시점의 예상 시간 · 거리가 같은 학습용 주문끼리 비교" href="04-21-학습용-그룹별-중앙값으로-채우기.html"><span>21</span><b>학습용 그룹별 중앙값으로 채우기</b><em>거리별로 예상 시간이 다르면 결측치를 어떻게 채울까요?</em><i aria-hidden="true">→</i></a>
+<a id="c78" class="topic" data-words=" 인코딩한 검증용 열의 이름과 순서를 학습용과 맞춥니다. 학습용은 라테, 홍차, 주스 · 검증용은 라테와 홍차만 주문" href="04-22-인코딩한-열-맞추기.html"><span>22</span><b>인코딩한 열 맞추기</b><em>검증용에 주스 주문이 없어도 주스 열이 필요할까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>9단계</span> feature 표준화와 데이터셋 저장</h3>
+<a id="c79" class="topic" data-words="Scaling 열마다 숫자의 범위를 맞추는 일을 스케일링이라고 합니다. 학습용 범위 · 배달 거리 0~2,000m, 음료 수 1~5잔" href="04-23-스케일링.html"><span>23</span><b>스케일링</b><em>배달 거리와 음료 수의 차이를 그대로 비교해도 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c80" class="topic" data-words="Min-Max Scaling 학습용 최솟값을 0, 최댓값을 1로 바꾸고 그 사이의 위치를 구합니다. 학습용 주문의 예상 시간 · 최솟값 10분, 최댓값 30분" href="04-24-최소-최대-정규화.html"><span>24</span><b>최소·최대 정규화</b><em>10분과 30분 사이의 20분은 어떤 값으로 바뀔까요?</em><i aria-hidden="true">→</i></a>
+<a id="c81" class="topic" data-words="Standardization 표준화는 값에서 학습용 평균을 빼고 표준편차로 나누는 방법입니다. 학습용 주문의 예상 시간 · 평균 20분, 표준편차 5분" href="04-25-표준화.html"><span>25</span><b>표준화</b><em>예상 시간이 평균과 같으면 어떤 값이 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c82" class="topic" data-words=" fit은 학습용에서 기준을 구하고 transform은 그 기준을 적용합니다. 시험 점수 표준화 · 학습용 점수 60점과 80점" href="04-26-기준을-정하는-fit과-적용하는-transform.html"><span>26</span><b>기준을 정하는 fit과 적용하는 transform</b><em>검증용 점수를 바꿀 때 평균도 다시 구할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c83" class="topic" data-words=" 검증용 값이 학습용 범위를 벗어나도 학습용 기준을 유지합니다. 학습용 주문의 예상 시간 · 최솟값 10분, 최댓값 30분" href="04-27-검증용의-범위.html"><span>27</span><b>검증용의 범위</b><em>정규화한 검증용 값이 1을 넘어도 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c84" class="topic" data-words=" 값이 서로 다른 학습용 열은 표준화하면 평균 0, 표준편차 1이 됩니다. 학습용 평균 70점, 표준편차 10점으로 두 집단 모두 변환" href="04-28-표준화-결과-검증.html"><span>28</span><b>표준화 결과 검증</b><em>검증용도 평균이 0이고 표준편차가 1이어야 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c85" class="topic" data-words=" X만 표준화한 뒤 원래 인덱스를 기준으로 같은 주문의 target을 붙입니다. 원래 지연 여부 · 인덱스 3은 0, 인덱스 8은 1" href="04-29-인덱스로-target-연결.html"><span>29</span><b>인덱스로 target 연결</b><em>주문 순서가 바뀌어도 지연 여부를 맞게 붙일 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c86" class="topic" data-words=" 저장 전과 다시 읽은 뒤에 각 행의 값과 순서가 같은지 확인합니다. 배달 거리를 저장하기 전과 다시 읽은 뒤 비교" href="04-30-저장한-순서-확인.html"><span>30</span><b>저장한 순서 확인</b><em>표의 크기만 같으면 같은 주문끼리 비교할 수 있을까요?</em><i aria-hidden="true">→</i></a></section></section>
+<section id="book5" class="book">
+<header><span>5교시</span><h2>모델 선택과 이상 징후 탐지</h2><small>33개</small></header>
+<section class="group"><h3>실습 준비</h3>
+<a id="c87" class="topic" data-words="Machine Learning 머신러닝은 데이터에서 규칙을 찾고 새 기록에 적용하는 방법입니다. 빵집 주문 기록 · 같은 종류의 빵만 판매" href="05-01-머신러닝.html"><span>01</span><b>머신러닝</b><em>지난 주문 기록에서 어떤 규칙을 찾을 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c88" class="topic" data-words="Model 모델은 학습한 규칙을 새 입력에 적용해 예측값을 냅니다. 빵집 주문 금액을 예측하는 모델" href="05-02-모델.html"><span>02</span><b>모델</b><em>새 주문이 들어오면 금액을 어떻게 예측할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c89" class="topic" data-words="Supervised Learning 지도학습은 feature와 target을 함께 사용해 둘 사이의 관계를 학습합니다. 지난 배달 기록 · 배달 거리와 실제 소요 시간" href="05-03-지도학습.html"><span>03</span><b>지도학습</b><em>배달 시간을 예측하려면 무엇을 함께 기록해야 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c90" class="topic" data-words="Unsupervised Learning 비지도학습은 target 없이 비슷한 기록의 모임이나 드문 패턴을 찾습니다. 고객 6명의 한 달 방문 횟수 · 한 점이 한 명" href="05-04-비지도학습.html"><span>04</span><b>비지도학습</b><em>방문 횟수만 보고도 고객을 묶을 수 있을까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>10단계</span> 로지스틱 회귀와 의사결정나무 비교하기</h3>
+<a id="c91" class="topic" data-words="Classification Regression 분류는 범주를, 회귀는 연속적인 수를 예측합니다. 배달 거리 5km · 예측하려는 대상 바꾸기" href="05-05-분류와-회귀.html"><span>05</span><b>분류와 회귀</b><em>배달이 늦을지와 몇 분 걸릴지는 같은 문제일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c92" class="topic" data-words=" 예측할 범주가 두 개면 이진 분류, 세 개 이상이면 다중 분류입니다. 배달 상태를 숫자로 표시한 예" href="05-06-이진-분류와-다중-분류.html"><span>06</span><b>이진 분류와 다중 분류</b><em>결과를 숫자로 표시하면 회귀가 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c93" class="topic" data-words="Linear Regression 선형 회귀는 입력이 하나일 때 직선으로 입력과 예측값의 관계를 나타냅니다. 예상 소요 시간(분) = 10 + 4 × 거리(km)" href="05-07-선형-회귀.html"><span>07</span><b>선형 회귀</b><em>거리가 1km 늘면 배달 시간은 얼마나 길어질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c94" class="topic" data-words=" 모델 비교의 출발점인 baseline을 여기서는 모두 정시로 예측한 결과로 정합니다. 배달 10건 · 지연은 이상, 정시는 정상에 해당" href="05-08-baseline.html"><span>08</span><b>baseline</b><em>모두 정시로 예측해도 정확도가 높을 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c95" class="topic" data-words="Accuracy 정확도는 예측이 맞은 건수를 전체 건수로 나눈 비율입니다. 같은 배달 10건에 대한 두 모델의 예측" href="05-09-정확도.html"><span>09</span><b>정확도</b><em>두 모델 중 어느 쪽이 더 많이 맞혔을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c96" class="topic" data-words=" 모델을 만든 뒤 fit에 feature와 target을 함께 주어 학습합니다. 한 번만 나누는 의사결정나무 · 거리 단위는 km" href="05-10-모델-생성과-학습.html"><span>10</span><b>모델 생성과 학습</b><em>트리를 만들기만 해도 나눌 기준이 생길까요?</em><i aria-hidden="true">→</i></a>
+<a id="c97" class="topic" data-words=" predict에는 feature만 넣고 예측을 마친 뒤 실제와 비교합니다. 3.5km를 초과하면 지연으로 예측하는 모델" href="05-11-예측과-실제의-비교.html"><span>11</span><b>예측과 실제의 비교</b><em>실제 결과는 언제 확인할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c98" class="topic" data-words="Logistic Regression 로지스틱 회귀는 여기서 지연될 확률을 추정하는 분류 모델입니다. 가상의 로지스틱 회귀 모델 · 거리와 지연 확률" href="05-12-로지스틱-회귀.html"><span>12</span><b>로지스틱 회귀</b><em>배달이 지연될 확률은 거리와 함께 어떻게 변할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c99" class="topic" data-words="Threshold 예측 확률이 임계값 이상이면 지연(1), 그보다 작으면 정시(0)로 분류합니다. 배달 3건 · 지연 확률과 판정" href="05-13-확률과-임계값.html"><span>13</span><b>확률과 임계값</b><em>지연 확률이 60%라면 언제 지연으로 분류할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c100" class="topic" data-words="K-NN 무게가 가장 가까운 과일 K개 중 더 많은 쪽으로 새 과일을 분류합니다. 과일 7개의 무게(g) · 원은 귤, 마름모는 오렌지" href="05-14-K-최근접-이웃.html"><span>14</span><b>K-최근접 이웃</b><em>무게만 보고 귤과 오렌지를 구분할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c101" class="topic" data-words="SVM 서포트 벡터 머신은 두 집단을 가르는 경계와 가장 가까운 점의 거리를 키웁니다. 과일 무게(g) · 귤 세 개와 오렌지 세 개" href="05-15-서포트-벡터-머신.html"><span>15</span><b>서포트 벡터 머신</b><em>두 종류의 과일 사이에 어느 선을 그을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c102" class="topic" data-words="Decision Tree Root Node 의사결정나무는 feature 값에 대한 질문으로 데이터를 나눠 예측합니다. 루트 노드의 분할 조건 · 배달 거리 3.5km" href="05-16-의사결정나무.html"><span>16</span><b>의사결정나무</b><em>배달 거리를 기준으로 어느 가지를 선택할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c103" class="topic" data-words="Leaf Node 루트 노드에서 시작해 마지막으로 도착한 리프 노드에서 예측값을 정합니다. 배달 거리로 정시와 지연을 구분하는 트리" href="05-17-루트-노드와-리프-노드.html"><span>17</span><b>루트 노드와 리프 노드</b><em>노드 번호가 곧 예측 결과일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c104" class="topic" data-words=" 최대 깊이는 루트에서 리프까지 분할할 수 있는 횟수를 제한합니다. 모든 가지가 같은 깊이까지 나뉜 예" href="05-18-최대-깊이.html"><span>18</span><b>최대 깊이</b><em>한 경로에서 질문을 몇 번까지 할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c105" class="topic" data-words="Underfitting Overfitting 학습용에서도 성능이 낮으면 과소적합, 학습용만 잘 맞히면 과적합을 의심합니다. 배달 지연 예측 모델 세 개 · 학습용과 검증용 정확도" href="05-19-과소적합과-과적합.html"><span>19</span><b>과소적합과 과적합</b><em>학습용 정확도가 가장 높으면 새 배달도 잘 맞힐까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>11단계</span> 네 모델의 정확도 비교하기</h3>
+<a id="c106" class="topic" data-words="Ensemble 앙상블은 여러 모델의 예측을 결합해 하나의 결과를 만듭니다. 세 트리의 다수결 · 각 트리는 50% 이상이면 지연으로 예측" href="05-20-앙상블.html"><span>20</span><b>앙상블</b><em>세 트리의 판단을 모으면 어떤 예측이 나올까요?</em><i aria-hidden="true">→</i></a>
+<a id="c107" class="topic" data-words=" 다수결은 각 모델이 고른 범주를 세고, 확률 평균은 예측 확률을 합해 나눕니다. 배달 지연 예측 · 지연 확률이 50% 이상이면 지연" href="05-21-다수결과-확률-평균.html"><span>21</span><b>다수결과 확률 평균</b><em>다수결과 확률 평균이 다른 결론을 낼 수도 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c108" class="topic" data-words="Bagging 배깅은 같은 행을 다시 뽑을 수 있는 복원 추출로 여러 모델을 학습해 예측을 합칩니다. 배달 가·나·다·라에서 매번 4건씩 복원 추출한 예" href="05-22-복원-추출과-배깅.html"><span>22</span><b>복원 추출과 배깅</b><em>같은 배달이 한 학습용 표에 두 번 들어갈 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c109" class="topic" data-words="Random Forest 각 분할의 후보 열을 무작위로 일부 고르고, 트리별 예측 확률을 평균합니다. 첫 분할의 후보와 트리별 지연 확률 · 50% 이상이면 지연" href="05-23-랜덤-포레스트.html"><span>23</span><b>랜덤 포레스트</b><em>여러 트리가 모두 같은 열을 살펴볼까요?</em><i aria-hidden="true">→</i></a>
+<a id="c110" class="topic" data-words="Gradient Boosting 앞 모델의 오차를 줄이는 방향으로 다음 모델을 더합니다. 실제로 40분 걸린 학습용 배달 · 처음 예측은 30분" href="05-24-그레이디언트-부스팅.html"><span>24</span><b>그레이디언트 부스팅</b><em>이전 모델의 예측을 어떻게 보완할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c111" class="topic" data-words=" 학습률은 트리 하나의 보정값을 얼마나 반영할지 정합니다. 실제 40분 · 매번 남은 차이에 학습률을 곱해 더하는 예" href="05-25-학습률과-트리-수.html"><span>25</span><b>학습률과 트리 수</b><em>학습률이 작으면 예측이 얼마나 천천히 달라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c112" class="topic" data-words=" 거리처럼 연속적인 값을 구간으로 묶어 트리의 분할 경계를 찾습니다. 배달 거리(km) · 구간의 왼쪽 값은 포함하고 오른쪽 값은 제외" href="05-26-히스토그램-기반-부스팅.html"><span>26</span><b>히스토그램 기반 부스팅</b><em>비슷한 거리들을 묶으면 어떤 경계를 살펴볼까요?</em><i aria-hidden="true">→</i></a>
+<a id="c113" class="topic" data-words="Clustering K-평균은 K개의 중심을 찾고 각 기록을 가까운 중심에 배정합니다. 고객 6명의 한 달 방문 횟수 · 중심은 각 군집의 평균" href="05-27-군집과-K-평균.html"><span>27</span><b>군집과 K-평균</b><em>모임의 개수를 바꾸면 어떤 고객끼리 묶일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c114" class="topic" data-words="Dimensionality Reduction PCA 주성분 분석(PCA)은 값이 크게 변하는 방향부터 찾아 더 적은 열로 표현합니다. 학생 세 명의 쪽지 시험 · 두 시험 점수가 함께 오르는 예" href="05-28-차원-축소와-주성분-분석.html"><span>28</span><b>차원 축소와 주성분 분석</b><em>두 시험의 점수를 한 열로 나타내면 학생 수도 줄까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>12단계</span> 랜덤 포레스트의 feature importance 해석하기</h3>
+<a id="c115" class="topic" data-words="Impurity 두 범주에서 지니 불순도는 두 비율을 곱한 값의 두 배입니다. 배달 10건 · 정 = 정시, 지 = 지연" href="05-29-불순도.html"><span>29</span><b>불순도</b><em>정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c116" class="topic" data-words=" 분할 전 불순도에서 각 집단의 건수를 고려한 분할 후 평균 불순도를 뺍니다. 거리순 배달 8건 · 정 = 정시, 지 = 지연" href="05-30-불순도-감소.html"><span>30</span><b>불순도 감소</b><em>어디에서 나누면 정시와 지연이 가장 잘 갈라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c117" class="topic" data-words=" 랜덤 포레스트는 건수를 고려한 불순도 감소 비중을 트리별로 구해 평균합니다. 배달 지연을 예측하는 트리 두 개 · 거리와 주문량의 비중" href="05-31-feature-importance.html"><span>31</span><b>feature importance</b><em>두 트리가 서로 다른 열을 많이 썼다면 어떻게 합칠까요?</em><i aria-hidden="true">→</i></a>
+<a id="c118" class="topic" data-words=" 중요도가 높은 열부터 차례로 더한 값이 누적 비중입니다. 가상의 랜덤 포레스트 · 배달 지연 예측" href="05-32-중요도-순위와-누적-비중.html"><span>32</span><b>중요도 순위와 누적 비중</b><em>상위 몇 개 열을 모으면 중요도의 80%가 될까요?</em><i aria-hidden="true">→</i></a>
+<a id="c119" class="topic" data-words=" 중요도만으로는 예측이 달라지는 방향이나 실제 원인을 알 수 없습니다. 거리만 쓰는 두 트리 · 학습용의 정시와 지연을 서로 뒤바꾼 예" href="05-33-중요도와-원인의-구분.html"><span>33</span><b>중요도와 원인의 구분</b><em>거리의 중요도가 같으면 먼 배달의 예측도 같을까요?</em><i aria-hidden="true">→</i></a></section></section>
+<section id="book6" class="book">
+<header><span>6교시</span><h2>평가와 점검 우선순위</h2><small>29개</small></header>
+<section class="group"><h3>실습 준비</h3>
+<a id="c120" class="topic" data-words=" 모델이 판단한 값은 예측이고, 직접 확인한 결과는 실제 값입니다. 메일 한 통 · 일반 0, 스팸 1" href="06-01-예측과-실제.html"><span>01</span><b>예측과 실제</b><em>스팸으로 분류한 메일은 모두 스팸일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c121" class="topic" data-words="Metric 평가 지표는 예측 결과를 목적에 맞는 숫자로 요약합니다. 메일 10통 · 실제 일반 7통, 스팸 3통" href="06-02-평가-지표.html"><span>02</span><b>평가 지표</b><em>같은 분류 결과인데 왜 점수가 다를까요?</em><i aria-hidden="true">→</i></a>
+<a id="c122" class="topic" data-words=" 필요한 점검을 건너뛸 때와 불필요하게 점검할 때의 비용은 다를 수 있습니다. 제품 검사 · 불필요한 점검 한 건은 1만 원" href="06-03-점검-비용.html"><span>03</span><b>점검 비용</b><em>오류의 종류에 따라 점검 비용이 달라질까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>13단계</span> 혼동 행렬과 분류 지표 비교하기</h3>
+<a id="c123" class="topic" data-words="Confusion Matrix 혼동 행렬은 행에 실제 값, 열에 예측값을 놓고 각 조합의 건수를 셉니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-04-혼동-행렬.html"><span>04</span><b>혼동 행렬</b><em>메일 10통 중 어떤 메일을 잘못 분류했을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c124" class="topic" data-words="True Positive False Negative 실제 스팸(1)을 스팸으로 예측하면 TP, 일반으로 예측하면 FN입니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-05-실제-이상인-경우-TP와-FN.html"><span>05</span><b>실제 이상인 경우 · TP와 FN</b><em>스팸 메일 3통을 각각 어떻게 분류했을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c125" class="topic" data-words="True Negative False Positive 실제 일반 메일(0)을 일반으로 예측하면 TN, 스팸으로 예측하면 FP입니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-06-실제-정상인-경우-TN과-FP.html"><span>06</span><b>실제 정상인 경우 · TN과 FP</b><em>일반 메일 중 몇 통이 스팸함에 들어갈까요?</em><i aria-hidden="true">→</i></a>
+<a id="c126" class="topic" data-words=" 한 종류가 많은 불균형 데이터에서는 정확도만으로 적은 쪽의 성능을 알기 어렵습니다. 메일 10통 · 실제 일반 7통, 스팸 3통" href="06-07-정확도와-불균형.html"><span>07</span><b>정확도와 불균형</b><em>정확도가 같으면 스팸도 똑같이 찾을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c127" class="topic" data-words="Precision 정밀도는 스팸으로 예측한 메일 중 실제 스팸의 비율입니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-08-정밀도.html"><span>08</span><b>정밀도</b><em>스팸함의 메일 중 진짜 스팸은 몇 퍼센트일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c128" class="topic" data-words="Recall 재현율은 실제 스팸 중 스팸으로 정확히 예측한 비율입니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-09-재현율.html"><span>09</span><b>재현율</b><em>실제 스팸 중 몇 퍼센트를 찾아냈을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c129" class="topic" data-words="F1 Score F1은 정밀도와 재현율의 조화평균입니다. 둘 중 하나가 낮으면 F1도 낮아집니다. 스팸 확률이 임계값 이상이면 스팸(1)으로 분류" href="06-10-F1.html"><span>10</span><b>F1</b><em>정밀도와 재현율을 한 점수로 비교할 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c130" class="topic" data-words=" 스팸 확률이 임계값 이상이면 스팸으로 분류합니다. 메일 3통의 스팸 확률과 판정" href="06-11-임계값과-판정.html"><span>11</span><b>임계값과 판정</b><em>스팸 확률이 42%인 메일은 어디로 갈까요?</em><i aria-hidden="true">→</i></a>
+<a id="c131" class="topic" data-words="FPR ROC는 오탐률과 재현율을 연결한 곡선입니다. 곡선 아래의 면적이 AUC입니다. 오탐률은 실제 일반 메일 중 스팸으로 분류한 비율입니다." href="06-12-ROC-곡선과-AUC.html"><span>12</span><b>ROC 곡선과 AUC</b><em>임계값을 바꾸면 ROC 곡선에서 어디로 이동할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c132" class="topic" data-words="MAE 평균 절대 오차(MAE)는 실제 값과 예측값 차이의 절댓값을 평균한 값입니다. 3일간 낮 최고 기온 · 실제 기온과 예보 비교" href="06-13-평균-절대-오차.html"><span>13</span><b>평균 절대 오차</b><em>일기 예보의 기온은 평균 몇 도 빗나갔을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c133" class="topic" data-words="MSE 오차를 제곱해 평균하면 MSE이고, 그 제곱근인 RMSE는 원래 단위로 읽습니다. 3일간 낮 최고 기온 · 오차의 제곱 비교" href="06-14-평균-제곱-오차와-제곱근.html"><span>14</span><b>평균 제곱 오차와 제곱근</b><em>하루만 크게 빗나가면 오차는 얼마나 커질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c134" class="topic" data-words="R² 결정계수(R²)는 평균값으로 예측할 때보다 제곱 오차의 합이 줄어든 비율입니다. 실제 15·20·25°C · 예측 15·18°C와 수요일 예측값" href="06-15-결정계수.html"><span>15</span><b>결정계수</b><em>매일 같은 평균 기온을 예보할 때보다 얼마나 나을까요?</em><i aria-hidden="true">→</i></a></section>
+<section class="group"><h3><span>14단계</span> 랜덤 포레스트의 하이퍼 파라미터 튜닝</h3>
+<a id="c135" class="topic" data-words="Hyperparameter 하이퍼 파라미터는 학습을 시작하기 전에 정하는 값입니다. 과일 분류 예시 · 모델이 첫 분할에 무게를 선택한 경우" href="06-16-하이퍼-파라미터.html"><span>16</span><b>하이퍼 파라미터</b><em>트리의 깊이와 첫 질문은 누가 정할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c136" class="topic" data-words=" 랜덤 포레스트의 트리 수는 트리의 개수이고 최대 깊이는 경로별 분할 횟수의 한도입니다. 랜덤 포레스트 · 모든 경로가 최대 깊이에 이른 예시" href="06-17-트리-수와-최대-깊이.html"><span>17</span><b>트리 수와 최대 깊이</b><em>트리를 더 쓰는 것과 깊게 만드는 것은 어떻게 다를까요?</em><i aria-hidden="true">→</i></a>
+<a id="c137" class="topic" data-words=" 분할 후 양쪽 리프 노드 모두 최소 샘플 수를 충족해야 합니다. 무게로 과일 10개를 2개와 8개로 나누는 조건" href="06-18-리프-노드의-최소-샘플-수.html"><span>18</span><b>리프 노드의 최소 샘플 수</b><em>한쪽에 과일이 두 개만 남아도 나눌 수 있을까요?</em><i aria-hidden="true">→</i></a>
+<a id="c138" class="topic" data-words="fold 교차 검증은 학습용을 여러 묶음(폴드)으로 나눠 평가할 폴드를 바꾸며 성능을 잽니다. 3-Fold 교차 검증 · 학습용 메일 9통" href="06-19-교차-검증.html"><span>19</span><b>교차 검증</b><em>메일 9통을 어떻게 번갈아 평가할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c139" class="topic" data-words=" 층화 교차 검증은 폴드마다 각 종류의 비율이 전체와 비슷하도록 나눕니다. 학습용 메일 9통 · 일반 6통과 스팸 3통" href="06-20-층화-교차-검증.html"><span>20</span><b>층화 교차 검증</b><em>평가할 폴드에 스팸이 한 통도 없다면 어떨까요?</em><i aria-hidden="true">→</i></a>
+<a id="c140" class="topic" data-words="Pipeline 파이프라인은 변환과 학습을 묶어 매회 학습할 폴드에서만 변환 기준을 구합니다. 가게 판매량 · 폴드마다 판매량을 기록한 날이 하루씩 있습니다" href="06-21-데이터-누설과-파이프라인.html"><span>21</span><b>데이터 누설과 파이프라인</b><em>교차 검증에서 결측치를 채울 평균은 어디서 구할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c141" class="topic" data-words=" 교차 검증 점수의 평균과 표준편차를 함께 보면 회차별 점수의 차이를 알 수 있습니다. 두 모델의 교차 검증 F1 · 막대 길이는 회차별 점수" href="06-22-교차-검증-점수의-평균과-표준편차.html"><span>22</span><b>교차 검증 점수의 평균과 표준편차</b><em>평균 F1이 같은 두 모델의 차이는 무엇일까요?</em><i aria-hidden="true">→</i></a>
+<a id="c142" class="topic" data-words="Grid Search 격자 탐색은 하이퍼 파라미터의 후보를 빠짐없이 조합해 비교합니다. 트리 수와 최대 깊이 · 조합마다 5회 교차 검증" href="06-23-격자-탐색.html"><span>23</span><b>격자 탐색</b><em>모든 조합을 비교하려면 몇 번 학습해야 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c143" class="topic" data-words="Random Search 무작위 탐색은 후보 중 정해진 개수만 무작위로 골라 비교합니다. 트리 수와 최대 깊이 · 무작위 추출 예시 두 가지" href="06-24-무작위-탐색.html"><span>24</span><b>무작위 탐색</b><em>학습 횟수가 제한되면 몇 조합까지 비교할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c144" class="topic" data-words="trial study Optuna는 조합 하나를 평가하는 시도(trial)를 모아 탐색(study)합니다. 트리 수와 최대 깊이 · 시도별 교차 검증 평균 F1 예시" href="06-25-Optuna와-한-번의-시도.html"><span>25</span><b>Optuna와 한 번의 시도</b><em>Optuna는 한 번의 시도에서 무엇을 평가할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c145" class="topic" data-words=" 학습용에서 조합을 선택해 전체 학습용으로 다시 학습하고 검증용은 최종 평가에만 씁니다. 메일 100통 · 학습용 80통과 검증용 20통" href="06-26-하이퍼-파라미터-선택과-최종-평가.html"><span>26</span><b>하이퍼 파라미터 선택과 최종 평가</b><em>검증용 데이터는 언제 사용해야 할까요?</em><i aria-hidden="true">→</i></a>
+<a id="c146" class="topic" data-words="Permutation Importance 순열 중요도는 모델을 고정하고 열 하나만 섞었을 때 점수가 떨어진 정도입니다. 메일 4통 · 링크가 2개 이상이면 스팸으로 분류하는 모델" href="06-27-순열-중요도.html"><span>27</span><b>순열 중요도</b><em>메일의 링크 수만 섞으면 F1은 어떻게 달라질까요?</em><i aria-hidden="true">→</i></a>
+<a id="c147" class="topic" data-words=" 실제 결과를 보기 전에 모델의 이상 확률이 높은 순서로 점검 순위를 정합니다. 제품 6개 · 모델이 예측한 이상 확률 순위" href="06-28-이상-확률과-점검-순서.html"><span>28</span><b>이상 확률과 점검 순서</b><em>제품을 하나만 점검할 수 있다면 무엇부터 볼까요?</em><i aria-hidden="true">→</i></a>
+<a id="c148" class="topic" data-words="Dashboard 대시보드는 결정에 필요한 그림과 수치를 한 화면에 모아 보여 줍니다. 제품 6개 · 이상 확률이 높은 순서로 점검" href="06-29-점검-범위와-대시보드.html"><span>29</span><b>점검 범위와 대시보드</b><em>제품을 몇 개까지 점검해야 이상을 모두 찾을까요?</em><i aria-hidden="true">→</i></a></section></section>
+<div class="end"><span>데이터 분석과 머신러닝　·　개념 실험실</span><a href="#top">맨 위로 ↑</a></div>
+</div></div></main></div>
+<script>
+
+;(()=>{
+ const $=s=>document.querySelector(s),many=s=>Array.from(document.querySelectorAll(s))
+ const query=$('#query'),clear=$('#clear'),status=$('#summary'),nav=many('nav a'),books=many('.book')
+ const norm=s=>s.normalize('NFC').toLowerCase().replace(/[\s·–_-]/g,'')
+ const rows=many('.topic').map(el=>[el,norm(el.textContent+' '+el.dataset.words+' '+(el.closest('.group').querySelector('h3 span')?.textContent||'실습 준비')+' '+el.closest('.book').querySelector('header span').textContent)])
+ function update(){
+  let visible=nav[0]
+  if(!query.value.trim()){
+   for(const [i,b] of books.entries()){
+    if(b.getBoundingClientRect().top<=65)visible=nav[i+1]
+   }
+  }
+  for(const a of nav)a.setAttribute('aria-current',String(a===visible))
+ }
+ function filter(){
+  const term=norm(query.value)
+  let count=0
+  const exact=term&&rows.some(([el])=>norm(el.querySelector('b').textContent)===term)
+  for(const [row,words] of rows){
+   row.hidden=exact?norm(row.querySelector('b').textContent)!==term:!words.includes(term)
+   if(!row.hidden)count++
+  }
+  for(const s of many('.group'))s.hidden=!s.querySelector('.topic:not([hidden])')
+  for(const b of books){
+   const n=b.querySelectorAll('.topic:not([hidden])').length
+   b.hidden=n===0
+   b.querySelector('small').textContent=n+'개'
+  }
+  clear.hidden=status.hidden=!term
+  status.textContent=count?`‘${query.value.trim()}’ 검색 결과 ${count}개`:'검색 결과가 없습니다. 다른 단어나 짧은 이름으로 찾아보세요.'
+  update()
+ }
+ function resetHash(){
+  if(location.hash)try{history.replaceState(null,'',location.href.split('#')[0])}catch{}
+ }
+ function search(s){query.value=s;query.focus();resetHash();filter()}
+ query.oninput=()=>{resetHash();filter()}
+ clear.onclick=()=>search('')
+ for(const b of many('.samples button'))b.onclick=()=>search(b.textContent)
+ for(const a of nav)a.onclick=()=>{query.value='';filter()}
+ window.addEventListener('scroll',update,{passive:true})
+ window.onpageshow=filter
+ window.onkeydown=e=>{
+  if(e.ctrlKey||e.metaKey||e.altKey)return
+  if(e.key==='/'&&e.target!==query){e.preventDefault();query.focus()}
+  if(e.key==='Escape'&&query.value)search('')
+  if(e.key==='Enter'&&e.target===query&&!e.isComposing)document.querySelector('.topic:not([hidden])')?.click()
+ }
+ filter()
+})()
+
+
+</script>
+</body></html>

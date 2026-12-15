@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>머신러닝 · 5교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 실습 준비</span><span>머신러닝</span></div>
+<h1 class="title">지난 주문 기록에서 어떤 규칙을 찾을 수 있을까요?</h1><p class="msg" id="def">머신러닝은 <mark class="hl">데이터에서 규칙을 찾고</mark> 새 기록에 적용하는 방법입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">빵집 주문 기록 · 같은 종류의 빵만 판매</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="13" y="4" width="694" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="128.66666666666669" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">주문</text><text x="360" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">빵 수량</text><text x="591.3333333333334" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">결제 금액</text><line x1="13" y1="97" x2="707" y2="97" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">지난 주문</text><text x="360" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">1개</text><text x="591.3333333333334" y="78.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">2천 원</text><line x1="13" y1="146" x2="707" y2="146" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="127.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">지난 주문</text><text x="360" y="127.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">2개</text><text x="591.3333333333334" y="127.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">4천 원</text><line x1="13" y1="195" x2="707" y2="195" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">지난 주문</text><text x="360" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">3개</text><text x="591.3333333333334" y="176.5" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">6천 원</text><rect x="13" y="197" width="694" height="45" fill="#e6f1fb" rx="7" stroke="none"/><line x1="13" y1="244" x2="707" y2="244" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="225.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">새 주문</text><text x="360" y="225.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">4개</text><text x="591.3333333333334" y="225.5" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">8천 원 (예측)</text></svg></div>
+<div id="stats"><div><small>한 개 늘 때마다</small><strong>2천 원 증가</strong></div><div><small>네 개의 예상 금액</small><strong>8천 원</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>빵 한 개의 가격을 바꿔 보세요. 지난 주문에서 찾은 규칙으로 네 개의 금액도 예측할 수 있나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">한 개 더 주문할 때마다 2천 원씩 늘어나므로 네 개는 8천 원으로 예측합니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</span><em id="page">87 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c87" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-30-저장한-순서-확인.html" aria-label="이전 개념" title="이전 · 저장한 순서 확인">←</a><output id="pos">87 / 148</output><a class="arrow" id="next" href="05-02-모델.html" aria-label="다음 개념" title="다음 · 모델">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">머신러닝</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　실습 준비</p>
+<div class="excerpt"><p>머신러닝(Machine Learning)은 데이터에서 규칙을 찾는 방법입니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/기계_학습" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('머신러닝','지난 주문 기록에서 어떤 규칙을 찾을 수 있을까요?',
+'머신러닝은 <mark class="hl">데이터에서 규칙을 찾고</mark> 새 기록에 적용하는 방법입니다.',
+'빵집 주문 기록 · 같은 종류의 빵만 판매','',[price5],
+'빵 한 개의 가격을 바꿔 보세요. 지난 주문에서 찾은 규칙으로 네 개의 금액도 예측할 수 있나요?',p=>[
+ table5(['주문','빵 수량','결제 금액'],seq(4,1).map(i=>[i<4?'지난 주문':'새 주문',i+'개',i*p+'천 원'+(i===4?' (예측)':'')]),3),
+ [['한 개 늘 때마다',p+'천 원 증가'],['네 개의 예상 금액',4*p+'천 원']],
+ `한 개 더 주문할 때마다 ${p}천 원씩 늘어나므로 네 개는 ${4*p}천 원으로 예측합니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

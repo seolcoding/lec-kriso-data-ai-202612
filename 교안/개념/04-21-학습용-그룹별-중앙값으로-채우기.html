@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>학습용 그룹별 중앙값으로 채우기 · 4교시 · 8단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 8단계</span><span>학습용 그룹별 중앙값으로 채우기</span></div>
+<h1 class="title">거리별로 예상 시간이 다르면 결측치를 어떻게 채울까요?</h1><p class="msg" id="def">결측치가 있는 기록과 <mark class="hl">같은 그룹</mark>의 학습용 중앙값을 사용합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">주문 시점의 예상 시간 · 거리가 같은 학습용 주문끼리 비교</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="10" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="97.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">구분</text><text x="272.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">거리</text><text x="447.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">예상 시간(분)</text><text x="622.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">중앙값 적용</text><line x1="10" y1="116" x2="710" y2="116" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="15" y="58" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="97.5" y="91" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">학습용</text><rect x="190" y="58" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="272.5" y="91" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1km</text><rect x="365" y="58" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="447.5" y="91" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">10, 15, 25</text><rect x="540" y="58" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="622.5" y="91" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">15분</text><line x1="10" y1="178" x2="710" y2="178" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="97.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">학습용</text><text x="272.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3km</text><text x="447.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">20, 30, 45</text><text x="622.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">30분</text><line x1="10" y1="240" x2="710" y2="240" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="97.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">검증용</text><text x="272.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1km</text><text x="447.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">결측치</text><rect x="540" y="182" width="165" height="54" fill="#fff0e7" rx="7" stroke="none"/><text x="622.5" y="215" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">15분</text></svg></div>
+<div id="stats"><div><small>그룹</small><strong>1km</strong></div><div><small>채운 시간</small><strong>15분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>검증용 주문의 거리를 바꾸고 계산에 쓰이는 학습용 기록을 확인해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">학습용 1km 주문의 예상 시간은 10, 15, 25분입니다. 중앙값은 15분입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</span><em id="page">77 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c77" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-20-학습용-최빈값으로-채우기.html" aria-label="이전 개념" title="이전 · 학습용 최빈값으로 채우기">←</a><output id="pos">77 / 148</output><a class="arrow" id="next" href="04-22-인코딩한-열-맞추기.html" aria-label="다음 개념" title="다음 · 인코딩한 열 맞추기">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">학습용 그룹별 중앙값으로 채우기</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</p>
+<div class="excerpt"><p>상태가 정해지면 같은 운전상태의 학습용 기록에서 중앙값을 찾습니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Imputation_(statistics)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('학습용 그룹별 중앙값으로 채우기','거리별로 예상 시간이 다르면 결측치를 어떻게 채울까요?',
+'결측치가 있는 기록과 <mark class="hl">같은 그룹</mark>의 학습용 중앙값을 사용합니다.',
+'주문 시점의 예상 시간 · 거리가 같은 학습용 주문끼리 비교','',[P('검증용 주문의 거리','1km|3km')],
+'검증용 주문의 거리를 바꾸고 계산에 쓰이는 학습용 기록을 확인해 보세요.',i=>{
+ const a=[[10,15,25],[20,30,45]],v=a[i][1],d=i?'3km':'1km'
+ return [c4Table(['구분','거리','예상 시간(분)','중앙값 적용'],[['학습용','1km',a[0].join(', '),'15분'],['학습용','3km',a[1].join(', '),'30분'],['검증용',d,'결측치',v+'분']],(r,j)=>r===i?1:r===2&&j===3?2:0),
+ [['그룹',d],['채운 시간',v+'분']],
+ `학습용 ${d} 주문의 예상 시간은 ${a[i].join(', ')}분입니다. 중앙값은 ${v}분입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

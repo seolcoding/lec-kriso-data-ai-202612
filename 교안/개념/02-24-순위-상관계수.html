@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>순위 상관계수 · 2교시 · 3단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 3단계</span><span>순위 상관계수</span></div>
+<h1 class="title">두 심사위원의 순위는 얼마나 비슷할까요?</h1><p class="msg" id="def">스피어만은 <mark class="hl">두 순위</mark>를 비교하고, 켄달은 두 명씩 짝지어 순서가 같은지 봅니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">참가자 네 명을 평가한 두 심사위원의 순위</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="14" y="4" width="692" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="129.33333333333331" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">참가자</text><text x="360" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">첫 번째 심사위원</text><text x="590.6666666666666" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">두 번째 심사위원</text><line x1="14" y1="95.5" x2="244.66666666666666" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">A</text><line x1="244.66666666666666" y1="95.5" x2="475.3333333333333" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1위</text><rect x="476.3333333333333" y="49" width="228.66666666666666" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="475.3333333333333" y1="95.5" x2="706" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="77.75" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1위</text><line x1="14" y1="143" x2="244.66666666666666" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">B</text><line x1="244.66666666666666" y1="143" x2="475.3333333333333" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">2위</text><rect x="476.3333333333333" y="96.5" width="228.66666666666666" height="44.5" fill="#fff0e7" rx="4" stroke="none"/><line x1="475.3333333333333" y1="143" x2="706" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="125.25" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">3위</text><line x1="14" y1="190.5" x2="244.66666666666666" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">C</text><line x1="244.66666666666666" y1="190.5" x2="475.3333333333333" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3위</text><rect x="476.3333333333333" y="144" width="228.66666666666666" height="44.5" fill="#fff0e7" rx="4" stroke="none"/><line x1="475.3333333333333" y1="190.5" x2="706" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="172.75" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">2위</text><line x1="14" y1="238" x2="244.66666666666666" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">D</text><line x1="244.66666666666666" y1="238" x2="475.3333333333333" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">4위</text><rect x="476.3333333333333" y="191.5" width="228.66666666666666" height="44.5" fill="#e6f1fb" rx="4" stroke="none"/><line x1="475.3333333333333" y1="238" x2="706" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="220.25" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">4위</text></svg></div>
+<div id="stats"><div><small>스피어만</small><strong>0.80</strong></div><div><small>켄달</small><strong>0.67</strong></div><div><small>순서가 같은 쌍</small><strong>5 / 6쌍</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>참가자 B와 C의 순서를 바꿔 보세요. 네 명을 두 명씩 짝지은 여섯 쌍 중 몇 쌍이 일치하나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">B와 C의 순서만 바뀌어 여섯 쌍 중 다섯 쌍의 순서가 일치합니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　3단계 관계 보기</span><em id="page">24 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c24" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-23-피어슨-상관계수.html" aria-label="이전 개념" title="이전 · 피어슨 상관계수">←</a><output id="pos">24 / 148</output><a class="arrow" id="next" href="02-25-히트맵.html" aria-label="다음 개념" title="다음 · 히트맵">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">순위 상관계수</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　3단계 관계 보기</p>
+<div class="excerpt"><p>스피어만(Spearman)은 두 열의 값을 각각 순위로 바꿔 비교합니다.</p>
+<p>켄달(Kendall)은 기록 두 건씩 짝지어 두 열에서 순서가 일치하는지 살핍니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('순위 상관계수','두 심사위원의 순위는 얼마나 비슷할까요?',
+'스피어만은 <mark class="hl">두 순위</mark>를 비교하고, 켄달은 두 명씩 짝지어 순서가 같은지 봅니다.',
+'참가자 네 명을 평가한 두 심사위원의 순위','',[P('두 번째 심사위원의 순위','같음|일부 교체|반대',1)],
+'참가자 B와 C의 순서를 바꿔 보세요. 네 명을 두 명씩 짝지은 여섯 쌍 중 몇 쌍이 일치하나요?',n=>{
+ const a=seq(4,1),b=[a,[1,3,2,4],[4,3,2,1]][n],matches=sum(a.map((_,i)=>b.slice(i+1).filter(v=>v>b[i]).length))
+ return [grid2(['참가자','첫 번째 심사위원','두 번째 심사위원'],a.map((v,i)=>['ABCD'[i],v+'위',b[i]+'위']),(i,j)=>j===2?a[i]===b[i]?1:2:0),
+ [['스피어만',round(pearson2(a,b),2)],['켄달',round((2*matches-6)/6,2)],['순서가 같은 쌍',matches+' / 6쌍']],
+ ['두 심사위원의 순위가 같아 여섯 쌍의 순서가 모두 일치합니다.','B와 C의 순서만 바뀌어 여섯 쌍 중 다섯 쌍의 순서가 일치합니다.','두 심사위원의 순위가 정반대여서 여섯 쌍 모두 순서가 반대입니다.'][n]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

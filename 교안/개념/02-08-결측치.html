@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>결측치 · 2교시 · 1단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 1단계</span><span>결측치</span></div>
+<h1 class="title">강수량 0과 기록이 없는 날은 어떻게 다를까요?</h1><p class="msg" id="def">기록에 값이 비어 있으면 <mark class="hl">결측치</mark>입니다. 0은 값이 기록된 경우입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">나흘간의 강수량 · 단위 mm</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="14" y="4" width="692" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="129.33333333333331" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">요일</text><text x="360" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">강수량(mm)</text><text x="590.6666666666666" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">기록 상태</text><line x1="14" y1="95.5" x2="244.66666666666666" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">월</text><line x1="244.66666666666666" y1="95.5" x2="475.3333333333333" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">3</text><line x1="475.3333333333333" y1="95.5" x2="706" y2="95.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="77.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">기록 있음</text><line x1="14" y1="143" x2="244.66666666666666" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">화</text><line x1="244.66666666666666" y1="143" x2="475.3333333333333" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><line x1="475.3333333333333" y1="143" x2="706" y2="143" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="125.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">기록 있음</text><line x1="14" y1="190.5" x2="244.66666666666666" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="172.75" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">수</text><rect x="245.66666666666666" y="144" width="228.66666666666666" height="44.5" fill="#fff0e7" rx="4" stroke="none"/><line x1="244.66666666666666" y1="190.5" x2="475.3333333333333" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="172.75" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">—</text><rect x="476.3333333333333" y="144" width="228.66666666666666" height="44.5" fill="#fff0e7" rx="4" stroke="none"/><line x1="475.3333333333333" y1="190.5" x2="706" y2="190.5" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="172.75" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">결측치</text><line x1="14" y1="238" x2="244.66666666666666" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="129.33333333333331" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">목</text><line x1="244.66666666666666" y1="238" x2="475.3333333333333" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="360" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">7</text><line x1="475.3333333333333" y1="238" x2="706" y2="238" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="590.6666666666666" y="220.25" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">기록 있음</text></svg></div>
+<div id="stats"><div><small>결측치</small><strong>1개</strong></div><div><small>값이 있는 날</small><strong>3일</strong></div><div><small>강수량이 0인 날</small><strong>1일</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>수요일을 기록 없음에서 0mm로 바꿔 보세요. 값이 있는 날은 며칠인가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">수요일에는 기록이 없어 비가 왔는지 알 수 없습니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　1단계 표 읽기</span><em id="page">8 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c8" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-07-범주와-빈도.html" aria-label="이전 개념" title="이전 · 범주와 빈도">←</a><output id="pos">8 / 148</output><a class="arrow" id="next" href="02-09-최솟값과-최댓값.html" aria-label="다음 개념" title="다음 · 최솟값과 최댓값">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">결측치</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　1단계 표 읽기</p>
+<div class="excerpt"><p>기록에 값이 비어 있으면 결측치(Missing Value)라고 합니다.</p>
+<p>숫자 0은 값이 기록된 경우입니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Missing_data" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('결측치','강수량 0과 기록이 없는 날은 어떻게 다를까요?',
+'기록에 값이 비어 있으면 <mark class="hl">결측치</mark>입니다. 0은 값이 기록된 경우입니다.',
+'나흘간의 강수량 · 단위 mm','',[P('수요일 기록','기록 없음|0mm|5mm')],
+'수요일을 기록 없음에서 0mm로 바꿔 보세요. 값이 있는 날은 며칠인가요?',n=>{
+ const a=[3,0,[null,0,5][n],7]
+ return [grid2(['요일','강수량(mm)','기록 상태'],a.map((v,i)=>[['월','화','수','목'][i],v??'—',v===null?'결측치':'기록 있음']),(i,j)=>j&&i===2?n?1:2:0),
+ [['결측치',a.filter(v=>v===null).length+'개'],['값이 있는 날',a.filter(v=>v!==null).length+'일'],['강수량이 0인 날',a.filter(v=>v===0).length+'일']],
+ ['수요일에는 기록이 없어 비가 왔는지 알 수 없습니다.','화요일과 수요일의 0은 강수량을 기록한 값이므로 결측치가 없습니다.','수요일의 강수량은 5mm이고, 나흘 모두 기록이 있습니다.'][n]]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

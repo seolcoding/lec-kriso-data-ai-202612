@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>baseline · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>baseline</span></div>
+<h1 class="title">모두 정시로 예측해도 정확도가 높을 수 있을까요?</h1><p class="msg" id="def">모델 비교의 출발점인 <mark class="hl">baseline</mark>을 여기서는 모두 정시로 예측한 결과로 정합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 10건 · 지연은 이상, 정시는 정상에 해당</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="45" y="95" fill="#58697a" text-anchor="middle" font-size="18" font-weight="650">실제</text><rect x="89" y="53" width="56" height="143" fill="#fff0e7" rx="7" stroke="none"/><text x="117" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">1번</text><text x="117" y="95" fill="#a54922" text-anchor="middle" font-size="18" font-weight="700">지연</text><rect x="150" y="53" width="56" height="143" fill="#fff0e7" rx="7" stroke="none"/><text x="178" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">2번</text><text x="178" y="95" fill="#a54922" text-anchor="middle" font-size="18" font-weight="700">지연</text><text x="239" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">3번</text><text x="239" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="300" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">4번</text><text x="300" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="361" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">5번</text><text x="361" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="422" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">6번</text><text x="422" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="483" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">7번</text><text x="483" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="544" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">8번</text><text x="544" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="605" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">9번</text><text x="605" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="666" y="36" fill="#58697a" text-anchor="middle" font-size="15" font-weight="550">10번</text><text x="666" y="95" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="45" y="165" fill="#58697a" text-anchor="middle" font-size="18" font-weight="650">예측</text><text x="117" y="165" fill="#a54922" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="117" y="222" fill="#a54922" text-anchor="middle" font-size="15" font-weight="600">불일치</text><text x="178" y="165" fill="#a54922" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="178" y="222" fill="#a54922" text-anchor="middle" font-size="15" font-weight="600">불일치</text><text x="239" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="300" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="361" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="422" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="483" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="544" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="605" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text><text x="666" y="165" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text></svg></div>
+<div id="stats"><div><small>정확도</small><strong>80%</strong></div><div><small>맞힌 지연</small><strong>0건</strong></div><div><small>실제 지연</small><strong>2건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>지연이 한 건일 때와 다섯 건일 때를 비교하세요. 실제 지연 중 맞힌 건수도 달라지나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">모두 정시로 예측하면 8건을 맞히지만 지연 2건은 모두 틀립니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">94 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c94" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-07-선형-회귀.html" aria-label="이전 개념" title="이전 · 선형 회귀">←</a><output id="pos">94 / 148</output><a class="arrow" id="next" href="05-09-정확도.html" aria-label="다음 개념" title="다음 · 정확도">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">baseline</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>비교의 출발점인 baseline을 먼저 정합니다. 이번에는 전부 정상으로 예측합니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('baseline','모두 정시로 예측해도 정확도가 높을 수 있을까요?',
+'모델 비교의 출발점인 <mark class="hl">baseline</mark>을 여기서는 모두 정시로 예측한 결과로 정합니다.',
+'배달 10건 · 지연은 이상, 정시는 정상에 해당','',[R('실제 지연 건수',1,5,2,1,'건')],
+'지연이 한 건일 때와 다섯 건일 때를 비교하세요. 실제 지연 중 맞힌 건수도 달라지나요?',n=>[
+ match5(seq(10).map(i=>+(i<n)),Array(10).fill(0)),[['정확도',pct(1-n/10)],['맞힌 지연','0건'],['실제 지연',n+'건']],
+ `모두 정시로 예측하면 ${10-n}건을 맞히지만 지연 ${n}건은 모두 틀립니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

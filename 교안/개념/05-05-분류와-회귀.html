@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>분류와 회귀 · 5교시 · 10단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 10단계</span><span>분류와 회귀</span></div>
+<h1 class="title">배달이 늦을지와 몇 분 걸릴지는 같은 문제일까요?</h1><p class="msg" id="def"><mark class="hl">분류</mark>는 범주를, 회귀는 연속적인 수를 예측합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 거리 5km · 예측하려는 대상 바꾸기</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="21" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="120" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">입력</text><text x="120" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">5km</text><text x="120" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">배달 거리</text><line x1="224" y1="125" x2="256" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(256 125) rotate(0)"/><rect x="261" y="40" width="198" height="170" fill="#f3f7fb" rx="14" stroke="none"/><text x="360" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">문제 유형</text><text x="360" y="133" fill="#131b24" text-anchor="middle" font-size="25" font-weight="700">분류</text><text x="360" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">늦을까?</text><line x1="464" y1="125" x2="496" y2="125" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(496 125) rotate(0)"/><rect x="501" y="40" width="198" height="170" fill="#e6f1fb" rx="14" stroke="none"/><text x="600" y="81" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">예측 예시</text><text x="600" y="133" fill="#0a57a4" text-anchor="middle" font-size="25" font-weight="700">지연</text><text x="600" y="179" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">두 범주 중 하나</text></svg></div>
+<div id="stats"><div><small>문제 유형</small><strong>분류</strong></div><div><small>예측 대상</small><strong>지연 여부</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달 거리는 그대로 두고 예측할 대상을 바꿔 보세요. 어떤 결과가 숫자의 크기로 해석되나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">정시와 지연 중 한 가지를 고르므로 분류를 씁니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</span><em id="page">91 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c91" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-04-비지도학습.html" aria-label="이전 개념" title="이전 · 비지도학습">←</a><output id="pos">91 / 148</output><a class="arrow" id="next" href="05-06-이진-분류와-다중-분류.html" aria-label="다음 개념" title="다음 · 이진 분류와 다중 분류">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">분류와 회귀</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　10단계 로지스틱 회귀와 의사결정나무 비교하기</p>
+<div class="excerpt"><p>범주를 예측하는 일은 분류(Classification), 연속적인 수를 예측하는 일은 회귀(Regression)입니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Statistical_classification" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('분류와 회귀','배달이 늦을지와 몇 분 걸릴지는 같은 문제일까요?',
+'<mark class="hl">분류</mark>는 범주를, 회귀는 연속적인 수를 예측합니다.',
+'배달 거리 5km · 예측하려는 대상 바꾸기','',[P('예측할 대상','지연 여부|소요 시간')],
+'배달 거리는 그대로 두고 예측할 대상을 바꿔 보세요. 어떤 결과가 숫자의 크기로 해석되나요?',j=>[
+ flow5([['입력','5km','배달 거리'],['문제 유형',j?'회귀':'분류',j?'얼마나 걸릴까?':'늦을까?'],['예측 예시',j?'32.5분':'지연',j?'연속적인 수':'두 범주 중 하나']]),
+ [['문제 유형',j?'회귀':'분류'],['예측 대상',j?'소요 시간':'지연 여부']],
+ j?'소요 시간은 32.5분처럼 연속적인 값으로 나타낼 수 있어 회귀를 씁니다.':'정시와 지연 중 한 가지를 고르므로 분류를 씁니다.'
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

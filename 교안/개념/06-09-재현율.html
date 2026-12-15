@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>재현율 · 6교시 · 13단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 13단계</span><span>재현율</span></div>
+<h1 class="title">실제 스팸 중 몇 퍼센트를 찾아냈을까요?</h1><p class="msg" id="def">재현율은 <mark class="hl">실제 스팸</mark> 중 스팸으로 정확히 예측한 비율입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">스팸 확률이 임계값 이상이면 스팸(1)으로 분류</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="324" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">일반 예측 (0)</text><text x="551" y="29" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">스팸 예측 (1)</text><text x="121" y="96" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 일반 (0)</text><text x="121" y="193" fill="#131b24" text-anchor="middle" font-size="19" font-weight="600">실제 스팸 (1)</text><rect x="215" y="47" width="218" height="87" fill="#f3f7fb" rx="7" stroke="none"/><text x="324" y="92" fill="#58697a" text-anchor="middle" font-size="28" font-weight="700">5통</text><text x="324" y="118" fill="#58697a" text-anchor="middle" font-size="16" font-weight="600">TN</text><rect x="442" y="47" width="218" height="87" fill="#f3f7fb" rx="7" stroke="none"/><text x="551" y="92" fill="#58697a" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="118" fill="#58697a" text-anchor="middle" font-size="16" font-weight="600">FP</text><rect x="215" y="145" width="218" height="87" fill="#fff0e7" rx="7" stroke="#a54922"/><text x="324" y="190" fill="#a54922" text-anchor="middle" font-size="28" font-weight="700">1통</text><text x="324" y="216" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">FN</text><rect x="442" y="145" width="218" height="87" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><text x="551" y="190" fill="#0a57a4" text-anchor="middle" font-size="28" font-weight="700">2통</text><text x="551" y="216" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">TP</text></svg></div>
+<div id="stats"><div><small>재현율</small><strong>66.7%</strong></div><div><small>TP + FN</small><strong>3통</strong></div><div><small>TP</small><strong>2통</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>임계값을 40%까지 낮춰 보세요. 아래 행에서 TP와 FN이 어떻게 달라지나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">실제 스팸 3통 중 2통을 스팸으로 예측해 재현율은 66.7%입니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</span><em id="page">128 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c128" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-08-정밀도.html" aria-label="이전 개념" title="이전 · 정밀도">←</a><output id="pos">128 / 148</output><a class="arrow" id="next" href="06-10-F1.html" aria-label="다음 개념" title="다음 · F1">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">재현율</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　13단계 혼동 행렬과 분류 지표 비교하기</p>
+<div class="excerpt"><p>재현율(Recall)은 실제 이상 중 이상으로 정확히 예측한 비율입니다.</p>
+<p>혼동 행렬의 아래 행에서 TP를 TP와 FN의 합으로 나눕니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Precision_and_recall" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('재현율','실제 스팸 중 몇 퍼센트를 찾아냈을까요?',
+'재현율은 <mark class="hl">실제 스팸</mark> 중 스팸으로 정확히 예측한 비율입니다.',mailCaption6,'',[threshold6()],
+'임계값을 40%까지 낮춰 보세요. 아래 행에서 TP와 FN이 어떻게 달라지나요?',t=>{
+ const a=score6(t)
+ return [mat6(a,[2,3]),[['재현율',pct(a.rc)],['TP + FN','3통'],['TP',a.tp+'통']],`실제 스팸 3통 중 ${a.tp}통을 스팸으로 예측해 재현율은 ${pct(a.rc)}입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>순서형 데이터와 명목형 데이터 · 4교시 · 7단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 7단계</span><span>순서형 데이터와 명목형 데이터</span></div>
+<h1 class="title">컵 크기와 음료 이름에 순서가 있을까요?</h1><p class="msg" id="def">범주에 <mark class="hl">순서가 있으면 순서형</mark>, 순서가 없으면 명목형입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 주문서에 적힌 두 종류의 범주</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="90" y="113" width="84" height="44" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><line x1="86" y1="112" x2="178" y2="112" stroke="#0a57a4" stroke-width="4" stroke-dasharray=""/><text x="132" y="196" fill="#0a57a4" text-anchor="middle" font-size="21" font-weight="650">소</text><text x="246" y="124" fill="#131b24" text-anchor="middle" font-size="24" font-weight="600">＜</text><rect x="318" y="90" width="84" height="67" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><line x1="314" y1="89" x2="406" y2="89" stroke="#0a57a4" stroke-width="4" stroke-dasharray=""/><text x="360" y="196" fill="#0a57a4" text-anchor="middle" font-size="21" font-weight="650">중</text><text x="474" y="124" fill="#131b24" text-anchor="middle" font-size="24" font-weight="600">＜</text><rect x="546" y="67" width="84" height="90" fill="#e6f1fb" rx="7" stroke="#0a57a4"/><line x1="542" y1="66" x2="634" y2="66" stroke="#0a57a4" stroke-width="4" stroke-dasharray=""/><text x="588" y="196" fill="#0a57a4" text-anchor="middle" font-size="21" font-weight="650">대</text></svg></div>
+<div id="stats"><div><small>데이터 종류</small><strong>순서형</strong></div><div><small>범주의 순서</small><strong>있음</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>컵을 작은 것부터 나열해 보세요. 음료 이름도 같은 기준으로 나열할 수 있나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">컵 크기는 소, 중, 대 순으로 커지므로 순서형 데이터입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</span><em id="page">65 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c65" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-08-구간화.html" aria-label="이전 개념" title="이전 · 구간화">←</a><output id="pos">65 / 148</output><a class="arrow" id="next" href="04-10-레이블-인코딩.html" aria-label="다음 개념" title="다음 · 레이블 인코딩">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">순서형 데이터와 명목형 데이터</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</p>
+<div class="excerpt"><p>점검 우선순위처럼 범주에 순서가 있으면 순서형 데이터, 선박 이름처럼 순서가 없으면 명목형 데이터입니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Level_of_measurement" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('순서형 데이터와 명목형 데이터','컵 크기와 음료 이름에 순서가 있을까요?',
+'범주에 <mark class="hl">순서가 있으면 순서형</mark>, 순서가 없으면 명목형입니다.',
+'카페 주문서에 적힌 두 종류의 범주','',[P('비교할 항목','컵 크기|음료 이름')],
+'컵을 작은 것부터 나열해 보세요. 음료 이름도 같은 기준으로 나열할 수 있나요?',v=>[
+ each(v?['라테','홍차','주스']:['소','중','대'],(s,i)=>{
+ const x=132+i*228,h=v?65:44+i*23
+ return box(x-42,157-h,84,h,mint,7,sea)+line(x-46,156-h,x+46,156-h,sea,4)+text(x,196,s,sea,650,21)+(!v&&i<2?text(x+114,124,'＜',ink,600,24):'')}),
+ [['데이터 종류',v?'명목형':'순서형'],['범주의 순서',v?'없음':'있음']],
+ v?'라테, 홍차, 주스는 음료 이름만으로 크고 작은 순서를 매길 수 없습니다.':'컵 크기는 소, 중, 대 순으로 커지므로 순서형 데이터입니다.'
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>앙상블 · 5교시 · 11단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 11단계</span><span>앙상블</span></div>
+<h1 class="title">세 트리의 판단을 모으면 어떤 예측이 나올까요?</h1><p class="msg" id="def">앙상블은 <mark class="hl">여러 모델의 예측을 결합</mark>해 하나의 결과를 만듭니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">세 트리의 다수결 · 각 트리는 50% 이상이면 지연으로 예측</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="13" y="4" width="694" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="128.66666666666669" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">모델</text><text x="360" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">지연 확률</text><text x="591.3333333333334" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">개별 예측</text><line x1="13" y1="113.33333333333331" x2="707" y2="113.33333333333331" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="86.66666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">트리 1</text><text x="360" y="86.66666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">25%</text><text x="591.3333333333334" y="86.66666666666666" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">정시</text><line x1="13" y1="178.66666666666666" x2="707" y2="178.66666666666666" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="152" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">트리 2</text><text x="360" y="152" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">85%</text><text x="591.3333333333334" y="152" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">지연</text><rect x="13" y="180.66666666666666" width="694" height="61.33333333333333" fill="#e6f1fb" rx="7" stroke="none"/><line x1="13" y1="243.99999999999997" x2="707" y2="243.99999999999997" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="128.66666666666669" y="217.33333333333331" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">트리 3</text><text x="360" y="217.33333333333331" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">70%</text><text x="591.3333333333334" y="217.33333333333331" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">지연</text></svg></div>
+<div id="stats"><div><small>다수결 결과</small><strong>지연</strong></div><div><small>정시</small><strong>1표</strong></div><div><small>지연</small><strong>2표</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>첫 두 트리의 판단이 다릅니다. 세 번째 트리가 바뀌면 어느 쪽이 두 표를 받나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">지연으로 예측한 트리가 셋 중 두 개이므로 최종 예측은 지연입니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</span><em id="page">106 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c106" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-19-과소적합과-과적합.html" aria-label="이전 개념" title="이전 · 과소적합과 과적합">←</a><output id="pos">106 / 148</output><a class="arrow" id="next" href="05-21-다수결과-확률-평균.html" aria-label="다음 개념" title="다음 · 다수결과 확률 평균">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">앙상블</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</p>
+<div class="excerpt"><p>앙상블(Ensemble)은 여러 모델의 판단을 모아 하나의 예측을 만드는 방식입니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/앙상블_학습" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('앙상블','세 트리의 판단을 모으면 어떤 예측이 나올까요?',
+'앙상블은 <mark class="hl">여러 모델의 예측을 결합</mark>해 하나의 결과를 만듭니다.',
+'세 트리의 다수결 · 각 트리는 50% 이상이면 지연으로 예측','',[P('세 번째 트리의 확률','30%|70%',1)],
+'첫 두 트리의 판단이 다릅니다. 세 번째 트리가 바뀌면 어느 쪽이 두 표를 받나요?',j=>[
+ votes5([25,85,j?70:30],2),[['다수결 결과',outcome5(j)],['정시',2-j+'표'],['지연',1+j+'표']],
+ `${as5(j)} 예측한 트리가 셋 중 두 개이므로 최종 예측은 ${outcome5(j)}입니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

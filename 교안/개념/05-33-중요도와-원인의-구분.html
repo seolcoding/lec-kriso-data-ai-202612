@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>중요도와 원인의 구분 · 5교시 · 12단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 12단계</span><span>중요도와 원인의 구분</span></div>
+<h1 class="title">거리의 중요도가 같으면 먼 배달의 예측도 같을까요?</h1><p class="msg" id="def">중요도만으로는 <mark class="hl">예측이 달라지는 방향이나 실제 원인</mark>을 알 수 없습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">거리만 쓰는 두 트리 · 학습용의 정시와 지연을 서로 뒤바꾼 예</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="13" y="4" width="694" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="99.75" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">모델</text><text x="273.25" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">3.5km 초과 시</text><text x="446.75" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">거리 중요도</text><text x="620.25" y="31" fill="#58697a" text-anchor="middle" font-size="17" font-weight="650">4km 예측</text><line x1="13" y1="146" x2="707" y2="146" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="99.75" y="103" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">트리 가</text><text x="273.25" y="103" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">지연</text><text x="446.75" y="103" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">1</text><text x="620.25" y="103" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">지연</text><line x1="13" y1="244" x2="707" y2="244" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="99.75" y="201" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">트리 나</text><text x="273.25" y="201" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">정시</text><text x="446.75" y="201" fill="#131b24" text-anchor="middle" font-size="18" font-weight="550">1</text><text x="620.25" y="201" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">정시</text></svg></div>
+<div id="stats"><div><small>거리 중요도</small><strong>둘 다 1</strong></div><div><small>트리 가</small><strong>지연</strong></div><div><small>트리 나</small><strong>정시</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>배달 거리를 바꾸며 두 트리의 예측을 비교해 보세요. 두 트리의 거리 중요도도 다른가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">4km의 예측은 서로 반대입니다. 거리의 중요도가 1이어도 지연의 원인이라고 단정할 수 없습니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</span><em id="page">119 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c119" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-32-중요도-순위와-누적-비중.html" aria-label="이전 개념" title="이전 · 중요도 순위와 누적 비중">←</a><output id="pos">119 / 148</output><a class="arrow" id="next" href="06-01-예측과-실제.html" aria-label="다음 개념" title="다음 · 예측과 실제">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">중요도와 원인의 구분</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</p>
+<div class="excerpt"><p>중요도에는 값이 커질 때 어느 쪽을 예측하는지 표시되지 않습니다.</p>
+<p>같은 열을 쓰더라도 점검 결과를 반대로 주면 어떻게 될까요?</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('중요도와 원인의 구분','거리의 중요도가 같으면 먼 배달의 예측도 같을까요?',
+'중요도만으로는 <mark class="hl">예측이 달라지는 방향이나 실제 원인</mark>을 알 수 없습니다.',
+'거리만 쓰는 두 트리 · 학습용의 정시와 지연을 서로 뒤바꾼 예','',[dist5],
+'배달 거리를 바꾸며 두 트리의 예측을 비교해 보세요. 두 트리의 거리 중요도도 다른가요?',d=>{
+ const p=d>3.5
+ return [table5(['모델','3.5km 초과 시','거리 중요도',d+'km 예측'],[['트리 가','지연',1,outcome5(p)],['트리 나','정시',1,outcome5(!p)]],-1,3),
+ [['거리 중요도','둘 다 1'],['트리 가',outcome5(p)],['트리 나',outcome5(!p)]],
+ `${d}km의 예측은 서로 반대입니다. 거리의 중요도가 1이어도 지연의 원인이라고 단정할 수 없습니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

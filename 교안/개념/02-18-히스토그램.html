@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>히스토그램 · 2교시 · 2단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 2단계</span><span>히스토그램</span></div>
+<h1 class="title">손님이 가장 많이 모인 대기 시간 구간은 어디일까요?</h1><p class="msg" id="def">히스토그램은 <mark class="hl">숫자를 구간으로 나눈 뒤</mark> 구간마다 몇 건이 있는지 보여 줍니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">손님 15명의 대기 시간 · 각 구간은 왼쪽 끝만 포함</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="60" y="162" width="120" height="38" fill="#b2cae3" rx="0" stroke="white"/><text x="120" y="154" fill="#131b24" text-anchor="middle" font-size="16" font-weight="600">2명</text><rect x="180" y="67" width="120" height="133" fill="#0a57a4" rx="0" stroke="white"/><text x="240" y="59" fill="#131b24" text-anchor="middle" font-size="16" font-weight="600">7명</text><rect x="300" y="143" width="120" height="57" fill="#b2cae3" rx="0" stroke="white"/><text x="360" y="135" fill="#131b24" text-anchor="middle" font-size="16" font-weight="600">3명</text><rect x="420" y="162" width="120" height="38" fill="#b2cae3" rx="0" stroke="white"/><text x="480" y="154" fill="#131b24" text-anchor="middle" font-size="16" font-weight="600">2명</text><rect x="540" y="181" width="120" height="19" fill="#b2cae3" rx="0" stroke="white"/><text x="600" y="173" fill="#131b24" text-anchor="middle" font-size="16" font-weight="600">1명</text><line x1="60" y1="200" x2="660" y2="200" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="60" y1="200" x2="60" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="60" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="180" y1="200" x2="180" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="180" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">4</text><line x1="300" y1="200" x2="300" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="300" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">8</text><line x1="420" y1="200" x2="420" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="420" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">12</text><line x1="540" y1="200" x2="540" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="540" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">16</text><line x1="660" y1="200" x2="660" y2="205" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="660" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">20</text><text x="690" y="225" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">분</text></svg></div>
+<div id="stats"><div><small>가장 많은 구간</small><strong>4분 이상 8분 미만</strong></div><div><small>구간 안의 손님</small><strong>7명</strong></div><div><small>전체</small><strong>15명</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>구간의 폭을 늘려 보세요. 손님 수는 그대로인데 가장 높은 막대도 그대로인가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">4분 이상 8분 미만 기다린 손님이 7명으로 가장 많습니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　2단계 분포 보기</span><em id="page">18 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c18" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-17-막대그래프.html" aria-label="이전 개념" title="이전 · 막대그래프">←</a><output id="pos">18 / 148</output><a class="arrow" id="next" href="02-19-상자-그림과-outlier.html" aria-label="다음 개념" title="다음 · 상자 그림과 outlier">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">히스토그램</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　2단계 분포 보기</p>
+<div class="excerpt"><p>히스토그램(Histogram)은 숫자의 범위를 구간으로 나눠 각 구간의 건수를 보여 줍니다.</p>
+<p>회전수를 다섯 구간으로 나눠 가장 높은 막대를 찾아보세요.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/히스토그램" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('히스토그램','손님이 가장 많이 모인 대기 시간 구간은 어디일까요?',
+'히스토그램은 <mark class="hl">숫자를 구간으로 나눈 뒤</mark> 구간마다 몇 건이 있는지 보여 줍니다.',
+'손님 15명의 대기 시간 · 각 구간은 왼쪽 끝만 포함','',[P('구간의 폭','2분|4분|5분',1)],
+'구간의 폭을 늘려 보세요. 손님 수는 그대로인데 가장 높은 막대도 그대로인가요?',i=>{
+ const step=[2,4,5][i],a=[1,3,4,5,5,6,6,6,7,8,9,11,13,14,16],w=600*step/20,
+ bins=seq(20/step).map(j=>a.filter(t=>Math.floor(t/step)===j).length),m=Math.max(...bins),l=bins.indexOf(m)*step
+ return [each(bins,(n,j)=>box(60+j*w,200-n*19,w,n*19,n===m?sea:'#b2cae3',0,'white')+text(60+j*w+w/2,192-n*19,n+'명',ink,600,16))+
+ axis(seq(bins.length+1).map(k=>k*step),t=>60+t*30,200)+text(690,225,'분',muted,500,15),
+ [['가장 많은 구간',`${l}분 이상 ${l+step}분 미만`],['구간 안의 손님',m+'명'],['전체','15명']],
+ `${l}분 이상 ${l+step}분 미만 기다린 손님이 ${m}명으로 가장 많습니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>데이터 누설과 열 제외 · 3교시 · 6단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>3교시 · 6단계</span><span>데이터 누설과 열 제외</span></div>
+<h1 class="title">배송 지연을 예측할 때 도착 후 메모를 써도 될까요?</h1><p class="msg" id="def">예측 시점에 <mark class="hl">알 수 없는 정보</mark>를 예측에 쓰면 데이터 누설이 발생합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">주문 시점에 배송 지연 여부를 예측하는 경우</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="8" y="6" width="704" height="44.6" fill="#f3f7fb" rx="7" stroke="none"/><text x="125.33333333333333" y="34.8" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">열 이름</text><text x="360" y="34.8" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">값</text><text x="594.6666666666666" y="34.8" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">용도</text><line x1="8" y1="100.2" x2="712" y2="100.2" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="82.4" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">주문 번호</text><text x="360" y="82.4" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">A105</text><text x="594.6666666666666" y="82.4" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">기록 찾기</text><line x1="8" y1="147.8" x2="712" y2="147.8" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="11" y="104.2" width="228.66666666666666" height="39.6" fill="#e6f1fb" rx="5" stroke="none"/><text x="125.33333333333333" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">배송 거리</text><rect x="245.66666666666669" y="104.2" width="228.66666666666666" height="39.6" fill="#e6f1fb" rx="5" stroke="none"/><text x="360" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">4km</text><rect x="480.3333333333333" y="104.2" width="228.66666666666666" height="39.6" fill="#e6f1fb" rx="5" stroke="none"/><text x="594.6666666666666" y="130" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="650">feature</text><line x1="8" y1="195.4" x2="712" y2="195.4" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="11" y="151.8" width="228.66666666666666" height="39.6" fill="#fff0e7" rx="5" stroke="none"/><text x="125.33333333333333" y="177.60000000000002" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">도착 후 메모</text><rect x="245.66666666666669" y="151.8" width="228.66666666666666" height="39.6" fill="#fff0e7" rx="5" stroke="none"/><text x="360" y="177.60000000000002" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">20분 지연</text><rect x="480.3333333333333" y="151.8" width="228.66666666666666" height="39.6" fill="#fff0e7" rx="5" stroke="none"/><text x="594.6666666666666" y="177.60000000000002" fill="#a54922" text-anchor="middle" font-size="18" font-weight="650">feature</text><line x1="8" y1="243" x2="712" y2="243" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="125.33333333333333" y="225.20000000000002" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">지연 여부</text><text x="360" y="225.20000000000002" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">지연</text><text x="594.6666666666666" y="225.20000000000002" fill="#131b24" text-anchor="middle" font-size="18" font-weight="500">target</text></svg></div>
+<div id="stats"><div><small>예측에 쓰는 열</small><strong>2개</strong></div><div><small>데이터 누설</small><strong>있음</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>메모를 제외한 뒤 예측에 쓸 정보와 나중에 비교할 결과를 구별해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">도착 후 메모에는 주문할 때 알 수 없는 배송 결과가 담겨 있습니다.</div>
+<footer class="foot"><span id="chapter">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</span><em id="page">54 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c54" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="03-27-피벗-테이블.html" aria-label="이전 개념" title="이전 · 피벗 테이블">←</a><output id="pos">54 / 148</output><a class="arrow" id="next" href="03-29-CSV-저장과-다시-읽기.html" aria-label="다음 개념" title="다음 · CSV 저장과 다시 읽기">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">데이터 누설과 열 제외</h2><button class="close">닫기 ×</button></header>
+<p class="source">3교시 데이터 정제　/　6단계 결측치 처리와 정제 결과 검증</p>
+<div class="excerpt"><p>예측할 때 알 수 없는 정보가 예측에 쓰이면 데이터 누설(Data Leakage)이 생깁니다.</p>
+<p>점검 후 작성한 메모는 예측 전에 알 수 없습니다.</p></div>
+<small>03-데이터-정제.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Leakage_(machine_learning)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/03.js"></script>
+<script>
+add('데이터 누설과 열 제외','배송 지연을 예측할 때 도착 후 메모를 써도 될까요?',
+ '예측 시점에 <mark class="hl">알 수 없는 정보</mark>를 예측에 쓰면 데이터 누설이 발생합니다.',
+ '주문 시점에 배송 지연 여부를 예측하는 경우','',[P('도착 후 메모','포함|제외')],
+ '메모를 제외한 뒤 예측에 쓸 정보와 나중에 비교할 결과를 구별해 보세요.',n=>{
+ const a=[['주문 번호','A105','기록 찾기'],['배송 거리','4km','feature'],['도착 후 메모','20분 지연','feature'],['지연 여부','지연','target']].filter((r,i)=>i!==2||!n)
+ return [c3table(['열 이름','값','용도'],a,(i,j)=>a[i][0]==='도착 후 메모'?orange:a[i][2]==='feature'?sea:ink),
+ [['예측에 쓰는 열',2-n+'개'],['데이터 누설',n?'없음':'있음']],n?'주문할 때 아는 거리만 예측에 쓰고 지연 여부는 target으로 남겼습니다.':'도착 후 메모에는 주문할 때 알 수 없는 배송 결과가 담겨 있습니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

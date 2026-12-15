@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>범주와 빈도 · 2교시 · 1단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>2교시 · 1단계</span><span>범주와 빈도</span></div>
+<h1 class="title">같은 메뉴가 왜 따로 집계될까요?</h1><p class="msg" id="def">메뉴처럼 구분하는 값이 <mark class="hl">범주</mark>이고, 각 값이 나온 횟수가 빈도입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">카페 주문 6건 · □ 기호는 공백 표시</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="24" y="18" width="104" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="76" y="43" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">라테</text><rect x="137" y="18" width="104" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="189" y="43" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">홍차</text><rect x="250" y="18" width="104" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="302" y="43" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">라테</text><rect x="363" y="18" width="104" height="38" fill="#fff0e7" rx="10" stroke="none"/><text x="415" y="43" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">라테□</text><rect x="476" y="18" width="104" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="528" y="43" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">홍차</text><rect x="589" y="18" width="104" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="641" y="43" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">라테</text><text x="131" y="106" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">라테</text><rect x="194" y="82" width="270" height="32" fill="#0a57a4" rx="3" stroke="none"/><text x="502" y="105" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">3건</text><text x="131" y="160" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">홍차</text><rect x="194" y="136" width="180" height="32" fill="#0a57a4" rx="3" stroke="none"/><text x="412" y="159" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">2건</text><text x="131" y="214" fill="#131b24" text-anchor="middle" font-size="17" font-weight="550">라테□</text><rect x="194" y="190" width="90" height="32" fill="#0a57a4" rx="3" stroke="none"/><text x="322" y="213" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">1건</text></svg></div>
+<div id="stats"><div><small>고유값 수</small><strong>3개</strong></div><div><small>‘라테’ 빈도</small><strong>3건</strong></div><div><small>전체 주문</small><strong>6건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>메뉴 이름 끝의 공백이 있을 때와 없을 때 고유값 수와 라테 주문 건수를 비교하세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">공백이 붙은 ‘라테□’ 한 건은 ‘라테’ 세 건과 따로 집계됩니다.</div>
+<footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　1단계 표 읽기</span><em id="page">7 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c7" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="02-06-자료형.html" aria-label="이전 개념" title="이전 · 자료형">←</a><output id="pos">7 / 148</output><a class="arrow" id="next" href="02-08-결측치.html" aria-label="다음 개념" title="다음 · 결측치">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">범주와 빈도</h2><button class="close">닫기 ×</button></header>
+<p class="source">2교시 탐색적 데이터 분석　/　1단계 표 읽기</p>
+<div class="excerpt"><p>항해와 정박처럼 구분하는 값이 범주(Category)이고, 각 값이 나온 횟수가 빈도(Frequency)입니다.</p>
+<p>중복을 제외한 서로 다른 값을 고유값이라고 하며, 공백 차이로 같은 범주가 여러 고유값으로 집계될 수 있습니다.</p></div>
+<small>02-탐색적-데이터-분석.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://ko.wikipedia.org/wiki/도수_분포" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/02.js"></script>
+<script>
+add('범주와 빈도','같은 메뉴가 왜 따로 집계될까요?',
+'메뉴처럼 구분하는 값이 <mark class="hl">범주</mark>이고, 각 값이 나온 횟수가 빈도입니다.',
+'카페 주문 6건 · □ 기호는 공백 표시','',[P('메뉴 표기','원래 표기|공백 없이 보기')],
+'메뉴 이름 끝의 공백이 있을 때와 없을 때 고유값 수와 라테 주문 건수를 비교하세요.',n=>{
+ const a=['라테','홍차','라테',n?'라테':'라테□','홍차','라테'],u=[...new Set(a)],count=k=>a.filter(s=>s===k).length
+ return [each(a,(s,i)=>pill(76+i*113,37,s,i===3?orange:sea,i===3?peach:mint,104))+
+ each(u,(s,i)=>text(131,106+i*54,s)+box(194,82+i*54,count(s)*90,32,sea,3)+text(232+count(s)*90,105+i*54,count(s)+'건',sea,700)),
+ [['고유값 수',u.length+'개'],['‘라테’ 빈도',count('라테')+'건'],['전체 주문','6건']],
+ n?'공백 없이 비교하면 라테 네 건이 같은 범주로 집계됩니다.':'공백이 붙은 ‘라테□’ 한 건은 ‘라테’ 세 건과 따로 집계됩니다.']
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>층화 분할 · 4교시 · 8단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 8단계</span><span>층화 분할</span></div>
+<h1 class="title">지연된 주문이 검증용에 한 건도 없다면 어떨까요?</h1><p class="msg" id="def">층화 분할은 <mark class="hl">각 범주의 비율</mark>을 원래 데이터와 비슷하게 유지합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">주문 10건 중 2건 지연 · 학습용과 검증용을 5건씩 분할</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="15" y="72" width="60" height="96" fill="#e6f1fb" rx="7" stroke="none"/><text x="45" y="108" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">1</text><text x="45" y="146" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="85" y="72" width="60" height="96" fill="#e6f1fb" rx="7" stroke="none"/><text x="115" y="108" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">2</text><text x="115" y="146" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">지연</text><rect x="155" y="72" width="60" height="96" fill="#e6f1fb" rx="7" stroke="none"/><text x="185" y="108" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">3</text><text x="185" y="146" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="225" y="72" width="60" height="96" fill="#e6f1fb" rx="7" stroke="none"/><text x="255" y="108" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">4</text><text x="255" y="146" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="295" y="72" width="60" height="96" fill="#e6f1fb" rx="7" stroke="none"/><text x="325" y="108" fill="#0a57a4" text-anchor="middle" font-size="20" font-weight="700">5</text><text x="325" y="146" fill="#0a57a4" text-anchor="middle" font-size="16" font-weight="600">지연</text><rect x="365" y="72" width="60" height="96" fill="#fff0e7" rx="7" stroke="none"/><text x="395" y="108" fill="#a54922" text-anchor="middle" font-size="20" font-weight="700">6</text><text x="395" y="146" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="435" y="72" width="60" height="96" fill="#fff0e7" rx="7" stroke="none"/><text x="465" y="108" fill="#a54922" text-anchor="middle" font-size="20" font-weight="700">7</text><text x="465" y="146" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="505" y="72" width="60" height="96" fill="#fff0e7" rx="7" stroke="none"/><text x="535" y="108" fill="#a54922" text-anchor="middle" font-size="20" font-weight="700">8</text><text x="535" y="146" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="575" y="72" width="60" height="96" fill="#fff0e7" rx="7" stroke="none"/><text x="605" y="108" fill="#a54922" text-anchor="middle" font-size="20" font-weight="700">9</text><text x="605" y="146" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">정시</text><rect x="645" y="72" width="60" height="96" fill="#fff0e7" rx="7" stroke="none"/><text x="675" y="108" fill="#a54922" text-anchor="middle" font-size="20" font-weight="700">10</text><text x="675" y="146" fill="#a54922" text-anchor="middle" font-size="16" font-weight="600">정시</text><text x="185" y="44" fill="#0a57a4" text-anchor="middle" font-size="18" font-weight="700">학습용</text><text x="535" y="44" fill="#a54922" text-anchor="middle" font-size="18" font-weight="700">검증용</text><line x1="360" y1="57" x2="360" y2="203" stroke="#58697a" stroke-width="1" stroke-dasharray="4 4"/></svg></div>
+<div id="stats"><div><small>전체 지연 비율</small><strong>20%</strong></div><div><small>학습용</small><strong>40%</strong></div><div><small>검증용</small><strong>0%</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>분할 방식을 바꾸고 두 집단의 지연 비율을 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">지연된 두 주문이 모두 학습용에 들어가 검증용에는 지연된 주문이 없습니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</span><em id="page">73 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c73" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-16-무작위-분할과-난수-시드.html" aria-label="이전 개념" title="이전 · 무작위 분할과 난수 시드">←</a><output id="pos">73 / 148</output><a class="arrow" id="next" href="04-18-인덱스와-중복-점검.html" aria-label="다음 개념" title="다음 · 인덱스와 중복 점검">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">층화 분할</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　8단계 학습용·검증용 데이터 분할</p>
+<div class="excerpt"><p>층화 분할(Stratified Split)은 학습용과 검증용에서 정상과 이상의 비율이 원래 데이터와 비슷하게 유지되도록 나누는 방법입니다.</p>
+<p>X와 y를 함께 분할하면 각 행의 측정값과 점검 결과가 일치합니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Stratified_sampling" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('층화 분할','지연된 주문이 검증용에 한 건도 없다면 어떨까요?',
+'층화 분할은 <mark class="hl">각 범주의 비율</mark>을 원래 데이터와 비슷하게 유지합니다.',
+'주문 10건 중 2건 지연 · 학습용과 검증용을 5건씩 분할','',[P('분할 방식','순서대로|층화 분할')],
+'분할 방식을 바꾸고 두 집단의 지연 비율을 비교해 보세요.',b=>[
+ c4Batch(b?[1,2,3,4,6,5,7,8,9,10]:seq(10,1),5,[2,5]),
+ [['전체 지연 비율','20%'],['학습용',b?'20%':'40%'],['검증용',b?'20%':'0%']],
+ b?'두 집단에서 각각 5건 중 1건이 지연되어 전체 지연 비율 20%가 유지됩니다.':'지연된 두 주문이 모두 학습용에 들어가 검증용에는 지연된 주문이 없습니다.'
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

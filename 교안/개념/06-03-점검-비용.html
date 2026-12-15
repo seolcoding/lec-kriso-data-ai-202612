@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>점검 비용 · 6교시 · 실습 준비 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 실습 준비</span><span>점검 비용</span></div>
+<h1 class="title">오류의 종류에 따라 점검 비용이 달라질까요?</h1><p class="msg" id="def">필요한 점검을 건너뛸 때와 <mark class="hl">불필요하게 점검할 때</mark>의 비용은 다를 수 있습니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">제품 검사 · 불필요한 점검 한 건은 1만 원</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="155" y="72.5" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">이상 미탐</text><rect x="175" y="51.5" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="51.5" width="192.5" height="30" fill="#a54922" rx="7" stroke="none"/><text x="580" y="72.5" fill="#a54922" text-anchor="start" font-size="20" font-weight="700">8만 원</text><text x="155" y="185.5" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">불필요한 점검</text><rect x="175" y="164.5" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="164.5" width="0" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="185.5" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0만 원</text></svg></div>
+<div id="stats"><div><small>총비용</small><strong>8만 원</strong></div><div><small>미탐 건수</small><strong>2건</strong></div><div><small>불필요한 점검</small><strong>0건</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>방식 A는 이상 2건을 정상으로 분류하고 방식 B는 정상 4건을 점검합니다. 비용을 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">A는 8만 원, B는 4만 원입니다. B의 비용이 더 낮습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　실습 준비</span><em id="page">122 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c122" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-02-평가-지표.html" aria-label="이전 개념" title="이전 · 평가 지표">←</a><output id="pos">122 / 148</output><a class="arrow" id="next" href="06-04-혼동-행렬.html" aria-label="다음 개념" title="다음 · 혼동 행렬">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">점검 비용</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　실습 준비</p>
+<div class="excerpt"><p>점검 비용을 생각해 보세요. 이상을 정상으로 예측하면 필요한 점검을 건너뛸 수 있고, 정상을 이상으로 예측하면 불필요한 점검이 늘 수 있습니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Confusion_matrix" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('점검 비용','오류의 종류에 따라 점검 비용이 달라질까요?',
+'필요한 점검을 건너뛸 때와 <mark class="hl">불필요하게 점검할 때</mark>의 비용은 다를 수 있습니다.','제품 검사 · 불필요한 점검 한 건은 1만 원','',[R('이상 미탐 1건당 비용',1,8,4,1,'만 원'),P('점검 방식','A|B')],
+'방식 A는 이상 2건을 정상으로 분류하고 방식 B는 정상 4건을 점검합니다. 비용을 비교해 보세요.',(v,i)=>{
+ const a=i?0:2*v,b=i?4:0
+ return [bars6([['이상 미탐',a,a+'만 원',orange],['불필요한 점검',b,b+'만 원']],16),[['총비용',a+b+'만 원'],['미탐 건수',i?'0건':'2건'],['불필요한 점검',i?'4건':'0건']],`A는 ${v*2}만 원, B는 4만 원입니다. ${v===2?'두 방식의 비용이 같습니다':(v<2?'A':'B')+'의 비용이 더 낮습니다'}.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

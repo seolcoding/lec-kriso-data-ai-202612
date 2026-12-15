@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>표준화 · 4교시 · 9단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 9단계</span><span>표준화</span></div>
+<h1 class="title">예상 시간이 평균과 같으면 어떤 값이 될까요?</h1><p class="msg" id="def">표준화는 값에서 <mark class="hl">학습용 평균을 빼고 표준편차로 나누는</mark> 방법입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">학습용 주문의 예상 시간 · 평균 20분, 표준편차 5분</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="76" y1="164" x2="644" y2="164" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><line x1="76" y1="164" x2="76" y2="169" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="76" y="189" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">-2</text><line x1="218" y1="164" x2="218" y2="169" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="218" y="189" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">-1</text><line x1="360" y1="164" x2="360" y2="169" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="360" y="189" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">0</text><line x1="502" y1="164" x2="502" y2="169" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="502" y="189" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">1</text><line x1="644" y1="164" x2="644" y2="169" stroke="#58697a" stroke-width="1" stroke-dasharray=""/><text x="644" y="189" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">2</text><line x1="360" y1="90" x2="360" y2="163" stroke="#58697a" stroke-width="2" stroke-dasharray="4 4"/><text x="360" y="226" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">평균</text><line x1="360" y1="124" x2="218" y2="124" stroke="#0a57a4" stroke-width="4" stroke-dasharray=""/><circle cx="218" cy="124" r="16" fill="#0a57a420" stroke="none" stroke-width="2"/><circle cx="218" cy="124" r="8" fill="#0a57a4" stroke="white" stroke-width="2"/><rect x="159" y="44" width="118" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="218" y="69" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">15분</text></svg></div>
+<div id="stats"><div><small>표준화한 값</small><strong>-1</strong></div><div><small>평균과의 차이</small><strong>-5분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>20분을 기준으로 시간을 앞뒤로 움직여 보세요. 부호는 언제 바뀌나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">(15 − 20) ÷ 5 = -1입니다. 예상 시간이 평균보다 짧습니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">81 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c81" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-24-최소-최대-정규화.html" aria-label="이전 개념" title="이전 · 최소·최대 정규화">←</a><output id="pos">81 / 148</output><a class="arrow" id="next" href="04-26-기준을-정하는-fit과-적용하는-transform.html" aria-label="다음 개념" title="다음 · 기준을 정하는 fit과 적용하는 transform">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">표준화</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</p>
+<div class="excerpt"><p>표준화(Standardization)는 각 값에서 평균을 빼고 표준편차로 나눕니다.</p>
+<p>평균보다 크면 양수, 작으면 음수가 됩니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Feature_scaling" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('표준화','예상 시간이 평균과 같으면 어떤 값이 될까요?',
+'표준화는 값에서 <mark class="hl">학습용 평균을 빼고 표준편차로 나누는</mark> 방법입니다.',
+'학습용 주문의 예상 시간 · 평균 20분, 표준편차 5분','',[R('예상 시간',10,30,15,1,'분')],
+'20분을 기준으로 시간을 앞뒤로 움직여 보세요. 부호는 언제 바뀌나요?',n=>{
+ const v=(n-20)/5,X=t=>360+t*142
+ return [axis([-2,-1,0,1,2],X,164)+line(360,90,360,163,muted,2,'4 4')+text(360,226,'평균',muted,600)+
+ line(360,124,X(v),124,sea,4)+dot(X(v),124,sea)+pill(X(v),63,n+'분'),
+ [['표준화한 값',v],['평균과의 차이',n-20+'분']],`(${n} − 20) ÷ 5 = ${v}입니다. 예상 시간이 ${v===0?'평균과 같습니다.':v>0?'평균보다 깁니다.':'평균보다 짧습니다.'}`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

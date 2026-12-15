@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>불순도 · 5교시 · 12단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 12단계</span><span>불순도</span></div>
+<h1 class="title">정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?</h1><p class="msg" id="def">두 범주에서 <mark class="hl">지니 불순도</mark>는 두 비율을 곱한 값의 두 배입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">배달 10건 · 정 = 정시, 지 = 지연</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><circle cx="153" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="153" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="199" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="199" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="245" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="245" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="291" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="291" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="337" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="337" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="383" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="383" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="429" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="429" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="475" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="475" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="521" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="521" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="567" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="567" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><rect x="110" y="132" width="500" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="110" y="132" width="500" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="110" y="195" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">0</text><text x="610" y="195" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">0.5</text><text x="360" y="195" fill="#131b24" text-anchor="middle" font-size="17" font-weight="650">지니 불순도</text></svg></div>
+<div id="stats"><div><small>지니 불순도</small><strong>0.5</strong></div><div><small>정시 비율</small><strong>50%</strong></div><div><small>지연 비율</small><strong>50%</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>지연이 0건, 5건, 10건일 때의 불순도를 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">2 × 0.5 × 0.5 = 0.5입니다. 두 범주가 반반일 때 가장 큽니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</span><em id="page">115 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c115" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-28-차원-축소와-주성분-분석.html" aria-label="이전 개념" title="이전 · 차원 축소와 주성분 분석">←</a><output id="pos">115 / 148</output><a class="arrow" id="next" href="05-30-불순도-감소.html" aria-label="다음 개념" title="다음 · 불순도 감소">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">불순도</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　12단계 랜덤 포레스트의 feature importance 해석하기</p>
+<div class="excerpt"><p>불순도(Impurity)는 한 집단 안에서 서로 다른 범주가 얼마나 섞여 있는지 나타냅니다.</p>
+<p>두 범주에서 지니 불순도는 정상 비율과 이상 비율을 곱한 값의 두 배입니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Decision_tree_learning" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('불순도','정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?',
+'두 범주에서 <mark class="hl">지니 불순도</mark>는 두 비율을 곱한 값의 두 배입니다.',
+'배달 10건 · 정 = 정시, 지 = 지연','',[R('지연 건수',0,10,5,1,'건')],
+'지연이 0건, 5건, 10건일 때의 불순도를 비교해 보세요.',k=>{
+ const g=f(gini5(10,k),2)
+ return [dots5(360,58,10,k)+box(110,132,500,30,fog)+box(110,132,1000*g,30,sea)+text(110,195,'0',muted,600)+text(610,195,'0.5',muted,600)+text(360,195,'지니 불순도',ink,650),
+ [['지니 불순도',g],['정시 비율',pct(1-k/10)],['지연 비율',pct(k/10)]],
+ `2 × ${f(1-k/10)} × ${k/10} = ${g}입니다. ${g===0?'모두 한 종류입니다.':g===.5?'두 범주가 반반일 때 가장 큽니다.':'두 범주가 섞여 있습니다.'}`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

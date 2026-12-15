@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>원-핫 인코딩 · 4교시 · 7단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>4교시 · 7단계</span><span>원-핫 인코딩</span></div>
+<h1 class="title">음료 이름을 순서 없이 숫자로 표현하려면 어떻게 할까요?</h1><p class="msg" id="def">범주마다 열을 만들고 <mark class="hl">해당하는 열만 1</mark>, 나머지는 0으로 표시합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">주문 한 건마다 음료 한 종류 선택하기</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="10" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="97.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">주문</text><text x="272.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">라테</text><text x="447.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">홍차</text><text x="622.5" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">주스</text><line x1="10" y1="116" x2="710" y2="116" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="97.5" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">라테</text><text x="272.5" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1</text><text x="447.5" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><text x="622.5" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><line x1="10" y1="178" x2="710" y2="178" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="15" y="120" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="97.5" y="153" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">홍차</text><text x="272.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><rect x="365" y="120" width="165" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="447.5" y="153" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1</text><text x="622.5" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><line x1="10" y1="240" x2="710" y2="240" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="97.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">주스</text><text x="272.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><text x="447.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">0</text><text x="622.5" y="215" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1</text></svg></div>
+<div id="stats"><div><small>선택한 음료</small><strong>홍차</strong></div><div><small>1인 열</small><strong>홍차</strong></div><div><small>0인 열</small><strong>2개</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>주문한 음료를 바꿔 보세요. 어느 열에 1이 표시되나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">‘홍차’ 주문은 홍차 열만 1이고 나머지 두 열은 0입니다.</div>
+<footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</span><em id="page">68 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c68" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="04-11-순서형-인코딩.html" aria-label="이전 개념" title="이전 · 순서형 인코딩">←</a><output id="pos">68 / 148</output><a class="arrow" id="next" href="04-13-범주에-결측치가-있을-때.html" aria-label="다음 개념" title="다음 · 범주에 결측치가 있을 때">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">원-핫 인코딩</h2><button class="close">닫기 ×</button></header>
+<p class="source">4교시 데이터셋 준비　/　7단계 파생 feature 생성과 범주형 데이터 인코딩</p>
+<div class="excerpt"><p>원-핫 인코딩(One-Hot Encoding)은 범주마다 열을 하나씩 만듭니다.</p>
+<p>해당하는 열에만 1을 넣고 나머지는 0으로 표시합니다.</p></div>
+<small>04-데이터셋-준비.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/One-hot" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/04.js"></script>
+<script>
+add('원-핫 인코딩','음료 이름을 순서 없이 숫자로 표현하려면 어떻게 할까요?',
+'범주마다 열을 만들고 <mark class="hl">해당하는 열만 1</mark>, 나머지는 0으로 표시합니다.',
+'주문 한 건마다 음료 한 종류 선택하기','',[c4Drink],
+'주문한 음료를 바꿔 보세요. 어느 열에 1이 표시되나요?',i=>[
+ c4Table(['주문',...c4Drinks],c4Drinks.map((s,j)=>[s,...seq(3).map(n=>+(j===n))]),(j,n)=>j===i&&(n===0||n===j+1)),
+ [['선택한 음료',c4Drinks[i]],['1인 열',c4Drinks[i]],['0인 열','2개']],
+ `‘${c4Drinks[i]}’ 주문은 ${c4Drinks[i]} 열만 1이고 나머지 두 열은 0입니다.`
+])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>학습률과 트리 수 · 5교시 · 11단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>5교시 · 11단계</span><span>학습률과 트리 수</span></div>
+<h1 class="title">학습률이 작으면 예측이 얼마나 천천히 달라질까요?</h1><p class="msg" id="def"><mark class="hl">학습률</mark>은 트리 하나의 보정값을 얼마나 반영할지 정합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">실제 40분 · 매번 남은 차이에 학습률을 곱해 더하는 예</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="65" y1="49" x2="680" y2="49" stroke="#a54922" stroke-width="2" stroke-dasharray="5 4"/><text x="84" y="30" fill="#a54922" text-anchor="middle" font-size="17" font-weight="600">실제 40분</text><circle cx="86" cy="199" r="7" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="86" y="183" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">30분</text><text x="86" y="231" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">처음</text><line x1="86" y1="199" x2="198" y2="184" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><circle cx="198" cy="184" r="7" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="198" y="168" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">31분</text><text x="198" y="231" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">1개 추가</text><line x1="198" y1="184" x2="310" y2="170.50000000000003" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><circle cx="310" cy="170.50000000000003" r="7" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="310" y="154.50000000000003" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">31.9분</text><text x="310" y="231" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">2개 추가</text><line x1="310" y1="170.50000000000003" x2="422" y2="158.35" stroke="#0a57a4" stroke-width="3" stroke-dasharray=""/><circle cx="422" cy="158.35" r="7" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="422" y="142.35" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">32.7분</text><text x="422" y="231" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">3개 추가</text></svg></div>
+<div id="stats"><div><small>첫 보정</small><strong>1분</strong></div><div><small>마지막 예측</small><strong>32.7분</strong></div><div><small>남은 차이</small><strong>7.3분</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>트리 수는 그대로 두고 학습률을 바꿔 보세요. 첫 보정과 마지막 예측을 비교해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">첫 차이 10분의 10%를 반영하고 같은 방식으로 총 3번 보정하면 약 32.7분입니다.</div>
+<footer class="foot"><span id="chapter">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</span><em id="page">111 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c111" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="05-24-그레이디언트-부스팅.html" aria-label="이전 개념" title="이전 · 그레이디언트 부스팅">←</a><output id="pos">111 / 148</output><a class="arrow" id="next" href="05-26-히스토그램-기반-부스팅.html" aria-label="다음 개념" title="다음 · 히스토그램 기반 부스팅">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">학습률과 트리 수</h2><button class="close">닫기 ×</button></header>
+<p class="source">5교시 모델 선택과 이상 징후 탐지　/　11단계 네 모델의 정확도 비교하기</p>
+<div class="excerpt"><p>학습률은 한 번에 반영하는 보정의 크기입니다.</p>
+<p>학습률이 작으면 비슷한 변화를 내는 데 더 많은 단계가 필요할 수 있습니다.</p></div>
+<small>05-모델-선택과-이상-징후-탐지.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Gradient_boosting" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/05.js"></script>
+<script>
+add('학습률과 트리 수','학습률이 작으면 예측이 얼마나 천천히 달라질까요?',
+'<mark class="hl">학습률</mark>은 트리 하나의 보정값을 얼마나 반영할지 정합니다.',
+'실제 40분 · 매번 남은 차이에 학습률을 곱해 더하는 예','',[P('학습률','0.1|0.5'),R('추가할 트리 수',1,5,3,1,'개')],
+'트리 수는 그대로 두고 학습률을 바꿔 보세요. 첫 보정과 마지막 예측을 비교해 보세요.',(j,n)=>{
+ const r=j?.5:.1,t=seq(n+1).map(i=>40-10*(1-r)**i),X=i=>86+112*i,Y=v=>199-(v-30)*15
+ return [line(65,49,680,49,orange,2,'5 4')+text(84,30,'실제 40분',orange,600)+
+ each(t,(v,i)=>(i?line(X(i-1),Y(t[i-1]),X(i),Y(v),sea,3):'')+circle(X(i),Y(v),7)+text(X(i),Y(v)-16,f(v)+'분',sea,700,17)+text(X(i),231,i?i+'개 추가':'처음',muted,550)),
+ [['첫 보정',10*r+'분'],['마지막 예측',f(t[n])+'분'],['남은 차이',f(40-t[n])+'분']],
+ `첫 차이 10분의 ${pct(r)}를 반영하고 같은 방식으로 총 ${n}번 보정하면 약 ${f(t[n])}분입니다.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

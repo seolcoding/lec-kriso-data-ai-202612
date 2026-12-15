@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>이상 확률과 점검 순서 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>이상 확률과 점검 순서</span></div>
+<h1 class="title">제품을 하나만 점검할 수 있다면 무엇부터 볼까요?</h1><p class="msg" id="def">실제 결과를 보기 전에 <mark class="hl">모델의 이상 확률이 높은 순서</mark>로 점검 순위를 정합니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">제품 6개 · 모델이 예측한 이상 확률 순위</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="24" y="10" width="102" height="222" fill="#e6f1fb" rx="7" stroke="none"/><text x="75" y="41" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">1위</text><text x="75" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 나</text><text x="75" y="121" fill="#0a57a4" text-anchor="middle" font-size="23" font-weight="700">92%</text><line x1="39" y1="142" x2="111" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="75" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="75" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text><rect x="138" y="10" width="102" height="222" fill="#f3f7fb" rx="7" stroke="none"/><text x="189" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">2위</text><text x="189" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 라</text><text x="189" y="121" fill="#131b24" text-anchor="middle" font-size="23" font-weight="700">79%</text><line x1="153" y1="142" x2="225" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="189" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="189" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text><rect x="252" y="10" width="102" height="222" fill="#f3f7fb" rx="7" stroke="none"/><text x="303" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">3위</text><text x="303" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 가</text><text x="303" y="121" fill="#131b24" text-anchor="middle" font-size="23" font-weight="700">61%</text><line x1="267" y1="142" x2="339" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="303" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="303" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text><rect x="366" y="10" width="102" height="222" fill="#f3f7fb" rx="7" stroke="none"/><text x="417" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">4위</text><text x="417" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 바</text><text x="417" y="121" fill="#131b24" text-anchor="middle" font-size="23" font-weight="700">54%</text><line x1="381" y1="142" x2="453" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="417" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="417" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text><rect x="480" y="10" width="102" height="222" fill="#f3f7fb" rx="7" stroke="none"/><text x="531" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">5위</text><text x="531" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 다</text><text x="531" y="121" fill="#131b24" text-anchor="middle" font-size="23" font-weight="700">38%</text><line x1="495" y1="142" x2="567" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="531" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="531" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text><rect x="594" y="10" width="102" height="222" fill="#f3f7fb" rx="7" stroke="none"/><text x="645" y="41" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">6위</text><text x="645" y="81" fill="#131b24" text-anchor="middle" font-size="19" font-weight="650">제품 마</text><text x="645" y="121" fill="#131b24" text-anchor="middle" font-size="23" font-weight="700">12%</text><line x1="609" y1="142" x2="681" y2="142" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="645" y="172" fill="#58697a" text-anchor="middle" font-size="15" font-weight="500">실제 결과</text><text x="645" y="207" fill="#58697a" text-anchor="middle" font-size="19" font-weight="650">?</text></svg></div>
+<div id="stats"><div><small>선택한 순위</small><strong>1위</strong></div><div><small>제품</small><strong>나</strong></div><div><small>이상 확률</small><strong>92%</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>순위를 정한 뒤 실제 결과를 확인하세요. 확률이 높은 제품이 항상 이상인가요?</p></div>
+</div>
+<div class="call" id="readout" role="status">제품 나의 이상 확률은 92%이고 실제 결과는 순위를 정하는 데 쓰지 않습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">147 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c147" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-27-순열-중요도.html" aria-label="이전 개념" title="이전 · 순열 중요도">←</a><output id="pos">147 / 148</output><a class="arrow" id="next" href="06-29-점검-범위와-대시보드.html" aria-label="다음 개념" title="다음 · 점검 범위와 대시보드">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">이상 확률과 점검 순서</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>이상 확률이 높은 순서로 먼저 살펴볼 기록을 정할 수 있습니다.</p>
+<p>실제 점검 결과는 순위를 정한 다음에만 비교합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Ranking" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('이상 확률과 점검 순서','제품을 하나만 점검할 수 있다면 무엇부터 볼까요?',
+'실제 결과를 보기 전에 <mark class="hl">모델의 이상 확률이 높은 순서</mark>로 점검 순위를 정합니다.',
+'제품 6개 · 모델이 예측한 이상 확률 순위','',[P('실제 결과','가리기|확인하기'),R('점검할 순위',1,6,1,1,'위')],
+'순위를 정한 뒤 실제 결과를 확인하세요. 확률이 높은 제품이 항상 이상인가요?',(show,n)=>{
+ const [s,p,v]=checks6[n-1]
+ return [inspect6(n,show),[['선택한 순위',n+'위'],['제품',s],['이상 확률',p+'%']],`제품 ${s}의 이상 확률은 ${p}%이고 ${show?'실제 결과는 '+(v?'이상':'정상')+'입니다':'실제 결과는 순위를 정하는 데 쓰지 않습니다'}.`]
+})
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

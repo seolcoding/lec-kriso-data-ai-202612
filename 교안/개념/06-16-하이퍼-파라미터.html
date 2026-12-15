@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>하이퍼 파라미터 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>하이퍼 파라미터</span></div>
+<h1 class="title">트리의 깊이와 첫 질문은 누가 정할까요?</h1><p class="msg" id="def">하이퍼 파라미터는 <mark class="hl">학습을 시작하기 전</mark>에 정하는 값입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">과일 분류 예시 · 모델이 첫 분할에 무게를 선택한 경우</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="185" y1="48" x2="100.5" y2="124.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="100.5" y1="124.5" x2="58.25" y2="201" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="58.25" cy="201" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="100.5" y1="124.5" x2="142.75" y2="201" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="142.75" cy="201" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="100.5" cy="124.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><line x1="185" y1="48" x2="269.5" y2="124.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="269.5" y1="124.5" x2="227.25" y2="201" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="227.25" cy="201" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="269.5" y1="124.5" x2="311.75" y2="201" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="311.75" cy="201" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="269.5" cy="124.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><circle cx="185" cy="48" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><text x="185" y="239" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">깊이를 모두 쓴 예시</text><text x="527" y="53" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">사람이 지정한 한도</text><rect x="402" y="73" width="250" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="527" y="98" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">최대 깊이 2</text><text x="527" y="156" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">모델이 학습한 첫 질문</text><rect x="398.5" y="175" width="257" height="38" fill="#fff0e7" rx="10" stroke="none"/><text x="527" y="200" fill="#a54922" text-anchor="middle" font-size="17" font-weight="700">무게가 100g 이하인가요?</text></svg></div>
+<div id="stats"><div><small>분할 한도</small><strong>2회</strong></div><div><small>첫 분할에 쓴 열</small><strong>무게</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>최대 깊이를 바꾸면서 사람이 지정하는 값과 모델이 학습한 기준을 구분해 보세요.</p></div>
+</div>
+<div class="call" id="readout" role="status">최대 깊이를 2로 정하면 각 경로에서 질문을 최대 2번 할 수 있습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">135 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c135" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-15-결정계수.html" aria-label="이전 개념" title="이전 · 결정계수">←</a><output id="pos">135 / 148</output><a class="arrow" id="next" href="06-17-트리-수와-최대-깊이.html" aria-label="다음 개념" title="다음 · 트리 수와 최대 깊이">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">하이퍼 파라미터</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>하이퍼 파라미터(Hyperparameter)는 학습 전에 정하는 값입니다.</p>
+<p>의사결정나무의 최대 깊이는 사람이 정하고, 루트 노드에서 분할에 쓸 feature는 모델이 학습하면서 선택합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Hyperparameter_(machine_learning)" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('하이퍼 파라미터','트리의 깊이와 첫 질문은 누가 정할까요?',
+'하이퍼 파라미터는 <mark class="hl">학습을 시작하기 전</mark>에 정하는 값입니다.',
+'과일 분류 예시 · 모델이 첫 분할에 무게를 선택한 경우','',[R('최대 깊이',1,3,2)],
+'최대 깊이를 바꾸면서 사람이 지정하는 값과 모델이 학습한 기준을 구분해 보세요.',d=>
+ [tree6(185,48,338,153,d)+text(185,239,'깊이를 모두 쓴 예시',muted)+text(527,53,'사람이 지정한 한도',muted)+pill(527,92,'최대 깊이 '+d,sea,mint,250)+text(527,156,'모델이 학습한 첫 질문',muted)+pill(527,194,'무게가 100g 이하인가요?',orange,peach,257),[['분할 한도',d+'회'],['첫 분할에 쓴 열','무게']],`최대 깊이를 ${d}로 정하면 각 경로에서 질문을 최대 ${d}번 할 수 있습니다.`])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>

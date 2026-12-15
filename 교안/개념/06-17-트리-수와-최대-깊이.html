@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="assets/theme.css">
+<title>트리 수와 최대 깊이 · 6교시 · 14단계 | 개념 실험실</title>
+</head>
+<body>
+<main class="stage"><section class="slide active">
+<div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
+<div class="kicker" id="section"><span>6교시 · 14단계</span><span>트리 수와 최대 깊이</span></div>
+<h1 class="title">트리를 더 쓰는 것과 깊게 만드는 것은 어떻게 다를까요?</h1><p class="msg" id="def">랜덤 포레스트의 트리 수는 <mark class="hl">트리의 개수</mark>이고 최대 깊이는 경로별 분할 횟수의 한도입니다.</p>
+<div class="experiment">
+<div><div class="charthead"><span id="context">랜덤 포레스트 · 모든 경로가 최대 깊이에 이른 예시</span><button id="reset">↺ 초기화</button></div>
+<div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><line x1="184" y1="32" x2="144" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="144" y1="110.5" x2="124" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="124" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="144" y1="110.5" x2="164" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="164" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="144" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><line x1="184" y1="32" x2="224" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="224" y1="110.5" x2="204" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="204" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="224" y1="110.5" x2="244" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="244" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="224" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><circle cx="184" cy="32" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><text x="184" y="230" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">트리 1</text><line x1="360" y1="32" x2="320" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="320" y1="110.5" x2="300" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="300" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="320" y1="110.5" x2="340" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="340" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="320" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><line x1="360" y1="32" x2="400" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="400" y1="110.5" x2="380" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="380" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="400" y1="110.5" x2="420" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="420" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="400" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><circle cx="360" cy="32" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><text x="360" y="230" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">트리 2</text><line x1="536" y1="32" x2="496" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="496" y1="110.5" x2="476" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="476" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="496" y1="110.5" x2="516" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="516" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="496" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><line x1="536" y1="32" x2="576" y2="110.5" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><line x1="576" y1="110.5" x2="556" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="556" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><line x1="576" y1="110.5" x2="596" y2="189" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><circle cx="596" cy="189" r="5" fill="#a54922" stroke="white" stroke-width="1"/><circle cx="576" cy="110.5" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><circle cx="536" cy="32" r="7" fill="#0a57a4" stroke="white" stroke-width="1"/><text x="536" y="230" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">트리 3</text></svg></div>
+<div id="stats"><div><small>트리 수</small><strong>3개</strong></div><div><small>최대 깊이</small><strong>2</strong></div></div></div>
+<div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>트리 수를 고정한 채 최대 깊이만 바꿔 보세요. 어느 방향으로 가지가 늘어나나요?</p></div>
+</div>
+<div class="call" id="readout" role="status">트리 3개 각각에서 루트부터 리프까지 최대 2번 분할할 수 있습니다.</div>
+<footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">136 / 148</em></footer>
+</section></main>
+
+<nav class="dock" aria-label="개념 이동">
+<a id="toc" href="index.html#c136" title="목차 (T)">목차</a><i class="hr"></i>
+<a class="arrow" id="prev" href="06-16-하이퍼-파라미터.html" aria-label="이전 개념" title="이전 · 하이퍼 파라미터">←</a><output id="pos">136 / 148</output><a class="arrow" id="next" href="06-18-리프-노드의-최소-샘플-수.html" aria-label="다음 개념" title="다음 · 리프 노드의 최소 샘플 수">→</a>
+<i class="hr"></i>
+<button id="origin" aria-haspopup="dialog">노트북 맥락</button>
+<button id="reading" aria-pressed="false" title="읽기 모드 (R)">읽기 모드</button>
+<button id="fullscreen">전체 화면</button></nav>
+<dialog id="menu" aria-labelledby="contextTitle">
+<header><h2 id="contextTitle">트리 수와 최대 깊이</h2><button class="close">닫기 ×</button></header>
+<p class="source">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</p>
+<div class="excerpt"><p>트리 수는 랜덤 포레스트를 구성하는 의사결정나무의 개수입니다.</p>
+<p>최대 깊이는 각 트리가 루트 노드에서 리프 노드까지 분할할 수 있는 횟수를 제한합니다.</p></div>
+<small>06-평가와-점검-우선순위.ipynb · 개념 설명 발췌</small>
+<footer><span>화면의 예제는 개념 설명을 위한 가상 자료입니다.</span><a href="https://en.wikipedia.org/wiki/Random_forest" target="_blank" rel="noopener noreferrer">관련 위키백과 ↗</a></footer>
+</dialog>
+<script src="assets/common.js"></script>
+<script src="assets/06.js"></script>
+<script>
+add('트리 수와 최대 깊이','트리를 더 쓰는 것과 깊게 만드는 것은 어떻게 다를까요?',
+'랜덤 포레스트의 트리 수는 <mark class="hl">트리의 개수</mark>이고 최대 깊이는 경로별 분할 횟수의 한도입니다.',
+'랜덤 포레스트 · 모든 경로가 최대 깊이에 이른 예시','',[R('트리 수',1,4,3,1,'개'),R('최대 깊이',1,3,2)],
+'트리 수를 고정한 채 최대 깊이만 바꿔 보세요. 어느 방향으로 가지가 늘어나나요?',(n,d)=>
+ [each(seq(n),i=>{const x=360+(i-(n-1)/2)*176;return tree6(x,32,160,157,d)+text(x,230,'트리 '+(i+1),muted,600)}),[['트리 수',n+'개'],['최대 깊이',d]],`트리 ${n}개 각각에서 루트부터 리프까지 최대 ${d}번 분할할 수 있습니다.`])
+</script>
+<script src="assets/study.js"></script>
+</body>
+</html>
