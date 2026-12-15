@@ -18,7 +18,6 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#e9edf2;font-family:var(--sans);color:var(--body);overflow:hidden}
-/* 슬라이드는 1280×720 고정. base.js가 창 크기에 맞춰 줄이거나 키운다 */
 .stage{position:fixed;inset:0;display:grid;place-items:center}
 .slide{width:1280px;height:720px;background:#fff;position:relative;padding:64px 72px 72px;display:flex;flex-direction:column;flex:none;transform-origin:center center;box-shadow:0 2px 24px rgba(21,23,28,.10)}
 .logo{position:absolute;top:30px;right:72px;height:24px}
