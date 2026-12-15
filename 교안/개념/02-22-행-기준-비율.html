@@ -12,12 +12,12 @@
 <div class="kicker" id="section"><span>2교시 · 3단계</span><span>행 기준 비율</span></div>
 <h1 class="title">두 날씨의 지연 비율을 어떻게 비교할까요?</h1><p class="msg" id="def">교차표에서 각 건수를 <mark class="hl">그 행의 합계</mark>로 나누면 집단 안에서 차지하는 비율이 됩니다.</p>
 <div class="experiment">
-<div><div class="charthead"><span id="context">배달 15건 · 맑은 날 6건, 비 오는 날 9건</span><button id="reset">↺ 초기화</button></div>
+<div><div class="charthead"><span id="context">배달 15건 · 맑은 날 6건, 비 오는 날 9건</span><div class="figure-actions"><button id="zoom" aria-controls="graphic" aria-pressed="false">확대</button><button id="reset">↺ 초기화</button></div></div>
 <div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="14" y="4" width="692" height="42" fill="#f3f7fb" rx="7" stroke="none"/><text x="100.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">날씨</text><text x="273.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">정상</text><text x="446.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">지연</text><text x="619.5" y="31" fill="#58697a" text-anchor="middle" font-size="18" font-weight="600">계</text><line x1="14" y1="99" x2="187" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">맑음</text><line x1="187" y1="99" x2="360" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">83.3%</text><line x1="360" y1="99" x2="533" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">16.7%</text><line x1="533" y1="99" x2="706" y2="99" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="79.5" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">100%</text><rect x="15" y="100" width="171" height="48" fill="#e6f1fb" rx="4" stroke="none"/><line x1="14" y1="150" x2="187" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="100.5" y="130.5" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">비</text><rect x="188" y="100" width="171" height="48" fill="#e6f1fb" rx="4" stroke="none"/><line x1="187" y1="150" x2="360" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="273.5" y="130.5" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">66.7%</text><rect x="361" y="100" width="171" height="48" fill="#fff0e7" rx="4" stroke="none"/><line x1="360" y1="150" x2="533" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="446.5" y="130.5" fill="#a54922" text-anchor="middle" font-size="19" font-weight="700">33.3%</text><rect x="534" y="100" width="171" height="48" fill="#e6f1fb" rx="4" stroke="none"/><line x1="533" y1="150" x2="706" y2="150" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="619.5" y="130.5" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">100%</text></svg></div>
 <div id="stats"><div><small>선택한 행의 지연 비율</small><strong>33.3%</strong></div><div><small>지연 건수</small><strong>3건</strong></div><div><small>해당 날씨의 전체</small><strong>9건</strong></div></div></div>
 <div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>표를 행 기준 비율로 바꾸고 각 행의 합계가 어떻게 달라지는지 살펴보세요.</p></div>
 </div>
-<div class="call" id="readout" role="status">비 오는 날의 지연 비율은 3 ÷ 9로 약 33.3%입니다.</div>
+<div class="call" id="readout" role="status">비 오는 날에는 9건 중 3건이 지연되어 지연 비율이 약 33.3%입니다.</div>
 <footer class="foot"><span id="chapter">2교시 탐색적 데이터 분석　/　3단계 관계 보기</span><em id="page">22 / 148</em></footer>
 </section></main>
 
@@ -46,7 +46,7 @@ add('행 기준 비율','두 날씨의 지연 비율을 어떻게 비교할까�
  const g=groups2[i],r=g[1]/sum(g)
  return [grid2(['날씨','정상','지연','계'],groups2.map((a,j)=>[j?'비':'맑음',...[...a,sum(a)].map(v=>n?pct(v/sum(a)):v+'건')]),(j,k)=>i===j?k===2?2:1:0),
  [['선택한 행의 지연 비율',pct(r)],['지연 건수',g[1]+'건'],['해당 날씨의 전체',sum(g)+'건']],
- n?`${i?'비 오는':'맑은'} 날의 지연 비율은 ${g[1]} ÷ ${sum(g)}로 약 ${pct(r)}입니다.`:`${i?'비 오는':'맑은'} 날에는 전체 ${sum(g)}건 중 ${g[1]}건이 지연됐습니다.`]
+ n?`${i?'비 오는':'맑은'} 날에는 ${sum(g)}건 중 ${g[1]}건이 지연되어 지연 비율이 약 ${pct(r)}입니다.`:`${i?'비 오는':'맑은'} 날에는 전체 ${sum(g)}건 중 ${g[1]}건이 지연됐습니다.`]
 })
 </script>
 <script src="assets/study.js"></script>

@@ -57,10 +57,20 @@
   plot.onpointermove=adjust
   plot.onlostpointercapture=()=>{pointer=null}
  }
- $('#reset').onclick=()=>{values=l.inputs.map(o=>o.v);draw()}
+ function zoom(on){
+  $('.figure').classList.toggle('large',on)
+  $('#zoom').setAttribute('aria-pressed',String(on))
+  $('#zoom').textContent=on?'축소':'확대'
+  if(!on)$('.figure').scrollLeft=0
+ }
+ $('#zoom').onclick=()=>zoom(!$('.figure').classList.contains('large'))
+ $('#reset').onclick=()=>{values=l.inputs.map(o=>o.v);zoom(false);draw()}
  $('#origin').onclick=()=>menu.showModal()
  $('.close').onclick=()=>menu.close()
- menu.onclick=e=>{if(e.target===menu&&!e.target.matches(':hover'))menu.close()}
+ menu.onclick=e=>{
+  const r=menu.getBoundingClientRect()
+  if(e.target===menu&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))menu.close()
+ }
  function size(){
   const auto=innerWidth<800||innerWidth/innerHeight<1.05
   const read=reading||auto

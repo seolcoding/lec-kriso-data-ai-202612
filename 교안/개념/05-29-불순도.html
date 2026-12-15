@@ -10,9 +10,9 @@
 <main class="stage"><section class="slide active">
 <div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
 <div class="kicker" id="section"><span>5교시 · 12단계</span><span>불순도</span></div>
-<h1 class="title">정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?</h1><p class="msg" id="def">두 범주에서 <mark class="hl">지니 불순도</mark>는 두 비율을 곱한 값의 두 배입니다.</p>
+<h1 class="title">정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?</h1><p class="msg" id="def"><mark class="hl">불순도</mark>는 서로 다른 범주가 섞인 정도입니다. 두 범주라면 지니 불순도는 두 비율을 곱한 값의 두 배입니다.</p>
 <div class="experiment">
-<div><div class="charthead"><span id="context">배달 10건 · 정 = 정시, 지 = 지연</span><button id="reset">↺ 초기화</button></div>
+<div><div class="charthead"><span id="context">배달 10건 · 정 = 정시, 지 = 지연</span><div class="figure-actions"><button id="zoom" aria-controls="graphic" aria-pressed="false">확대</button><button id="reset">↺ 초기화</button></div></div>
 <div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><circle cx="153" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="153" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="199" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="199" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="245" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="245" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="291" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="291" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="337" cy="58" r="18" fill="#0a57a4" stroke="white" stroke-width="2"/><text x="337" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">정</text><circle cx="383" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="383" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="429" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="429" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="475" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="475" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="521" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="521" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><circle cx="567" cy="58" r="18" fill="#a54922" stroke="white" stroke-width="2"/><text x="567" y="63" fill="white" text-anchor="middle" font-size="15" font-weight="650">지</text><rect x="110" y="132" width="500" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="110" y="132" width="500" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="110" y="195" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">0</text><text x="610" y="195" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">0.5</text><text x="360" y="195" fill="#131b24" text-anchor="middle" font-size="17" font-weight="650">지니 불순도</text></svg></div>
 <div id="stats"><div><small>지니 불순도</small><strong>0.5</strong></div><div><small>정시 비율</small><strong>50%</strong></div><div><small>지연 비율</small><strong>50%</strong></div></div></div>
 <div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>지연이 0건, 5건, 10건일 때의 불순도를 비교해 보세요.</p></div>
@@ -40,7 +40,7 @@
 <script src="assets/05.js"></script>
 <script>
 add('불순도','정시와 지연이 어떤 비율일 때 가장 많이 섞일까요?',
-'두 범주에서 <mark class="hl">지니 불순도</mark>는 두 비율을 곱한 값의 두 배입니다.',
+'<mark class="hl">불순도</mark>는 서로 다른 범주가 섞인 정도입니다. 두 범주라면 지니 불순도는 두 비율을 곱한 값의 두 배입니다.',
 '배달 10건 · 정 = 정시, 지 = 지연','',[R('지연 건수',0,10,5,1,'건')],
 '지연이 0건, 5건, 10건일 때의 불순도를 비교해 보세요.',k=>{
  const g=f(gini5(10,k),2)

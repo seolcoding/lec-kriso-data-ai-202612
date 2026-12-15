@@ -10,14 +10,14 @@
 <main class="stage"><section class="slide active">
 <div class="logo" role="img" aria-label="선박해양플랜트연구소"></div>
 <div class="kicker" id="section"><span>4교시 · 9단계</span><span>스케일링</span></div>
-<h1 class="title">배달 거리와 음료 수의 차이를 그대로 비교해도 될까요?</h1><p class="msg" id="def">열마다 숫자의 범위를 맞추는 일을 <mark class="hl">스케일링</mark>이라고 합니다.</p>
+<h1 class="title">배달 거리와 음료 수의 차이를 그대로 비교해도 될까요?</h1><p class="msg" id="def">열마다 값의 범위를 조정하는 일을 <mark class="hl">스케일링</mark>이라고 합니다.</p>
 <div class="experiment">
-<div><div class="charthead"><span id="context">학습용 범위 · 배달 거리 0~2,000m, 음료 수 1~5잔</span><button id="reset">↺ 초기화</button></div>
+<div><div class="charthead"><span id="context">학습용 범위 · 배달 거리 0~2,000m, 음료 수 1~5잔</span><div class="figure-actions"><button id="zoom" aria-controls="graphic" aria-pressed="false">확대</button><button id="reset">↺ 초기화</button></div></div>
 <div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="10" y="10" width="700" height="44" fill="#f3f7fb" rx="7" stroke="none"/><text x="126.66666666666667" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">주문</text><text x="360" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">거리(m)</text><text x="593.3333333333334" y="38" fill="#58697a" text-anchor="middle" font-size="17" font-weight="600">음료 수(잔)</text><line x1="10" y1="116" x2="710" y2="116" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">가</text><text x="360" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">500</text><text x="593.3333333333334" y="91" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">2</text><line x1="10" y1="178" x2="710" y2="178" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><text x="126.66666666666667" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">나</text><text x="360" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">1,500</text><text x="593.3333333333334" y="153" fill="#131b24" text-anchor="middle" font-size="19" font-weight="500">4</text><line x1="10" y1="240" x2="710" y2="240" stroke="#cedce8" stroke-width="1" stroke-dasharray=""/><rect x="15" y="182" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="126.66666666666667" y="215" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">차이</text><rect x="248.33333333333331" y="182" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="360" y="215" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">1,000</text><rect x="481.6666666666667" y="182" width="223.33333333333334" height="54" fill="#e6f1fb" rx="7" stroke="none"/><text x="593.3333333333334" y="215" fill="#0a57a4" text-anchor="middle" font-size="19" font-weight="700">2</text></svg></div>
 <div id="stats"><div><small>거리 차이</small><strong>1,000m</strong></div><div><small>음료 수 차이</small><strong>2잔</strong></div></div></div>
 <div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>두 주문의 차이를 비교해 보세요. 단위에 따라 숫자 차이가 얼마나 달라지나요?</p></div>
 </div>
-<div class="call" id="readout" role="status">거리 차이의 숫자가 더 커도 배달 거리가 더 중요하다는 뜻은 아닙니다.</div>
+<div class="call" id="readout" role="status">그대로 두면 두 주문이 얼마나 비슷한지 계산할 때 거리 차이가 더 크게 반영될 수 있습니다.</div>
 <footer class="foot"><span id="chapter">4교시 데이터셋 준비　/　9단계 feature 표준화와 데이터셋 저장</span><em id="page">79 / 148</em></footer>
 </section></main>
 
@@ -40,12 +40,12 @@
 <script src="assets/04.js"></script>
 <script>
 add('스케일링','배달 거리와 음료 수의 차이를 그대로 비교해도 될까요?',
-'열마다 숫자의 범위를 맞추는 일을 <mark class="hl">스케일링</mark>이라고 합니다.',
+'열마다 값의 범위를 조정하는 일을 <mark class="hl">스케일링</mark>이라고 합니다.',
 '학습용 범위 · 배달 거리 0~2,000m, 음료 수 1~5잔','',[P('표시 방법','원래 값|0~1로 변환')],
 '두 주문의 차이를 비교해 보세요. 단위에 따라 숫자 차이가 얼마나 달라지나요?',b=>[
  c4Table(['주문',b?'거리':'거리(m)',b?'음료 수':'음료 수(잔)'],b?[['가',0.25,0.25],['나',0.75,0.75],['차이',0.5,0.5]]:[['가',500,2],['나','1,500',4],['차이','1,000',2]],r=>r===2),
  [['거리 차이',b?'0.5':'1,000m'],['음료 수 차이',b?'0.5':'2잔']],
- b?'두 열 모두 각 범위의 절반만큼 차이가 나므로 변환한 뒤 차이는 0.5입니다.':'거리 차이의 숫자가 더 커도 배달 거리가 더 중요하다는 뜻은 아닙니다.'
+ b?'두 열 모두 각 범위의 절반만큼 차이가 나므로 변환한 뒤 차이는 0.5입니다.':'그대로 두면 두 주문이 얼마나 비슷한지 계산할 때 거리 차이가 더 크게 반영될 수 있습니다.'
 ])
 </script>
 <script src="assets/study.js"></script>

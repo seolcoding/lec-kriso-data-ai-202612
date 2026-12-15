@@ -12,7 +12,7 @@
 <div class="kicker" id="section"><span>6교시 · 14단계</span><span>교차 검증 점수의 평균과 표준편차</span></div>
 <h1 class="title">평균 F1이 같은 두 모델의 차이는 무엇일까요?</h1><p class="msg" id="def">교차 검증 점수의 평균과 <mark class="hl">표준편차</mark>를 함께 보면 회차별 점수의 차이를 알 수 있습니다.</p>
 <div class="experiment">
-<div><div class="charthead"><span id="context">두 모델의 교차 검증 F1 · 막대 길이는 회차별 점수</span><button id="reset">↺ 초기화</button></div>
+<div><div class="charthead"><span id="context">회차별 F1 · 막대는 각 회차의 점수, 점선은 평균</span><div class="figure-actions"><button id="zoom" aria-controls="graphic" aria-pressed="false">확대</button><button id="reset">↺ 초기화</button></div></div>
 <div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><text x="155" y="53.666666666666664" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">1회차</text><rect x="175" y="32.666666666666664" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="32.666666666666664" width="269.5" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="53.666666666666664" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0.70</text><text x="155" y="129" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">2회차</text><rect x="175" y="108" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="108" width="308" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="129" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0.80</text><text x="155" y="204.33333333333334" fill="#131b24" text-anchor="end" font-size="18" font-weight="600">3회차</text><rect x="175" y="183.33333333333334" width="385" height="30" fill="#f3f7fb" rx="7" stroke="none"/><rect x="175" y="183.33333333333334" width="346.5" height="30" fill="#0a57a4" rx="7" stroke="none"/><text x="580" y="204.33333333333334" fill="#0a57a4" text-anchor="start" font-size="20" font-weight="700">0.90</text><line x1="483" y1="6" x2="483" y2="241" stroke="#a54922" stroke-width="2" stroke-dasharray="5 4"/></svg></div>
 <div id="stats"><div><small>평균 F1</small><strong>0.80</strong></div><div><small>표준편차</small><strong>0.082</strong></div></div></div>
 <div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>모델을 바꾸고 평균이 같아도 표준편차가 달라지는 이유를 살펴보세요.</p></div>
@@ -41,7 +41,7 @@
 <script>
 add('교차 검증 점수의 평균과 표준편차','평균 F1이 같은 두 모델의 차이는 무엇일까요?',
 '교차 검증 점수의 평균과 <mark class="hl">표준편차</mark>를 함께 보면 회차별 점수의 차이를 알 수 있습니다.',
-'두 모델의 교차 검증 F1 · 막대 길이는 회차별 점수','',[P('모델','가|나')],
+'회차별 F1 · 막대는 각 회차의 점수, 점선은 평균','',[P('모델','가|나')],
 '모델을 바꾸고 평균이 같아도 표준편차가 달라지는 이유를 살펴보세요.',i=>{
  const values=i?[.8,.8,.8]:[.7,.8,.9],m=avg(values),sd=Math.sqrt(avg(values.map(v=>(v-m)**2)))
  return [bars6(values.map((v,j)=>[(j+1)+'회차',v,round(v,2)]))+line(483,6,483,241,orange,2,'5 4'),[['평균 F1',round(m,2)],['표준편차',round(sd,3)]],`평균은 0.80이고 ${i?'모든 회차의 점수가 같아 표준편차가 0입니다':'회차별 점수가 달라 표준편차는 약 0.082입니다'}.`]

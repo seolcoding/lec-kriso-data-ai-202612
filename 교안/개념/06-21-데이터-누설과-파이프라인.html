@@ -12,12 +12,12 @@
 <div class="kicker" id="section"><span>6교시 · 14단계</span><span>데이터 누설과 파이프라인</span></div>
 <h1 class="title">교차 검증에서 결측치를 채울 평균은 어디서 구할까요?</h1><p class="msg" id="def">파이프라인은 변환과 학습을 묶어 매회 <mark class="hl">학습할 폴드에서만</mark> 변환 기준을 구합니다.</p>
 <div class="experiment">
-<div><div class="charthead"><span id="context">가게 판매량 · 폴드마다 판매량을 기록한 날이 하루씩 있습니다</span><button id="reset">↺ 초기화</button></div>
+<div><div class="charthead"><span id="context">가게 판매량 · 폴드마다 판매량을 기록한 날이 하루씩 있습니다</span><div class="figure-actions"><button id="zoom" aria-controls="graphic" aria-pressed="false">확대</button><button id="reset">↺ 초기화</button></div></div>
 <div class="figure"><svg xmlns="http://www.w3.org/2000/svg" role="img" id="graphic" viewBox="0 0 720 250"><rect x="26" y="8" width="198" height="88" fill="#fff0e7" rx="7" stroke="none"/><text x="125" y="40" fill="#a54922" text-anchor="middle" font-size="17" font-weight="600">폴드 1 · 평가</text><text x="125" y="76" fill="#131b24" text-anchor="middle" font-size="22" font-weight="700">10개</text><rect x="261" y="8" width="198" height="88" fill="#e6f1fb" rx="7" stroke="none"/><text x="360" y="40" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">폴드 2 · 학습</text><text x="360" y="76" fill="#131b24" text-anchor="middle" font-size="22" font-weight="700">30개</text><line x1="360" y1="103" x2="360" y2="155" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(360 155) rotate(90)"/><rect x="496" y="8" width="198" height="88" fill="#e6f1fb" rx="7" stroke="none"/><text x="595" y="40" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="600">폴드 3 · 학습</text><text x="595" y="76" fill="#131b24" text-anchor="middle" font-size="22" font-weight="700">80개</text><line x1="595" y1="103" x2="435.2" y2="155" stroke="#0a57a4" stroke-width="2" stroke-dasharray=""/><path d="M-9 -5 L0 0 L-9 5" fill="none" stroke="#0a57a4" stroke-width="2" transform="translate(435.2 155) rotate(161.97476184909303)"/><rect x="221" y="164" width="278" height="38" fill="#e6f1fb" rx="10" stroke="none"/><text x="360" y="189" fill="#0a57a4" text-anchor="middle" font-size="17" font-weight="700">결측치에 채울 평균 55개</text><text x="360" y="235" fill="#58697a" text-anchor="middle" font-size="17" font-weight="550">결측치 채우기   →   표준화   →   모델 학습</text></svg></div>
 <div id="stats"><div><small>평균</small><strong>55개</strong></div><div><small>기준 계산에 쓴 폴드</small><strong>2개</strong></div><div><small>데이터 누설</small><strong>없음</strong></div></div></div>
 <div class="controls"><div class="tools" style="display:contents"></div><p id="try"><b>직접 해 보기</b>평가 회차를 바꾸면서 어느 폴드가 평균 계산에 들어가는지 확인하세요.</p></div>
 </div>
-<div class="call" id="readout" role="status">평가용인 폴드 1의 판매량(10개)을 평균 계산에 쓰지 않아 평가 정보가 섞이지 않습니다.</div>
+<div class="call" id="readout" role="status">평가 폴드 1의 판매량(10개)을 평균 계산에 쓰지 않아 평가 정보가 섞이지 않습니다.</div>
 <footer class="foot"><span id="chapter">6교시 평가와 점검 우선순위　/　14단계 랜덤 포레스트의 하이퍼 파라미터 튜닝</span><em id="page">140 / 148</em></footer>
 </section></main>
 
@@ -45,7 +45,7 @@ add('데이터 누설과 파이프라인','교차 검증에서 결측치를 채�
 '평가 회차를 바꾸면서 어느 폴드가 평균 계산에 들어가는지 확인하세요.',(r,all)=>{
  const values=[10,30,80],m=avg(values.filter((_,i)=>all||i+1!==r))
  return [each(values,(v,i)=>{const x=125+i*235,e=i+1===r
- return box(x-99,8,198,88,e?peach:mint)+text(x,40,`폴드 ${i+1} · ${e?'평가':'학습'}`,e?orange:sea,600)+text(x,76,v+'개',ink,700,22)+(!e||all?arrow(x,103,360+(x-360)*.32,155,e?orange:sea):'')})+pill(360,183,'결측치에 채울 평균 '+m+'개',sea,mint,278)+text(360,235,'결측치 채우기   →   표준화   →   모델 학습',muted),[['평균',m+'개'],['기준 계산에 쓴 폴드',all?'3개':'2개'],['데이터 누설',all?'있음':'없음']],`평가용인 폴드 ${r}의 판매량(${values[r-1]}개)을 평균 계산에 ${all?'포함해 데이터 누설이 생겼습니다':'쓰지 않아 평가 정보가 섞이지 않습니다'}.`]
+ return box(x-99,8,198,88,e?peach:mint)+text(x,40,`폴드 ${i+1} · ${e?'평가':'학습'}`,e?orange:sea,600)+text(x,76,v+'개',ink,700,22)+(!e||all?arrow(x,103,360+(x-360)*.32,155,e?orange:sea):'')})+pill(360,183,'결측치에 채울 평균 '+m+'개',sea,mint,278)+text(360,235,'결측치 채우기   →   표준화   →   모델 학습',muted),[['평균',m+'개'],['기준 계산에 쓴 폴드',all?'3개':'2개'],['데이터 누설',all?'있음':'없음']],`평가 폴드 ${r}의 판매량(${values[r-1]}개)을 평균 계산에 ${all?'포함해 데이터 누설이 생겼습니다':'쓰지 않아 평가 정보가 섞이지 않습니다'}.`]
 })
 </script>
 <script src="assets/study.js"></script>

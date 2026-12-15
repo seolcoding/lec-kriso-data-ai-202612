@@ -200,6 +200,17 @@ body.read #graphic{margin:auto}
  #menu .excerpt p{font-size:17px}
 }
 @media(max-width:365px){.dock #fullscreen{display:none}}
+.figure-actions{display:flex;align-items:center;white-space:nowrap}
+#zoom{display:none}
+@media(max-width:700px){
+ #zoom{display:block;font-size:15px;font-weight:600;color:var(--accent);padding:6px 4px}
+ #zoom[aria-pressed=true]{background:var(--surface)}
+ body.read .figure.large{border-bottom:1px solid var(--line)}
+ body.read .figure.large #graphic{min-width:685px;touch-action:auto;pointer-events:none}
+ .charthead{flex-wrap:wrap}
+ .figure-actions{margin-left:auto}
+ .tool .row{flex-wrap:wrap}
+}
 @media print{
  html,body{height:auto;overflow:visible;background:white}
  .dock,#reset{display:none}

@@ -19,7 +19,7 @@ const flow6=(items,active)=>each(items,([a,b],i)=>{
  return box(x-99,59,198,130,sel?mint:fog,10,sel?sea:'none')+text(x,106,a,sel?sea:muted,650,18)+text(x,153,b,sel?sea:ink,700,21)+(i<2?arrow(x+103,124,x+136,124):'')
 })
 
-const mailCaption6='스팸 확률이 임계값 이상이면 스팸(1)으로 분류'
+const mailCaption6='일반 0 · 스팸 1　스팸 확률이 임계값 이상이면 1로 분류'
 
 const temp6=()=>R('수요일 예측 기온',15,35,29,1,'°C')
 const weather6=(n,squared)=>each([15,20,25],(v,i)=>{
